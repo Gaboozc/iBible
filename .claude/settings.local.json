@@ -1,0 +1,9 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(npx skills:*)",
+      "Read(//tmp/**)",
+      "WebFetch(domain:raw.githubusercontent.com)"
+    ]
+  }
+}
