@@ -1,3 +1,5 @@
+import { STORAGE_KEYS } from './keys';
+
 type Language = 'es' | 'en';
 type BibleVersion = 'rv1909' | 'kjv';
 type ThemeMode = 'light' | 'dark';
@@ -14,6 +16,7 @@ type AppData = {
   preferences: Preferences;
   progress: {
     readChapters: string[];
+    activityDates: string[];
   };
   reflections: Record<string, Record<string, string>>;
   notes: Record<string, string>;
@@ -22,7 +25,7 @@ type AppData = {
   };
 };
 
-const STORAGE_KEY = 'myscriptum:data';
+const STORAGE_KEY = STORAGE_KEYS.appData;
 
 const defaultData: AppData = {
   version: 1,
@@ -33,6 +36,7 @@ const defaultData: AppData = {
   },
   progress: {
     readChapters: [],
+    activityDates: [],
   },
   reflections: {},
   notes: {},
@@ -139,6 +143,30 @@ export const toggleReadChapter = (bookId: string, chapterNumber: number) => {
 
 export const getLastViewedChapter = () => {
   return readStorage().preferences.lastViewedChapter ?? null;
+};
+
+export const getActivityDates = () => {
+  return readStorage().progress.activityDates;
+};
+
+export const getActiveDaysCount = () => {
+  return getActivityDates().length;
+};
+
+export const recordStudyActivity = (date: Date = new Date()) => {
+  const dayKey = date.toISOString().split('T')[0];
+  updateStorage((current) => {
+    const existing = new Set(current.progress.activityDates);
+    existing.add(dayKey);
+
+    return {
+      ...current,
+      progress: {
+        ...current.progress,
+        activityDates: Array.from(existing).sort(),
+      },
+    };
+  });
 };
 
 export const setLastViewedChapter = (chapterKey: string) => {

@@ -1,14 +1,32 @@
 [
   {
-    "type": "thematic",
-    "reference": "Referencias temáticas en la Biblia",
-    "title": "Tema Central del Capítulo",
-    "description": "Este capítulo conecta con el tema general del libro de ezekiel."
+    "reference": "Jeremías 29:1-14",
+    "title": "Cartas a los Exiliados",
+    "description": "Jeremías escribió a los exiliados en Babilonia, la misma comunidad a la que profetizó Ezequiel.",
+    "type": "historical"
   },
   {
-    "type": "historical",
-    "reference": "ezekiel 26",
-    "title": "Conexión Histórica",
-    "description": "Este pasaje se sitúa en un momento clave de la historia bíblica."
+    "reference": "Juan 3:1-8",
+    "title": "El Nuevo Nacimiento",
+    "description": "Ezequiel 36:25-27 anuncia agua limpia y espíritu nuevo; Jesús alude a esto al hablar del nacimiento de agua y espíritu.",
+    "type": "thematic"
+  },
+  {
+    "reference": "Apocalipsis 38:1-23",
+    "title": "Gog y Magog",
+    "description": "Apocalipsis 20 retoma la profecía de Ezequiel sobre Gog y Magog en el escenario escatológico final.",
+    "type": "prophetic"
+  },
+  {
+    "reference": "Hebreos 9:1-10",
+    "title": "El Templo y el Santuario",
+    "description": "El templo visionario de Ezequiel apunta al santuario celestial que Cristo inaugura según Hebreos.",
+    "type": "typological"
+  },
+  {
+    "reference": "בֶּן אָדָם (Ben Adam - Hijo del Hombre)",
+    "title": "El Título de Ezequiel",
+    "description": "Dios llama a Ezequiel \"hijo de hombre\" 93 veces, enfatizando su humanidad frente a la trascendencia divina.",
+    "type": "lexical"
   }
 ]

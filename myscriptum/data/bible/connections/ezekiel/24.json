@@ -1,14 +1,32 @@
 [
   {
-    "type": "thematic",
-    "reference": "Referencias temáticas en la Biblia",
-    "title": "Tema Central del Capítulo",
-    "description": "Este capítulo conecta con el tema general del libro de ezekiel."
+    "reference": "2 Reyes 24:10-17",
+    "title": "El Exilio de Joaquín",
+    "description": "Ezequiel fue deportado en el exilio de Joaquín (597 a.C.), el contexto histórico donde recibió sus visiones.",
+    "type": "historical"
   },
   {
-    "type": "historical",
-    "reference": "ezekiel 24",
-    "title": "Conexión Histórica",
-    "description": "Este pasaje se sitúa en un momento clave de la historia bíblica."
+    "reference": "Apocalipsis 4:1-11",
+    "title": "El Trono Celestial",
+    "description": "Juan retoma el lenguaje de la visión del trono de Ezequiel para describir la adoración celestial.",
+    "type": "thematic"
+  },
+  {
+    "reference": "Apocalipsis 38:1-23",
+    "title": "Gog y Magog",
+    "description": "Apocalipsis 20 retoma la profecía de Ezequiel sobre Gog y Magog en el escenario escatológico final.",
+    "type": "prophetic"
+  },
+  {
+    "reference": "Hebreos 9:1-10",
+    "title": "El Templo y el Santuario",
+    "description": "El templo visionario de Ezequiel apunta al santuario celestial que Cristo inaugura según Hebreos.",
+    "type": "typological"
+  },
+  {
+    "reference": "כָּבוֹד (Kavod - Gloria)",
+    "title": "La Gloria Divina",
+    "description": "Aparece 18 veces en Ezequiel. La gloria de Dios abandona el templo profanado (cap. 10-11) y regresa al futuro (cap. 43).",
+    "type": "lexical"
   }
 ]

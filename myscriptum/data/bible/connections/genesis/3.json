@@ -1,14 +1,32 @@
 [
   {
-    "type": "thematic",
-    "reference": "Referencias temáticas en la Biblia",
-    "title": "Tema Central del Capítulo",
-    "description": "Este capítulo conecta con el tema general del libro de genesis."
+    "reference": "Apocalipsis 12:9",
+    "title": "La Antigua Serpiente",
+    "description": "La serpiente de Génesis 3 es identificada en Apocalipsis como el diablo, el que engaña al mundo entero.",
+    "type": "historical"
   },
   {
-    "type": "historical",
-    "reference": "genesis 3",
-    "title": "Conexión Histórica",
-    "description": "Este pasaje se sitúa en un momento clave de la historia bíblica."
+    "reference": "Romanos 5:12-21",
+    "title": "Adán y Cristo",
+    "description": "Por un hombre entró el pecado al mundo. Pero donde abundó el pecado, sobreabundó la gracia por Jesucristo.",
+    "type": "thematic"
+  },
+  {
+    "reference": "Gálatas 3:13",
+    "title": "Cristo Hecho Maldición",
+    "description": "Cristo nos redimió de la maldición de la ley haciéndose maldición por nosotros, invirtiendo la sentencia de Génesis 3.",
+    "type": "prophetic"
+  },
+  {
+    "reference": "Hebreos 2:14-15",
+    "title": "Victoria sobre la Muerte",
+    "description": "Cristo tomó carne para destruir al que tenía el poder de la muerte, liberando a quienes estaban en esclavitud.",
+    "type": "typological"
+  },
+  {
+    "reference": "עֵקֶב (Ekev - Talón)",
+    "title": "\"Te aplastará la cabeza\"",
+    "description": "El protoevangelio de Génesis 3:15 usa términos precisos: la simiente de la mujer aplastará la cabeza de la serpiente.",
+    "type": "lexical"
   }
 ]

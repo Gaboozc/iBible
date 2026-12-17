@@ -1,14 +1,32 @@
 [
   {
-    "type": "thematic",
-    "reference": "Referencias temáticas en la Biblia",
-    "title": "Tema Central del Capítulo",
-    "description": "Este capítulo conecta con el tema general del libro de john."
+    "reference": "Génesis 1:1-5",
+    "title": "En el Principio",
+    "description": "Juan abre su evangelio con las mismas palabras que Génesis, declarando que Cristo no es creación sino Creador.",
+    "type": "historical"
   },
   {
-    "type": "historical",
-    "reference": "john 1",
-    "title": "Conexión Histórica",
-    "description": "Este pasaje se sitúa en un momento clave de la historia bíblica."
+    "reference": "Colosenses 1:15-20",
+    "title": "Cristo la Imagen del Dios Invisible",
+    "description": "Pablo desarrolla la misma teología del prólogo de Juan: Cristo es primogénito de toda la creación.",
+    "type": "thematic"
+  },
+  {
+    "reference": "Isaías 40:3-5",
+    "title": "La Voz en el Desierto",
+    "description": "Juan Bautista cumple la profecía de Isaías como el que prepara el camino del Señor.",
+    "type": "prophetic"
+  },
+  {
+    "reference": "Hebreos 1:1-3",
+    "title": "El Hijo Hizo los Mundos",
+    "description": "Hebreos abre igual que Juan: Dios habló por el Hijo, por quien también hizo el universo.",
+    "type": "typological"
+  },
+  {
+    "reference": "Λόγος (Logos - Verbo)",
+    "title": "El Verbo Eterno y Personal",
+    "description": "Juan usa logos para unir la revelación del AT (dabar divino) con la filosofía griega: Dios se revela como Persona.",
+    "type": "lexical"
   }
 ]

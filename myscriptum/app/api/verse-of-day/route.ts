@@ -1,7 +1,9 @@
 import { NextResponse } from 'next/server';
+import { toCanonicalSlug } from '@/lib/bible/slugMap';
 
+// Reads `version` from the request URL and returns a random verse, so it must
+// render per-request rather than be statically prerendered at build time.
 export const dynamic = 'force-dynamic';
-export const revalidate = 3600; // Cache for 1 hour
 
 type VerseResponse = {
   bookSlug: string;
@@ -50,7 +52,11 @@ export async function GET(request: Request) {
     }
 
     const selectedVerse = randomItem(versesForVersion);
-    return NextResponse.json(selectedVerse);
+    const canonicalVerse = {
+      ...selectedVerse,
+      bookSlug: toCanonicalSlug(selectedVerse.bookSlug),
+    };
+    return NextResponse.json(canonicalVerse);
   } catch (error) {
     console.error('verse-of-day error:', error);
     return NextResponse.json(

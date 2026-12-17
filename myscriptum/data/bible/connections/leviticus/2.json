@@ -1,14 +1,32 @@
 [
   {
-    "type": "thematic",
-    "reference": "Referencias temáticas en la Biblia",
-    "title": "Tema Central del Capítulo",
-    "description": "Este capítulo conecta con el tema general del libro de leviticus."
+    "reference": "Hebreos 7:11-19",
+    "title": "Sacerdocio Levítico vs. Melquisedec",
+    "description": "El escritor de Hebreos contrasta el sacerdocio levítico, establecido en este libro, con el eterno sacerdocio de Cristo.",
+    "type": "historical"
   },
   {
-    "type": "historical",
-    "reference": "leviticus 2",
-    "title": "Conexión Histórica",
-    "description": "Este pasaje se sitúa en un momento clave de la historia bíblica."
+    "reference": "Romanos 3:20-26",
+    "title": "La Sangre que Expía",
+    "description": "El sistema de sacrificios de Levítico establece el marco conceptual para la justificación por la sangre de Cristo.",
+    "type": "thematic"
+  },
+  {
+    "reference": "Hebreos 10:1-10",
+    "title": "Fin de los Sacrificios",
+    "description": "La ley con sus sacrificios levíticos era \"sombra de los bienes venideros\". Cristo ofrece el sacrificio definitivo.",
+    "type": "prophetic"
+  },
+  {
+    "reference": "Hebreos 13:11-12",
+    "title": "Fuera del Campamento",
+    "description": "El rito del Día de la Expiación donde se sacaba el sacrificio fuera del campamento tipifica la crucifixión de Cristo.",
+    "type": "typological"
+  },
+  {
+    "reference": "קָדוֹשׁ (Kadosh - Santo)",
+    "title": "Santidad Divina",
+    "description": "El concepto más repetido en Levítico. Dios es kadosh y su pueblo debe reflejar esa santidad en toda la vida.",
+    "type": "lexical"
   }
 ]

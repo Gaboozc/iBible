@@ -1,14 +1,32 @@
 [
   {
-    "type": "thematic",
-    "reference": "Referencias temáticas en la Biblia",
-    "title": "Tema Central del Capítulo",
-    "description": "Este capítulo conecta con el tema general del libro de ezekiel."
+    "reference": "Daniel 1:1-7",
+    "title": "Contemporáneos en Babilonia",
+    "description": "Daniel y Ezequiel fueron contemporáneos en el exilio; ambos sirvieron a Dios en la corte babilónica.",
+    "type": "historical"
   },
   {
-    "type": "historical",
-    "reference": "ezekiel 34",
-    "title": "Conexión Histórica",
-    "description": "Este pasaje se sitúa en un momento clave de la historia bíblica."
+    "reference": "Juan 10:1-16",
+    "title": "El Buen Pastor",
+    "description": "Ezequiel 34 anuncia que Dios mismo pastoreará a su pueblo; Jesús lo cumple al llamarse a sí mismo el Buen Pastor.",
+    "type": "thematic"
+  },
+  {
+    "reference": "Apocalipsis 38:1-23",
+    "title": "Gog y Magog",
+    "description": "Apocalipsis 20 retoma la profecía de Ezequiel sobre Gog y Magog en el escenario escatológico final.",
+    "type": "prophetic"
+  },
+  {
+    "reference": "Hebreos 9:1-10",
+    "title": "El Templo y el Santuario",
+    "description": "El templo visionario de Ezequiel apunta al santuario celestial que Cristo inaugura según Hebreos.",
+    "type": "typological"
+  },
+  {
+    "reference": "מֶרְכָּבָה (Merkavah - Carro del Trono)",
+    "title": "El Carro Celestial",
+    "description": "La visión inaugural de Ezequiel (cap. 1) dio origen a la tradición mística judía del \"Merkavah\" o carro divino.",
+    "type": "lexical"
   }
 ]

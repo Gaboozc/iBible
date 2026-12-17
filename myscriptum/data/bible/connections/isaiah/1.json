@@ -1,14 +1,32 @@
 [
   {
-    "type": "thematic",
-    "reference": "Referencias temáticas en la Biblia",
-    "title": "Tema Central del Capítulo",
-    "description": "Este capítulo conecta con el tema general del libro de isaiah."
+    "reference": "2 Crónicas 26:1-21",
+    "title": "El Rey Uzías",
+    "description": "Isaías recibió su llamado \"el año que murió el rey Uzías\", conectando la profecía con la crisis dinástica de Judá.",
+    "type": "historical"
   },
   {
-    "type": "historical",
-    "reference": "isaiah 1",
-    "title": "Conexión Histórica",
-    "description": "Este pasaje se sitúa en un momento clave de la historia bíblica."
+    "reference": "Romanos 9:27-29",
+    "title": "El Remanente de Israel",
+    "description": "Pablo cita a Isaías para fundamentar la doctrina del remanente: Dios preserva un grupo fiel dentro de Israel.",
+    "type": "thematic"
+  },
+  {
+    "reference": "Hechos 8:32-35",
+    "title": "El Siervo Sufriente",
+    "description": "El eunuco etíope leía Isaías 53 y Felipe le explicó que ese siervo es Jesús.",
+    "type": "prophetic"
+  },
+  {
+    "reference": "1 Pedro 2:22-25",
+    "title": "El Siervo y la Iglesia",
+    "description": "Pedro aplica directamente Isaías 53 a Jesús y a la vida de los creyentes que siguen sus pasos.",
+    "type": "typological"
+  },
+  {
+    "reference": "עֶבֶד (Eved - Siervo)",
+    "title": "Los Cánticos del Siervo",
+    "description": "La palabra \"siervo\" estructura cuatro poemas de Isaías 42-53 que describen al elegido que redime a Israel y al mundo.",
+    "type": "lexical"
   }
 ]

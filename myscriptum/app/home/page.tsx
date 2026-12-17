@@ -2,11 +2,12 @@
 
 import { useCallback, useEffect, useMemo, useState } from 'react';
 import Link from 'next/link';
-import { BookOpen, RefreshCw, ArrowRight, BookMarked } from 'lucide-react';
+import { BookOpen, RefreshCw, ArrowRight, BookMarked, Search, BarChart3, PenLine, Calendar, Brain, Clock, BookOpenCheck, BookA } from 'lucide-react';
 import { Fraunces, Manrope } from 'next/font/google';
 import { useLanguage } from '@/lib/contexts/LanguageContext';
 import { getLastViewedChapter, setLastViewedChapter, getReflectionAnswers } from '@/lib/storage/localStore';
 import { fetchBibleCatalog } from '@/app/actions/catalog';
+import { toCanonicalSlug } from '@/lib/bible/slugMap';
 
 const fraunces = Fraunces({ subsets: ['latin'], weight: ['600', '700'] });
 const manrope = Manrope({ subsets: ['latin'], weight: ['400', '500', '600'] });
@@ -197,7 +198,7 @@ export default function HomePage() {
               ) : verse ? (
                 <>
                   <p className={`${fraunces.className} text-xl sm:text-2xl text-[#2A1C12] leading-snug`}>
-                    "{verse.text}"
+                    &quot;{verse.text}&quot;
                   </p>
                   <p className="mt-3 sm:mt-4 text-xs sm:text-sm text-[#6C5A46]">{verseReference}</p>
                 </>
@@ -206,7 +207,7 @@ export default function HomePage() {
 
             <div className="mt-4 sm:mt-6 flex flex-wrap gap-2 sm:gap-3">
               <Link
-                href={verse ? `/study/${verse.bookSlug}/${verse.chapter}` : '/library'}
+                href={verse ? `/study/${toCanonicalSlug(verse.bookSlug)}/${verse.chapter}` : '/library'}
                 className="inline-flex items-center gap-2 rounded-full bg-[#7A5B3A] text-white px-4 sm:px-5 py-2 text-xs sm:text-sm font-semibold hover:bg-[#63452C] transition active:scale-95"
               >
                 {t('home.viewMore')}
@@ -267,7 +268,41 @@ export default function HomePage() {
               </div>
             </div>
           </section>
-        )}      </main>
+        )}
+
+        {/* Study Tools Section */}
+        <section className="mx-auto max-w-6xl px-4 sm:px-6 pb-8 sm:pb-16">
+          <h2 className={`${fraunces.className} text-xl sm:text-2xl text-[#2A1C12] mb-4`}>
+            {language === 'es' ? 'Herramientas de Estudio' : 'Study Tools'}
+          </h2>
+          <div className="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-4 gap-3">
+            {[
+              { href: '/search', icon: Search, label: language === 'es' ? 'Buscar' : 'Search', color: '#3b82f6' },
+              { href: '/concordance', icon: BarChart3, label: language === 'es' ? 'Concordancia' : 'Concordance', color: '#22c55e' },
+              { href: '/dictionary', icon: BookA, label: language === 'es' ? 'Diccionario' : 'Dictionary', color: '#f59e0b' },
+              { href: '/journal', icon: PenLine, label: language === 'es' ? 'Diario SOAP' : 'SOAP Journal', color: '#a855f7' },
+              { href: '/plans', icon: Calendar, label: language === 'es' ? 'Planes' : 'Plans', color: '#ec4899' },
+              { href: '/memorize', icon: Brain, label: language === 'es' ? 'Memorizar' : 'Memorize', color: '#06b6d4' },
+              { href: '/timeline', icon: Clock, label: language === 'es' ? 'Cronología' : 'Timeline', color: '#8b5cf6' },
+              { href: '/prophecies', icon: BookOpenCheck, label: language === 'es' ? 'Profecías' : 'Prophecies', color: '#ef4444' },
+            ].map(tool => (
+              <Link
+                key={tool.href}
+                href={tool.href}
+                className="flex flex-col items-center gap-2 p-4 rounded-2xl border border-[#7A5B3A]/20 bg-white/60 backdrop-blur-sm hover:bg-white/90 transition hover:shadow-md active:scale-95"
+              >
+                <div
+                  className="h-10 w-10 rounded-xl flex items-center justify-center"
+                  style={{ backgroundColor: tool.color + '15' }}
+                >
+                  <tool.icon className="h-5 w-5" style={{ color: tool.color }} />
+                </div>
+                <span className="text-xs font-semibold text-[#3E2E1F] text-center">{tool.label}</span>
+              </Link>
+            ))}
+          </div>
+        </section>
+      </main>
     </div>
   );
 }

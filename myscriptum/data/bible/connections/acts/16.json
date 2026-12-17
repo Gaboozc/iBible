@@ -1,14 +1,32 @@
 [
   {
-    "type": "thematic",
-    "reference": "Referencias temáticas en la Biblia",
-    "title": "Tema Central del Capítulo",
-    "description": "Este capítulo conecta con el tema general del libro de acts."
+    "reference": "Isaías 49:6",
+    "title": "Hasta los Confines de la Tierra",
+    "description": "La comisión de Jesús en Hechos 1:8 retoma este versículo de Isaías sobre la luz para las naciones.",
+    "type": "historical"
   },
   {
-    "type": "historical",
-    "reference": "acts 16",
-    "title": "Conexión Histórica",
-    "description": "Este pasaje se sitúa en un momento clave de la historia bíblica."
+    "reference": "Efesios 4:4-6",
+    "title": "La Unidad del Cuerpo",
+    "description": "La diversidad de la iglesia en Hechos —judíos, samaritanos, gentiles— anticipa la teología paulina de un solo cuerpo.",
+    "type": "thematic"
+  },
+  {
+    "reference": "Isaías 53:7-8",
+    "title": "El Eunuco y la Profecía",
+    "description": "El eunuco etíope estaba leyendo Isaías 53 cuando Felipe se acercó para explicar que ese siervo es Jesús.",
+    "type": "prophetic"
+  },
+  {
+    "reference": "Números 11:24-29",
+    "title": "El Espíritu Repartido",
+    "description": "El espíritu dado a los 70 ancianos prefigura el derramamiento sobre toda carne en Pentecostés.",
+    "type": "typological"
+  },
+  {
+    "reference": "Ἐκκλησία (Ekklesia - Iglesia)",
+    "title": "La Asamblea de Cristo",
+    "description": "Palabra griega para asamblea convocada. Hechos narra el nacimiento y expansión de esta nueva comunidad.",
+    "type": "lexical"
   }
 ]

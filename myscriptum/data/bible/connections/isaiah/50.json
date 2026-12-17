@@ -1,14 +1,32 @@
 [
   {
-    "type": "thematic",
-    "reference": "Referencias temáticas en la Biblia",
-    "title": "Tema Central del Capítulo",
-    "description": "Este capítulo conecta con el tema general del libro de isaiah."
+    "reference": "Jeremías 26:18",
+    "title": "Isaías y Miqueas Contemporáneos",
+    "description": "Jeremías confirma que Miqueas profetizó en el mismo período de Isaías, durante el reinado de Ezequías.",
+    "type": "historical"
   },
   {
-    "type": "historical",
-    "reference": "isaiah 50",
-    "title": "Conexión Histórica",
-    "description": "Este pasaje se sitúa en un momento clave de la historia bíblica."
+    "reference": "Lucas 4:17-21",
+    "title": "La Misión del Ungido",
+    "description": "Jesús lee Isaías 61 en la sinagoga de Nazaret y declara que ese texto se cumple en él ese día.",
+    "type": "thematic"
+  },
+  {
+    "reference": "Lucas 3:4-6",
+    "title": "La Voz en el Desierto",
+    "description": "Isaías 40:3-5 es citado por los cuatro evangelios para identificar a Juan el Bautista como el mensajero anunciado.",
+    "type": "prophetic"
+  },
+  {
+    "reference": "Hebreos 9:28",
+    "title": "Cristo Llevó los Pecados",
+    "description": "El Siervo de Isaías 53 que cargó los pecados de muchos es tipo cumplido en la obra expiatoria de Cristo.",
+    "type": "typological"
+  },
+  {
+    "reference": "שָׁלוֹם (Shalom - Paz)",
+    "title": "La Paz Mesiánica",
+    "description": "Isaías anuncia la paz del príncipe de paz: un shalom que abarca justicia, bienestar y reconciliación total.",
+    "type": "lexical"
   }
 ]

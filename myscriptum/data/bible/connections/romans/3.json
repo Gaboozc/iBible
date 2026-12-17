@@ -1,14 +1,32 @@
 [
   {
-    "type": "thematic",
-    "reference": "Referencias temáticas en la Biblia",
-    "title": "Tema Central del Capítulo",
-    "description": "Este capítulo conecta con el tema general del libro de romans."
+    "reference": "Génesis 15:6",
+    "title": "Abrahán Contado por Justo",
+    "description": "Pablo basa toda su argumentación sobre la justificación por fe en este texto fundamental de Génesis.",
+    "type": "historical"
   },
   {
-    "type": "historical",
-    "reference": "romans 3",
-    "title": "Conexión Histórica",
-    "description": "Este pasaje se sitúa en un momento clave de la historia bíblica."
+    "reference": "Gálatas 3:6-14",
+    "title": "Justificación por Fe",
+    "description": "Pablo desarrolla en Gálatas el mismo argumento de Romanos sobre la fe de Abraham y la ley.",
+    "type": "thematic"
+  },
+  {
+    "reference": "Isaías 59:20-21",
+    "title": "El Redentor Vendrá a Sion",
+    "description": "Pablo cita esta promesa de Isaías para explicar el misterio de la salvación futura de Israel.",
+    "type": "prophetic"
+  },
+  {
+    "reference": "Levítico 16:1-34",
+    "title": "El Propiciatorio",
+    "description": "Pablo usa la palabra griega para \"propiciatorio\" del Día de la Expiación para describir la obra de Cristo.",
+    "type": "typological"
+  },
+  {
+    "reference": "Δικαιοσύνη (Dikaiosyne - Justicia)",
+    "title": "La Justicia de Dios",
+    "description": "Palabra central de Romanos. Aparece más de 30 veces. Es a la vez atributo de Dios y don para el creyente.",
+    "type": "lexical"
   }
 ]

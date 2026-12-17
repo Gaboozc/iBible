@@ -1,14 +1,32 @@
 [
   {
-    "type": "thematic",
-    "reference": "Referencias temáticas en la Biblia",
-    "title": "Tema Central del Capítulo",
-    "description": "Este capítulo conecta con el tema general del libro de psalms."
+    "reference": "2 Crónicas 29:25-30",
+    "title": "Restauración del Culto",
+    "description": "Ezequías restaura el culto cantando los salmos de David y Asaf en el templo purificado.",
+    "type": "historical"
   },
   {
-    "type": "historical",
-    "reference": "psalms 122",
-    "title": "Conexión Histórica",
-    "description": "Este pasaje se sitúa en un momento clave de la historia bíblica."
+    "reference": "Santiago 5:13",
+    "title": "Oración y Canto",
+    "description": "Santiago conecta el sufrimiento con la oración y la alegría con el canto, reflejo del espíritu del Salterio.",
+    "type": "thematic"
+  },
+  {
+    "reference": "Lucas 24:44",
+    "title": "Salmos Cumplidos en Cristo",
+    "description": "Jesús resucitado explica que todo lo escrito en los Salmos acerca de él debía cumplirse.",
+    "type": "prophetic"
+  },
+  {
+    "reference": "Hebreos 1:5-14",
+    "title": "Salmos Aplicados al Hijo",
+    "description": "Hebreos cita múltiples salmos para demostrar la superioridad de Cristo sobre los ángeles.",
+    "type": "typological"
+  },
+  {
+    "reference": "חֶסֶד (Hesed - Amor fiel)",
+    "title": "Amor del Pacto",
+    "description": "Término central en los Salmos. Describe el amor comprometido, fiel e inagotable de Dios hacia su pueblo.",
+    "type": "lexical"
   }
 ]

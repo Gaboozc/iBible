@@ -1,14 +1,32 @@
 [
   {
-    "type": "thematic",
-    "reference": "Referencias temáticas en la Biblia",
-    "title": "Tema Central del Capítulo",
-    "description": "Este capítulo conecta con el tema general del libro de luke."
+    "reference": "Isaías 61:1-2",
+    "title": "El Año de Gracia",
+    "description": "Jesús lee este texto de Isaías en la sinagoga de Nazaret y lo aplica a su propio ministerio.",
+    "type": "historical"
   },
   {
-    "type": "historical",
-    "reference": "luke 1",
-    "title": "Conexión Histórica",
-    "description": "Este pasaje se sitúa en un momento clave de la historia bíblica."
+    "reference": "Romanos 3:21-26",
+    "title": "Justificación del Pecador",
+    "description": "Las parábolas de la gracia en Lucas (hijo pródigo, fariseo y publicano) ilustran la justificación gratuita.",
+    "type": "thematic"
+  },
+  {
+    "reference": "Isaías 49:6",
+    "title": "Luz para las Naciones",
+    "description": "Simeón aplica esta profecía a Jesús en la presentación en el templo: luz para revelación a los gentiles.",
+    "type": "prophetic"
+  },
+  {
+    "reference": "2 Reyes 5:1-14",
+    "title": "Eliseo y Naamán",
+    "description": "Jesús recuerda la sanidad del sirio Naamán para ilustrar que la gracia de Dios no se limita a su pueblo étnico.",
+    "type": "typological"
+  },
+  {
+    "reference": "Σωτήρ (Soter - Salvador)",
+    "title": "El Salvador Universal",
+    "description": "Lucas usa este título más que ningún otro evangelio, enfatizando la salvación para toda carne.",
+    "type": "lexical"
   }
 ]

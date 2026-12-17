@@ -1,14 +1,32 @@
 [
   {
-    "type": "thematic",
-    "reference": "Referencias temáticas en la Biblia",
-    "title": "Tema Central del Capítulo",
-    "description": "Este capítulo conecta con el tema general del libro de leviticus."
+    "reference": "Hebreos 7:11-19",
+    "title": "Sacerdocio Levítico vs. Melquisedec",
+    "description": "El escritor de Hebreos contrasta el sacerdocio levítico, establecido en este libro, con el eterno sacerdocio de Cristo.",
+    "type": "historical"
   },
   {
-    "type": "historical",
-    "reference": "leviticus 6",
-    "title": "Conexión Histórica",
-    "description": "Este pasaje se sitúa en un momento clave de la historia bíblica."
+    "reference": "Hebreos 9:11-14",
+    "title": "Cristo el Sumo Sacerdote",
+    "description": "Los sacrificios de Levítico apuntan a Cristo quien entró al santuario celestial con su propia sangre.",
+    "type": "thematic"
+  },
+  {
+    "reference": "Hebreos 10:1-10",
+    "title": "Fin de los Sacrificios",
+    "description": "La ley con sus sacrificios levíticos era \"sombra de los bienes venideros\". Cristo ofrece el sacrificio definitivo.",
+    "type": "prophetic"
+  },
+  {
+    "reference": "Hebreos 13:11-12",
+    "title": "Fuera del Campamento",
+    "description": "El rito del Día de la Expiación donde se sacaba el sacrificio fuera del campamento tipifica la crucifixión de Cristo.",
+    "type": "typological"
+  },
+  {
+    "reference": "וַיִּקְרָא (Vayikra - Y llamó)",
+    "title": "Título Hebreo del Libro",
+    "description": "Levítico comienza con la palabra hebrea \"Y llamó\", mostrando que toda la ley viene de la iniciativa de Dios.",
+    "type": "lexical"
   }
 ]

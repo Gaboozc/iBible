@@ -1,14 +1,32 @@
 [
   {
-    "type": "thematic",
-    "reference": "Referencias temáticas en la Biblia",
-    "title": "Tema Central del Capítulo",
-    "description": "Este capítulo conecta con el tema general del libro de mark."
+    "reference": "Hechos 12:12",
+    "title": "Juan Marcos en la Iglesia Primitiva",
+    "description": "Juan Marcos, probable autor, era conocido en las primeras comunidades cristianas de Jerusalén.",
+    "type": "historical"
   },
   {
-    "type": "historical",
-    "reference": "mark 10",
-    "title": "Conexión Histórica",
-    "description": "Este pasaje se sitúa en un momento clave de la historia bíblica."
+    "reference": "Lucas 4:14-21",
+    "title": "El Mismo Ministerio",
+    "description": "Lucas complementa a Marcos en el relato del ministerio galileo de Jesús.",
+    "type": "thematic"
+  },
+  {
+    "reference": "Daniel 7:13-14",
+    "title": "El Hijo del Hombre",
+    "description": "Jesús usa el título \"Hijo del Hombre\" de Daniel para describir su autoridad y su venida en gloria.",
+    "type": "prophetic"
+  },
+  {
+    "reference": "Jonás 1:4-16",
+    "title": "Calmar la Tormenta",
+    "description": "Jesús calmando el mar evoca a Jonás en la tormenta; pero Jesús no huye, sino que tiene autoridad sobre las aguas.",
+    "type": "typological"
+  },
+  {
+    "reference": "Εὐθύς (Euthys - En seguida)",
+    "title": "La Urgencia del Siervo",
+    "description": "Marcos usa esta palabra más de 40 veces. La acción inmediata define el ritmo del ministerio de Jesús como siervo.",
+    "type": "lexical"
   }
 ]

@@ -1,14 +1,32 @@
 [
   {
-    "type": "thematic",
-    "reference": "Referencias temáticas en la Biblia",
-    "title": "Tema Central del Capítulo",
-    "description": "Este capítulo conecta con el tema general del libro de genesis."
+    "reference": "Nehemías 9:7-8",
+    "title": "Recordatorio del Pacto Abrahámico",
+    "description": "Israel recuerda colectivamente el llamado de Abraham y la fidelidad de Dios al pacto.",
+    "type": "historical"
   },
   {
-    "type": "historical",
-    "reference": "genesis 38",
-    "title": "Conexión Histórica",
-    "description": "Este pasaje se sitúa en un momento clave de la historia bíblica."
+    "reference": "Hebreos 11:1-22",
+    "title": "Héroes de la Fe",
+    "description": "El \"salón de la fe\" recorre los patriarcas de Génesis: Abel, Noé, Abraham, Isaac, Jacob, José.",
+    "type": "thematic"
+  },
+  {
+    "reference": "Apocalipsis 12:9",
+    "title": "La Antigua Serpiente",
+    "description": "La serpiente de Génesis 3 es identificada en Apocalipsis como el gran dragón enemigo de Dios.",
+    "type": "prophetic"
+  },
+  {
+    "reference": "Juan 6:48-51",
+    "title": "Maná y Pan de Vida",
+    "description": "El sustento de Dios en el desierto prefigura a Cristo como el pan verdadero que da vida eterna.",
+    "type": "typological"
+  },
+  {
+    "reference": "בְּרִית (Berit - Pacto)",
+    "title": "Familia de \"Pacto\"",
+    "description": "Palabra central en Génesis. El pacto noéico, abrahámico e implícito con la creación estructuran el libro.",
+    "type": "lexical"
   }
 ]

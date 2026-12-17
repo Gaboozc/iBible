@@ -1,9 +1,13 @@
 'use client';
 
 import { useState, useEffect } from 'react';
-import { Trash2, ChevronDown, ChevronUp } from 'lucide-react';
+import { Trash2, ChevronDown, ChevronUp, NotebookPen } from 'lucide-react';
+import Link from 'next/link';
 import { getAllVersesWithNotes, getVerseNotes, deleteVerseNote } from '@/lib/storage/verseNotes';
 import type { VerseNote } from '@/lib/storage/verseNotes';
+import { fetchBibleCatalog } from '@/app/actions/catalog';
+import { toCanonicalSlug } from '@/lib/bible/slugMap';
+import { useLanguage } from '@/lib/contexts/LanguageContext';
 
 interface GroupedNotes {
   [book: string]: {
@@ -15,8 +19,31 @@ export function MyNotesView() {
   const [groupedNotes, setGroupedNotes] = useState<GroupedNotes>({});
   const [expandedBook, setExpandedBook] = useState<string | null>(null);
   const [expandedChapter, setExpandedChapter] = useState<string | null>(null);
+  const [bookNames, setBookNames] = useState<Record<string, string>>({});
+  const { language } = useLanguage();
+
+  const chapterCtaLabel = language === 'es' ? 'Ir al capítulo' : 'Go to chapter';
+  const chapterLabel = language === 'es' ? 'Capítulo' : 'Chapter';
+  const totalLabel = language === 'es' ? 'nota' : 'note';
+
+  const getBookName = (bookSlug: string) => {
+    const canonical = toCanonicalSlug(bookSlug);
+    return bookNames[canonical] ?? bookNames[bookSlug] ?? canonical;
+  };
 
   useEffect(() => {
+    const loadBookNames = async () => {
+      const catalog = await fetchBibleCatalog();
+      const entries = catalog.flatMap((testament) => testament.books);
+      const map: Record<string, string> = {};
+      entries.forEach((book) => {
+        map[book.id] = language === 'es' ? book.name : book.name;
+      });
+      setBookNames(map);
+    };
+
+    loadBookNames();
+
     // Load all notes and group them
     const loadNotes = () => {
       const versesWithNotes = getAllVersesWithNotes();
@@ -38,7 +65,7 @@ export function MyNotesView() {
     };
 
     loadNotes();
-  }, []);
+  }, [language]);
 
   const handleDeleteNote = (noteId: string) => {
     if (deleteVerseNote(noteId)) {
@@ -68,11 +95,24 @@ export function MyNotesView() {
 
   if (totalNotes === 0) {
     return (
-      <div className="py-12 text-center">
-        <p className="text-slate-500 text-lg">📝 No tienes notas aún.</p>
-        <p className="text-slate-400 text-sm mt-2">
-          Haz clic en el icono de notas en cualquier versículo para comenzar.
+      <div className="py-12 text-center flex flex-col items-center gap-3">
+        <div className="h-12 w-12 rounded-full bg-slate-100 flex items-center justify-center">
+          <NotebookPen className="h-6 w-6 text-slate-600" />
+        </div>
+        <p className="text-slate-600 text-lg font-semibold">
+          {language === 'es' ? 'Aún no tienes notas' : 'You have no notes yet'}
         </p>
+        <p className="text-slate-600 text-sm mt-1">
+          {language === 'es'
+            ? 'Añade notas desde cualquier versículo para verlas aquí.'
+            : 'Add notes from any verse and they will appear here.'}
+        </p>
+        <Link
+          href="/library"
+          className="mt-2 inline-flex items-center rounded-lg px-4 py-2 text-sm font-medium bg-slate-900 text-white hover:bg-slate-800 transition-colors"
+        >
+          {language === 'es' ? 'Ir a la Biblioteca' : 'Go to Library'}
+        </Link>
       </div>
     );
   }
@@ -96,10 +136,10 @@ export function MyNotesView() {
               onClick={() => setExpandedBook(expandedBook === bookSlug ? null : bookSlug)}
               className="w-full px-4 py-3 bg-slate-100 hover:bg-slate-200 transition text-left font-semibold text-slate-900 flex items-center justify-between"
             >
-              <span className="text-lg">📖 {bookSlug}</span>
+              <span className="text-lg">📖 {getBookName(bookSlug)}</span>
               <div className="flex items-center gap-2">
                 <span className="text-sm font-normal text-slate-600">
-                  {Object.values(chapters).reduce((sum, notes) => sum + notes.length, 0)} nota{Object.values(chapters).reduce((sum, notes) => sum + notes.length, 0) !== 1 ? 's' : ''}
+                  {Object.values(chapters).reduce((sum, notes) => sum + notes.length, 0)} {totalLabel}{Object.values(chapters).reduce((sum, notes) => sum + notes.length, 0) !== 1 ? 's' : ''}
                 </span>
                 {expandedBook === bookSlug ? (
                   <ChevronUp className="h-5 w-5" />
@@ -126,10 +166,17 @@ export function MyNotesView() {
                           className="w-full px-4 py-2.5 bg-slate-50 hover:bg-slate-100 transition text-left flex items-center justify-between group"
                         >
                           <span className="text-sm font-semibold text-slate-800 group-hover:text-slate-900">
-                            Capítulo {chapter}
+                            {chapterLabel} {chapter}
                           </span>
-                          <div className="flex items-center gap-2">
-                            <span className="text-xs text-slate-500">{notes.length} nota{notes.length !== 1 ? 's' : ''}</span>
+                          <div className="flex items-center gap-3">
+                            <Link
+                              href={`/study/${toCanonicalSlug(bookSlug)}/${chapter}`}
+                              className="text-xs text-blue-700 hover:text-blue-800 underline underline-offset-2"
+                              onClick={(event) => event.stopPropagation()}
+                            >
+                              {chapterCtaLabel}
+                            </Link>
+                            <span className="text-xs text-slate-600">{notes.length} {totalLabel}{notes.length !== 1 ? 's' : ''}</span>
                             {expandedChapter === chapterKey ? (
                               <ChevronUp className="h-4 w-4 text-slate-600" />
                             ) : (
@@ -151,7 +198,7 @@ export function MyNotesView() {
                                   {/* Encabezado de la nota */}
                                   <div className="flex items-start justify-between gap-3 mb-2">
                                     <span className="text-sm font-semibold text-blue-600">
-                                      {bookSlug} {chapter}:{note.verse}
+                                      {getBookName(bookSlug)} {chapter}:{note.verse}
                                     </span>
                                     <button
                                       onClick={() => handleDeleteNote(note.id)}
@@ -168,7 +215,7 @@ export function MyNotesView() {
                                   </p>
 
                                   {/* Fecha */}
-                                  <p className="text-xs text-slate-500">
+                                  <p className="text-xs text-slate-600">
                                     {new Date(note.updatedAt).toLocaleDateString('es-ES', {
                                       year: 'numeric',
                                       month: 'short',

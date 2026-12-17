@@ -1,14 +1,32 @@
 [
   {
-    "type": "thematic",
-    "reference": "Referencias temáticas en la Biblia",
-    "title": "Tema Central del Capítulo",
-    "description": "Este capítulo conecta con el tema general del libro de jeremiah."
+    "reference": "Lamentaciones 1:1-5",
+    "title": "El Llanto por Jerusalén",
+    "description": "Lamentaciones (atribuida a Jeremías) describe el dolor de la destrucción que el profeta anticipó por décadas.",
+    "type": "historical"
   },
   {
-    "type": "historical",
-    "reference": "jeremiah 35",
-    "title": "Conexión Histórica",
-    "description": "Este pasaje se sitúa en un momento clave de la historia bíblica."
+    "reference": "Juan 15:1-8",
+    "title": "La Vid Verdadera",
+    "description": "Jeremías usa la imagen de vid degenerada para Israel; Jesús se presenta como la vid verdadera que produce fruto.",
+    "type": "thematic"
+  },
+  {
+    "reference": "Lucas 22:20",
+    "title": "\"Esta copa es el nuevo pacto\"",
+    "description": "Jesús en la Cena identifica el nuevo pacto de Jeremías 31 con su propia sangre derramada.",
+    "type": "prophetic"
+  },
+  {
+    "reference": "1 Timoteo 2:5",
+    "title": "Un Solo Mediador",
+    "description": "Jeremías buscó ser intercesor por el pueblo; Cristo es el único mediador del nuevo pacto que Jeremías anunció.",
+    "type": "typological"
+  },
+  {
+    "reference": "שׁוּב (Shuv - Volver/Arrepentirse)",
+    "title": "El Llamado al Regreso",
+    "description": "El verbo \"volver\" es el más repetido en Jeremías. El arrepentimiento es el camino a la restauración del pacto.",
+    "type": "lexical"
   }
 ]

@@ -1,14 +1,32 @@
 [
   {
-    "type": "thematic",
-    "reference": "Referencias temáticas en la Biblia",
-    "title": "Tema Central del Capítulo",
-    "description": "Este capítulo conecta con el tema general del libro de john."
+    "reference": "Génesis 1:1-5",
+    "title": "Eco de la Creación",
+    "description": "Juan abre su evangelio con \"En el principio era el Verbo\", imitando deliberadamente el inicio de Génesis.",
+    "type": "historical"
   },
   {
-    "type": "historical",
-    "reference": "john 18",
-    "title": "Conexión Histórica",
-    "description": "Este pasaje se sitúa en un momento clave de la historia bíblica."
+    "reference": "Mateo 5:14-16",
+    "title": "Luz del Mundo",
+    "description": "Jesús llama a sus discípulos luz del mundo, tema que Juan desarrolla en el \"Yo Soy la luz del mundo\" de Jesús.",
+    "type": "thematic"
+  },
+  {
+    "reference": "Isaías 40:3-5",
+    "title": "Preparar el Camino",
+    "description": "Juan el Bautista cumple la profecía de Isaías del mensajero que prepara el camino del Señor.",
+    "type": "prophetic"
+  },
+  {
+    "reference": "Números 21:8-9",
+    "title": "La Serpiente de Bronce",
+    "description": "Jesús mismo usa este tipo: así como Moisés levantó la serpiente, el Hijo del Hombre debe ser levantado.",
+    "type": "typological"
+  },
+  {
+    "reference": "Ἀγάπη (Agape - Amor)",
+    "title": "Amor Incondicional",
+    "description": "El amor de Dios en Juan 3:16 usa ágape: amor de decisión, no de emoción. Base de toda la teología joanina.",
+    "type": "lexical"
   }
 ]

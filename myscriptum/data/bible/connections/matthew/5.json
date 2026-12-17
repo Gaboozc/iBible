@@ -1,14 +1,32 @@
 [
   {
-    "type": "thematic",
-    "reference": "Referencias temáticas en la Biblia",
-    "title": "Tema Central del Capítulo",
-    "description": "Este capítulo conecta con el tema general del libro de matthew."
+    "reference": "Éxodo 20:1-17",
+    "title": "Los Mandamientos del Sinaí",
+    "description": "El Sermón del Monte no cancela la ley del Sinaí sino la profundiza: Jesús es el nuevo Moisés en la nueva montaña.",
+    "type": "historical"
   },
   {
-    "type": "historical",
-    "reference": "matthew 5",
-    "title": "Conexión Histórica",
-    "description": "Este pasaje se sitúa en un momento clave de la historia bíblica."
+    "reference": "Deuteronomio 6:5",
+    "title": "El Gran Mandamiento",
+    "description": "Las bienaventuranzas y el amor al enemigo expresan el amor total a Dios y al prójimo del Shema.",
+    "type": "thematic"
+  },
+  {
+    "reference": "Miqueas 6:8",
+    "title": "Justicia, Misericordia y Humildad",
+    "description": "Miqueas resume la ética profética que el Sermón del Monte desarrolla: hacer justicia, amar misericordia, humillarse.",
+    "type": "prophetic"
+  },
+  {
+    "reference": "Santiago 2:8-13",
+    "title": "La Ley Real",
+    "description": "Santiago aplica el mandato de amar al prójimo (Mateo 5) a situaciones concretas de discriminación en la comunidad.",
+    "type": "typological"
+  },
+  {
+    "reference": "μακάριος (Makarios - Bienaventurado)",
+    "title": "Felicidad Divina",
+    "description": "No es felicidad emocional sino el estado de quien tiene el favor divino. Los dioses griegos eran makarios; ahora lo son los pobres de espíritu.",
+    "type": "lexical"
   }
 ]

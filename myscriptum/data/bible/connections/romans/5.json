@@ -1,14 +1,32 @@
 [
   {
-    "type": "thematic",
-    "reference": "Referencias temáticas en la Biblia",
-    "title": "Tema Central del Capítulo",
-    "description": "Este capítulo conecta con el tema general del libro de romans."
+    "reference": "Salmo 51:4",
+    "title": "Confesión de Pecado",
+    "description": "Pablo cita el salmo de David para mostrar que el juicio de Dios es siempre justo.",
+    "type": "historical"
   },
   {
-    "type": "historical",
-    "reference": "romans 5",
-    "title": "Conexión Histórica",
-    "description": "Este pasaje se sitúa en un momento clave de la historia bíblica."
+    "reference": "Hebreos 11:1-40",
+    "title": "Fe en el Antiguo Testamento",
+    "description": "El catálogo de fe en Hebreos ilustra la continuidad de la justificación por fe que Pablo argumenta en Romanos.",
+    "type": "thematic"
+  },
+  {
+    "reference": "Isaías 59:20-21",
+    "title": "El Redentor Vendrá a Sion",
+    "description": "Pablo cita esta promesa de Isaías para explicar el misterio de la salvación futura de Israel.",
+    "type": "prophetic"
+  },
+  {
+    "reference": "Levítico 16:1-34",
+    "title": "El Propiciatorio",
+    "description": "Pablo usa la palabra griega para \"propiciatorio\" del Día de la Expiación para describir la obra de Cristo.",
+    "type": "typological"
+  },
+  {
+    "reference": "Πίστις (Pistis - Fe)",
+    "title": "La Fe que Justifica",
+    "description": "La fe en Romanos no es mero asentimiento intelectual sino confianza total en la persona y obra de Cristo.",
+    "type": "lexical"
   }
 ]

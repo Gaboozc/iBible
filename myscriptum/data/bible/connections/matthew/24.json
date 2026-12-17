@@ -1,14 +1,32 @@
 [
   {
-    "type": "thematic",
-    "reference": "Referencias temáticas en la Biblia",
-    "title": "Tema Central del Capítulo",
-    "description": "Este capítulo conecta con el tema general del libro de matthew."
+    "reference": "Génesis 12:1-3",
+    "title": "Promesa Abrahímica",
+    "description": "Mateo abre con la genealogía de Abraham porque Jesús es el cumplimiento de la promesa de bendición a todas las naciones.",
+    "type": "historical"
   },
   {
-    "type": "historical",
-    "reference": "matthew 24",
-    "title": "Conexión Histórica",
-    "description": "Este pasaje se sitúa en un momento clave de la historia bíblica."
+    "reference": "Deuteronomio 6:4-5",
+    "title": "El Gran Mandamiento",
+    "description": "Jesús cita Deuteronomio cuando le preguntan cuál es el primer mandamiento, conectando la ley con el amor.",
+    "type": "thematic"
+  },
+  {
+    "reference": "Miqueas 5:2",
+    "title": "Belén como Lugar del Mesías",
+    "description": "El nacimiento en Belén cumple la profecía de Miqueas sobre el origen del gobernante de Israel.",
+    "type": "prophetic"
+  },
+  {
+    "reference": "Deuteronomio 18:15-19",
+    "title": "El Profeta como Moisés",
+    "description": "Moisés prometió un profeta como él. Mateo presenta a Jesús como el nuevo Moisés que da la ley del reino.",
+    "type": "typological"
+  },
+  {
+    "reference": "Εὐαγγέλιον (Euangelion - Buenas Noticias)",
+    "title": "El Evangelio del Reino",
+    "description": "Mateo usa esta palabra para describir el mensaje de Jesús sobre el reino de los cielos.",
+    "type": "lexical"
   }
 ]

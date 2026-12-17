@@ -1,14 +1,32 @@
 [
   {
-    "type": "thematic",
-    "reference": "Referencias temáticas en la Biblia",
-    "title": "Tema Central del Capítulo",
-    "description": "Este capítulo conecta con el tema general del libro de 3-john."
+    "reference": "Efesios 1:3-14",
+    "title": "El Propósito Eterno",
+    "description": "El plan de Dios revelado en Cristo abarca todas las épocas y da marco teológico a los escritos del NT.",
+    "type": "historical"
   },
   {
-    "type": "historical",
-    "reference": "3-john 1",
-    "title": "Conexión Histórica",
-    "description": "Este pasaje se sitúa en un momento clave de la historia bíblica."
+    "reference": "Hebreos 4:12",
+    "title": "La Palabra Viva",
+    "description": "La Palabra de Dios es viva, eficaz y más penetrante. Estos textos participan de esa naturaleza reveladora.",
+    "type": "thematic"
+  },
+  {
+    "reference": "Apocalipsis 22:18-20",
+    "title": "La Palabra Completa",
+    "description": "El cierre del canon bíblico apunta a la plenitud de la revelación divina culminada en Cristo.",
+    "type": "prophetic"
+  },
+  {
+    "reference": "Hebreos 1:1-2",
+    "title": "Revelación Final en el Hijo",
+    "description": "Los escritos apostólicos representan la revelación definitiva de Dios que no estaba disponible en el AT.",
+    "type": "typological"
+  },
+  {
+    "reference": "Πνεῦμα (Pneuma - Espíritu)",
+    "title": "El Espíritu de Dios",
+    "description": "La presencia activa de Dios en la nueva era. Promesa del AT, realidad del NT.",
+    "type": "lexical"
   }
 ]

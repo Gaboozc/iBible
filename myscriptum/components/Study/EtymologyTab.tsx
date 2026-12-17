@@ -15,6 +15,7 @@ interface EtymologyTabProps {
 export function EtymologyTab({ keyWords = [] }: EtymologyTabProps) {
   const [expandedEntry, setExpandedEntry] = useState<string | null>(null);
   const [expandedWord, setExpandedWord] = useState<number | null>(null);
+  const [expandedLongText, setExpandedLongText] = useState<Record<string, boolean>>({});
   const [query, setQuery] = useState('');
   const [realResults, setRealResults] = useState<RealLexiconEntry[]>([]);
   const [isPending, startTransition] = useTransition();
@@ -71,7 +72,9 @@ export function EtymologyTab({ keyWords = [] }: EtymologyTabProps) {
 
   const filteredLexicon = useMemo(() => {
     const trimmed = query.trim();
-    if (!trimmed) return [];
+    if (!trimmed) {
+      return { curated: [], extended: [] };
+    }
     const needle = normalize(trimmed);
 
     const curated = lexiconEntries.filter((entry) => {
@@ -90,7 +93,7 @@ export function EtymologyTab({ keyWords = [] }: EtymologyTabProps) {
       return normalize(haystack).includes(needle);
     });
 
-    const massive = realResults
+    const extended = realResults
       .map(mapRealToEtymologyEntry)
       .filter((entry) => {
         const haystack = [
@@ -108,17 +111,87 @@ export function EtymologyTab({ keyWords = [] }: EtymologyTabProps) {
         return normalize(haystack).includes(needle);
       });
 
-    const merged = [...curated, ...massive];
-    const unique = new Map<string, (typeof merged)[number]>();
-    merged.forEach((entry) => {
+    const curatedUnique = new Map<string, (typeof curated)[number]>();
+    curated.forEach((entry) => {
       const key = entry.strong ? `${entry.strong}-${entry.transliteration}` : entry.id;
-      if (!unique.has(key)) {
-        unique.set(key, entry);
+      if (!curatedUnique.has(key)) {
+        curatedUnique.set(key, entry);
       }
     });
 
-    return Array.from(unique.values());
+    const extendedUnique = new Map<string, (typeof extended)[number]>();
+    extended.forEach((entry) => {
+      const key = entry.strong ? `${entry.strong}-${entry.transliteration}` : entry.id;
+      if (!curatedUnique.has(key) && !extendedUnique.has(key)) {
+        extendedUnique.set(key, entry);
+      }
+    });
+
+    return {
+      curated: Array.from(curatedUnique.values()),
+      extended: Array.from(extendedUnique.values()),
+    };
   }, [query, realResults]);
+
+  const getOriginBadge = (language: string) => {
+    if (language === 'hebrew') return 'bg-amber-100 text-amber-800';
+    if (language === 'aramaic') return 'bg-purple-100 text-purple-800';
+    return 'bg-blue-100 text-blue-800';
+  };
+
+  const getOriginLabel = (language: string) => {
+    if (language === 'hebrew') return 'Hebrew';
+    if (language === 'aramaic') return 'Aramaic';
+    return 'Greek';
+  };
+
+  const renderCollapsibleText = (key: string, text: string) => {
+    if (text.length <= 200) {
+      return <p className="text-blue-900 text-sm md:text-base">{text}</p>;
+    }
+
+    const isExpanded = expandedLongText[key] === true;
+    return (
+      <div className="space-y-1">
+        <p className="text-blue-900 text-sm md:text-base">
+          {isExpanded ? text : `${text.slice(0, 200)}...`}
+        </p>
+        <button
+          type="button"
+          onClick={() => setExpandedLongText((prev) => ({ ...prev, [key]: !isExpanded }))}
+          className="text-xs text-blue-700 hover:text-blue-900 underline"
+        >
+          {isExpanded ? 'Ver menos' : 'Ver más'}
+        </button>
+      </div>
+    );
+  };
+
+  const handleEntryTriggerKeyDown = (
+    event: React.KeyboardEvent<HTMLButtonElement>,
+    entryId: string
+  ) => {
+    if (event.key === 'Enter' || event.key === ' ') {
+      event.preventDefault();
+      setExpandedEntry((prev) => (prev === entryId ? null : entryId));
+    }
+    if (event.key === 'Escape') {
+      setExpandedEntry(null);
+    }
+  };
+
+  const handleWordTriggerKeyDown = (
+    event: React.KeyboardEvent<HTMLButtonElement>,
+    index: number
+  ) => {
+    if (event.key === 'Enter' || event.key === ' ') {
+      event.preventDefault();
+      setExpandedWord((prev) => (prev === index ? null : index));
+    }
+    if (event.key === 'Escape') {
+      setExpandedWord(null);
+    }
+  };
 
   return (
     <div className="space-y-4 md:space-y-6">
@@ -132,7 +205,7 @@ export function EtymologyTab({ keyWords = [] }: EtymologyTabProps) {
       {/* Dictionary search */}
       <div className="bg-white border border-slate-200 rounded-lg p-3 md:p-4 space-y-3 md:space-y-4">
         <div className="flex items-center gap-2 text-xs md:text-sm font-semibold text-slate-700">
-          <Search className="h-4 w-4 text-slate-500 flex-shrink-0" />
+          <Search className="h-4 w-4 text-slate-600 flex-shrink-0" />
           <span>Diccionario etimologico (ES/EN) - cobertura ampliada</span>
         </div>
         <div className="relative">
@@ -146,17 +219,23 @@ export function EtymologyTab({ keyWords = [] }: EtymologyTabProps) {
         </div>
 
         {query.trim() === '' ? (
-          <div className="text-xs md:text-sm text-slate-500">Escribe para buscar en el diccionario.</div>
+          <div className="text-xs md:text-sm text-slate-600">Escribe para buscar en el diccionario.</div>
         ) : isPending ? (
-          <div className="text-xs md:text-sm text-slate-500">Buscando en el vocabulario ampliado...</div>
-        ) : filteredLexicon.length === 0 ? (
-          <div className="text-xs md:text-sm text-slate-500">Sin resultados para esa busqueda.</div>
+          <div className="text-xs md:text-sm text-slate-600">Buscando en el vocabulario ampliado...</div>
+        ) : filteredLexicon.curated.length === 0 && filteredLexicon.extended.length === 0 ? (
+          <div className="text-xs md:text-sm text-slate-600">Sin resultados para esa busqueda.</div>
         ) : (
           <div className="space-y-2 md:space-y-3">
-            {filteredLexicon.map((entry) => (
+            {filteredLexicon.curated.length > 0 && (
+              <div className="pt-1">
+                <p className="text-sm font-semibold text-slate-900">Resultados Curados</p>
+              </div>
+            )}
+            {filteredLexicon.curated.map((entry) => (
               <div key={entry.id} className="border border-slate-200 rounded-lg overflow-hidden">
                 <button
                   onClick={() => setExpandedEntry(expandedEntry === entry.id ? null : entry.id)}
+                  onKeyDown={(event) => handleEntryTriggerKeyDown(event, entry.id)}
                   className={`w-full p-3 md:p-4 flex items-start gap-3 hover:bg-slate-50 transition ${
                     expandedEntry === entry.id ? 'bg-blue-50' : ''
                   }`}
@@ -166,12 +245,15 @@ export function EtymologyTab({ keyWords = [] }: EtymologyTabProps) {
                     <div className="flex items-center gap-2 flex-wrap">
                       <span className="font-bold text-slate-900 text-base md:text-lg break-words">{entry.lemma}</span>
                       <span className="text-xs md:text-sm font-medium text-slate-600 italic">({entry.transliteration})</span>
+                      <span className={`text-[10px] px-2 py-0.5 rounded-full ${getOriginBadge(entry.language)}`}>
+                        {getOriginLabel(String(entry.language))}
+                      </span>
                       {entry.strong && (
                         <span className="text-xs font-mono bg-slate-100 px-2 py-0.5 rounded">{entry.strong}</span>
                       )}
                     </div>
                     <p className="text-xs md:text-sm text-slate-600 mt-1 line-clamp-2">ES: {entry.gloss_es}</p>
-                    <p className="text-xs md:text-sm text-slate-500 line-clamp-1">EN: {entry.gloss_en}</p>
+                    <p className="text-xs md:text-sm text-slate-600 line-clamp-1">EN: {entry.gloss_en}</p>
                   </div>
                   <div className={`text-slate-400 flex-shrink-0 mt-0.5 md:mt-1 transition-transform ${expandedEntry === entry.id ? 'rotate-180' : ''}`}>
                     <ChevronDown className="h-4 w-4 md:h-5 md:w-5" />
@@ -208,7 +290,7 @@ export function EtymologyTab({ keyWords = [] }: EtymologyTabProps) {
                     {entry.semantic_evolution && (
                       <div className="bg-blue-50 rounded-lg p-3 md:p-4 border border-blue-200">
                         <p className="text-xs font-semibold text-blue-900 uppercase mb-2">Evolucion Semantica</p>
-                        <p className="text-blue-900 text-sm md:text-base">{entry.semantic_evolution}</p>
+                        {renderCollapsibleText(`${entry.id}-semantic`, entry.semantic_evolution)}
                       </div>
                     )}
 
@@ -240,7 +322,7 @@ export function EtymologyTab({ keyWords = [] }: EtymologyTabProps) {
                             </p>
                           ))}
                           {entry.key_appearances.length > 5 && (
-                            <p className="text-xs md:text-sm text-slate-500 italic">
+                            <p className="text-xs md:text-sm text-slate-600 italic">
                               +{entry.key_appearances.length - 5} más apariciones
                             </p>
                           )}
@@ -269,6 +351,51 @@ export function EtymologyTab({ keyWords = [] }: EtymologyTabProps) {
                 )}
               </div>
             ))}
+
+            {filteredLexicon.extended.length > 0 && (
+              <div className="pt-3 border-t border-slate-200">
+                <p className="text-sm font-bold text-slate-900">Resultados Extendidos</p>
+              </div>
+            )}
+            {filteredLexicon.extended.map((entry) => (
+              <div key={entry.id} className="border border-slate-200 rounded-lg overflow-hidden">
+                <button
+                  onClick={() => setExpandedEntry(expandedEntry === entry.id ? null : entry.id)}
+                  onKeyDown={(event) => handleEntryTriggerKeyDown(event, entry.id)}
+                  className={`w-full p-3 md:p-4 flex items-start gap-3 hover:bg-slate-50 transition ${
+                    expandedEntry === entry.id ? 'bg-blue-50' : ''
+                  }`}
+                >
+                  <Languages className="h-4 md:h-5 w-4 md:w-5 text-blue-600 flex-shrink-0 mt-0.5 md:mt-1" />
+                  <div className="flex-1 text-left min-w-0">
+                    <div className="flex items-center gap-2 flex-wrap">
+                      <span className="font-bold text-slate-900 text-base md:text-lg break-words">{entry.lemma}</span>
+                      <span className="text-xs md:text-sm font-medium text-slate-600 italic">({entry.transliteration})</span>
+                      <span className={`text-[10px] px-2 py-0.5 rounded-full ${getOriginBadge(entry.language)}`}>
+                        {getOriginLabel(String(entry.language))}
+                      </span>
+                      {entry.strong && (
+                        <span className="text-xs font-mono bg-slate-100 px-2 py-0.5 rounded">{entry.strong}</span>
+                      )}
+                    </div>
+                    <p className="text-xs md:text-sm text-slate-600 mt-1 line-clamp-2">ES: {entry.gloss_es}</p>
+                    <p className="text-xs md:text-sm text-slate-600 line-clamp-1">EN: {entry.gloss_en}</p>
+                  </div>
+                  <div className={`text-slate-400 flex-shrink-0 mt-0.5 md:mt-1 transition-transform ${expandedEntry === entry.id ? 'rotate-180' : ''}`}>
+                    <ChevronDown className="h-4 w-4 md:h-5 md:w-5" />
+                  </div>
+                </button>
+
+                {expandedEntry === entry.id && (
+                  <div className="border-t border-slate-200 p-3 md:p-4 space-y-3 md:space-y-4 bg-slate-50">
+                    <div className="bg-amber-50 rounded-lg p-3 md:p-4 border border-amber-200">
+                      <p className="text-xs font-semibold text-amber-900 uppercase">Significado Teologico</p>
+                      {renderCollapsibleText(`${entry.id}-theology`, entry.theological_meaning || entry.usage_es || '')}
+                    </div>
+                  </div>
+                )}
+              </div>
+            ))}
           </div>
         )}
       </div>
@@ -277,7 +404,7 @@ export function EtymologyTab({ keyWords = [] }: EtymologyTabProps) {
       <div className="space-y-2 md:space-y-3">
         <div className="text-xs md:text-sm font-semibold text-slate-700">Palabras del capitulo</div>
         {!hasChapterWords ? (
-          <div className="text-xs md:text-sm text-slate-500">No hay palabras cargadas para este capitulo.</div>
+          <div className="text-xs md:text-sm text-slate-600">No hay palabras cargadas para este capitulo.</div>
         ) : (
           keyWords.map((word, idx) => (
             <div
@@ -287,6 +414,7 @@ export function EtymologyTab({ keyWords = [] }: EtymologyTabProps) {
               {/* Header clickeable */}
               <button
                 onClick={() => setExpandedWord(expandedWord === idx ? null : idx)}
+                onKeyDown={(event) => handleWordTriggerKeyDown(event, idx)}
                 className={`w-full p-3 md:p-4 flex items-start gap-3 hover:bg-slate-50 transition ${
                   expandedWord === idx ? 'bg-blue-50' : ''
                 }`}
@@ -373,7 +501,7 @@ export function EtymologyTab({ keyWords = [] }: EtymologyTabProps) {
                           </p>
                         ))}
                         {(word.keyAppearances as string[]).length > 5 && (
-                          <p className="text-xs md:text-sm text-slate-500 italic">
+                          <p className="text-xs md:text-sm text-slate-600 italic">
                             +{(word.keyAppearances as string[]).length - 5} más apariciones
                           </p>
                         )}

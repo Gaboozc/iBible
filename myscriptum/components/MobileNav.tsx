@@ -2,17 +2,18 @@
 
 import Link from 'next/link';
 import { usePathname } from 'next/navigation';
-import { Home, Library, BarChart3, BookMarked } from 'lucide-react';
+import { Home, Library, BarChart3, BookMarked, Search } from 'lucide-react';
 import { useLanguage } from '@/lib/contexts/LanguageContext';
 
 export function MobileNav() {
   const pathname = usePathname();
-  const { t } = useLanguage();
+  const { t, language } = useLanguage();
 
   const navItems = [
     { href: '/home', icon: Home, label: t('nav.home') },
     { href: '/library', icon: Library, label: t('nav.library') },
-    { href: '/my-notes', icon: BookMarked, label: 'Notes' },
+    { href: '/search', icon: Search, label: language === 'es' ? 'Buscar' : 'Search' },
+    { href: '/my-notes', icon: BookMarked, label: t('nav.notes') },
     { href: '/progress', icon: BarChart3, label: t('nav.progress') },
   ];
 
@@ -32,6 +33,7 @@ export function MobileNav() {
             <Link
               key={item.href}
               href={item.href}
+              aria-label={item.label}
               className={`flex flex-col items-center gap-1 px-4 py-2 rounded-xl transition-all min-w-[72px] ${
                 isActive
                   ? 'text-[#7A5B3A] bg-[#F4EFE6]'

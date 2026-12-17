@@ -1,14 +1,32 @@
 [
   {
-    "type": "thematic",
-    "reference": "Referencias temáticas en la Biblia",
-    "title": "Tema Central del Capítulo",
-    "description": "Este capítulo conecta con el tema general del libro de genesis."
+    "reference": "Hechos 7:1-8",
+    "title": "El Llamado de Abraham",
+    "description": "Esteban resume el llamado de Abram desde Ur y su obediencia como base de toda la historia de Israel.",
+    "type": "historical"
   },
   {
-    "type": "historical",
-    "reference": "genesis 12",
-    "title": "Conexión Histórica",
-    "description": "Este pasaje se sitúa en un momento clave de la historia bíblica."
+    "reference": "Hebreos 11:8-10",
+    "title": "Fe del Peregrino",
+    "description": "Abraham salió sin saber a dónde iba, esperando la ciudad con fundamentos cuyo arquitecto es Dios.",
+    "type": "thematic"
+  },
+  {
+    "reference": "Gálatas 3:6-9",
+    "title": "Todas las Naciones Bendecidas",
+    "description": "La promesa de Génesis 12:3 se cumple en Cristo: la bendición de Abraham alcanza a los gentiles por la fe.",
+    "type": "prophetic"
+  },
+  {
+    "reference": "Romanos 4:1-5",
+    "title": "Abraham Justificado por Fe",
+    "description": "Pablo usa a Abraham como ejemplo principal de que la justificación siempre fue por fe, no por obras.",
+    "type": "typological"
+  },
+  {
+    "reference": "לֶךְ לְךָ (Lech Lecha - Ve tú)",
+    "title": "El Mandato Divino",
+    "description": "Frase idiomática de énfasis: \"Ve tú mismo\". Implica separación completa e inicio de una nueva identidad.",
+    "type": "lexical"
   }
 ]

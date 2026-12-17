@@ -1,14 +1,32 @@
 [
   {
-    "type": "thematic",
-    "reference": "Referencias temáticas en la Biblia",
-    "title": "Tema Central del Capítulo",
-    "description": "Este capítulo conecta con el tema general del libro de colossians."
+    "reference": "Hechos 1:8",
+    "title": "La Misión hasta los Confines",
+    "description": "Este libro se enmarca en la misión apostólica que parte de Jerusalén y llega hasta los confines de la tierra.",
+    "type": "historical"
   },
   {
-    "type": "historical",
-    "reference": "colossians 4",
-    "title": "Conexión Histórica",
-    "description": "Este pasaje se sitúa en un momento clave de la historia bíblica."
+    "reference": "Hebreos 4:12",
+    "title": "La Palabra Viva",
+    "description": "La Palabra de Dios es viva, eficaz y más penetrante. Estos textos participan de esa naturaleza reveladora.",
+    "type": "thematic"
+  },
+  {
+    "reference": "Lucas 24:44-47",
+    "title": "Cumplimiento de Todo lo Escrito",
+    "description": "Jesús resucitado enseñó que los escritos sagrados hablan de él y de la misión de sus testigos.",
+    "type": "prophetic"
+  },
+  {
+    "reference": "Hebreos 1:1-2",
+    "title": "Revelación Final en el Hijo",
+    "description": "Los escritos apostólicos representan la revelación definitiva de Dios que no estaba disponible en el AT.",
+    "type": "typological"
+  },
+  {
+    "reference": "Πνεῦμα (Pneuma - Espíritu)",
+    "title": "El Espíritu de Dios",
+    "description": "La presencia activa de Dios en la nueva era. Promesa del AT, realidad del NT.",
+    "type": "lexical"
   }
 ]

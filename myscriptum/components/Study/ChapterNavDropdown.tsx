@@ -87,6 +87,7 @@ function ChapterNavDropdownInner({ currentBook, currentChapter, palette }: Props
       <button
         onClick={() => setIsOpen(!isOpen)}
         className="flex items-center gap-1 px-3 py-2 rounded-lg border transition text-xs sm:text-sm whitespace-nowrap font-medium"
+        aria-label={isOpen ? 'Cerrar navegación de capítulo' : 'Abrir navegación de capítulo'}
         style={{
           borderColor: palette.accent.primary,
           backgroundColor: isOpen ? palette.accent.secondary : 'transparent',

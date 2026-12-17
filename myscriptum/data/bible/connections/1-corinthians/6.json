@@ -1,14 +1,32 @@
 [
   {
-    "type": "thematic",
-    "reference": "Referencias temáticas en la Biblia",
-    "title": "Tema Central del Capítulo",
-    "description": "Este capítulo conecta con el tema general del libro de 1-corinthians."
+    "reference": "Hechos 1:8",
+    "title": "La Misión hasta los Confines",
+    "description": "Este libro se enmarca en la misión apostólica que parte de Jerusalén y llega hasta los confines de la tierra.",
+    "type": "historical"
   },
   {
-    "type": "historical",
-    "reference": "1-corinthians 6",
-    "title": "Conexión Histórica",
-    "description": "Este pasaje se sitúa en un momento clave de la historia bíblica."
+    "reference": "Juan 14:26",
+    "title": "El Espíritu Recuerda Todo",
+    "description": "El Espíritu Santo que guiaría a los apóstoles a toda verdad es el inspirador de los escritos apostólicos.",
+    "type": "thematic"
+  },
+  {
+    "reference": "Lucas 24:44-47",
+    "title": "Cumplimiento de Todo lo Escrito",
+    "description": "Jesús resucitado enseñó que los escritos sagrados hablan de él y de la misión de sus testigos.",
+    "type": "prophetic"
+  },
+  {
+    "reference": "Hebreos 1:1-2",
+    "title": "Revelación Final en el Hijo",
+    "description": "Los escritos apostólicos representan la revelación definitiva de Dios que no estaba disponible en el AT.",
+    "type": "typological"
+  },
+  {
+    "reference": "Χριστός (Christos - Cristo/Ungido)",
+    "title": "El Ungido de Dios",
+    "description": "El título central del NT. Es traducción del hebreo \"Mashiaj\" (Mesías). Jesús es el ungido esperado.",
+    "type": "lexical"
   }
 ]

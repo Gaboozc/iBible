@@ -1,14 +1,32 @@
 [
   {
-    "type": "thematic",
-    "reference": "Referencias temáticas en la Biblia",
-    "title": "Tema Central del Capítulo",
-    "description": "Este capítulo conecta con el tema general del libro de psalms."
+    "reference": "2 Samuel 7:1-17",
+    "title": "El Pacto Davídico",
+    "description": "Muchos salmos nacen de las promesas de Dios a David: su linaje, su trono y la casa de Dios.",
+    "type": "historical"
   },
   {
-    "type": "historical",
-    "reference": "psalms 76",
-    "title": "Conexión Histórica",
-    "description": "Este pasaje se sitúa en un momento clave de la historia bíblica."
+    "reference": "Colosenses 3:16",
+    "title": "La Palabra habitando en Riqueza",
+    "description": "La enseñanza y la adoración mutua en la comunidad cristiana incluye el canto de salmos.",
+    "type": "thematic"
+  },
+  {
+    "reference": "Mateo 21:9",
+    "title": "Hosanna - Salmo 118",
+    "description": "La multitud cita el Salmo 118 al recibir a Jesús en Jerusalén, reconociéndolo como el que viene en nombre del Señor.",
+    "type": "prophetic"
+  },
+  {
+    "reference": "Hebreos 1:5-14",
+    "title": "Salmos Aplicados al Hijo",
+    "description": "Hebreos cita múltiples salmos para demostrar la superioridad de Cristo sobre los ángeles.",
+    "type": "typological"
+  },
+  {
+    "reference": "תְּהִלִּים (Tehilim - Alabanzas)",
+    "title": "Título Hebreo",
+    "description": "El nombre hebreo del Salterio significa \"Alabanzas\", revelando el propósito central del libro.",
+    "type": "lexical"
   }
 ]

@@ -1,14 +1,32 @@
 [
   {
-    "type": "thematic",
-    "reference": "Referencias temáticas en la Biblia",
-    "title": "Tema Central del Capítulo",
-    "description": "Este capítulo conecta con el tema general del libro de mark."
+    "reference": "Isaías 40:3",
+    "title": "El Mensajero en el Desierto",
+    "description": "Marcos abre citando a Isaías: Juan el Bautista cumple la profecía del mensajero que prepara el camino.",
+    "type": "historical"
   },
   {
-    "type": "historical",
-    "reference": "mark 6",
-    "title": "Conexión Histórica",
-    "description": "Este pasaje se sitúa en un momento clave de la historia bíblica."
+    "reference": "Isaías 42:1-4",
+    "title": "El Siervo de Jehová",
+    "description": "Marcos enfatiza a Jesús como siervo activo, conectando con el \"Siervo Sufriente\" de Isaías.",
+    "type": "thematic"
+  },
+  {
+    "reference": "Daniel 7:13-14",
+    "title": "El Hijo del Hombre",
+    "description": "Jesús usa el título \"Hijo del Hombre\" de Daniel para describir su autoridad y su venida en gloria.",
+    "type": "prophetic"
+  },
+  {
+    "reference": "Jonás 1:4-16",
+    "title": "Calmar la Tormenta",
+    "description": "Jesús calmando el mar evoca a Jonás en la tormenta; pero Jesús no huye, sino que tiene autoridad sobre las aguas.",
+    "type": "typological"
+  },
+  {
+    "reference": "Εὐθύς (Euthys - En seguida)",
+    "title": "La Urgencia del Siervo",
+    "description": "Marcos usa esta palabra más de 40 veces. La acción inmediata define el ritmo del ministerio de Jesús como siervo.",
+    "type": "lexical"
   }
 ]

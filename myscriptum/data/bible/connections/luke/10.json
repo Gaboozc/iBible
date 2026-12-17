@@ -1,14 +1,32 @@
 [
   {
-    "type": "thematic",
-    "reference": "Referencias temáticas en la Biblia",
-    "title": "Tema Central del Capítulo",
-    "description": "Este capítulo conecta con el tema general del libro de luke."
+    "reference": "Isaías 61:1-2",
+    "title": "El Año de Gracia",
+    "description": "Jesús lee este texto de Isaías en la sinagoga de Nazaret y lo aplica a su propio ministerio.",
+    "type": "historical"
   },
   {
-    "type": "historical",
-    "reference": "luke 10",
-    "title": "Conexión Histórica",
-    "description": "Este pasaje se sitúa en un momento clave de la historia bíblica."
+    "reference": "Romanos 3:21-26",
+    "title": "Justificación del Pecador",
+    "description": "Las parábolas de la gracia en Lucas (hijo pródigo, fariseo y publicano) ilustran la justificación gratuita.",
+    "type": "thematic"
+  },
+  {
+    "reference": "Génesis 12:3",
+    "title": "Bendición para Todas las Naciones",
+    "description": "La misión universal de Lucas-Hechos es el cumplimiento de la promesa a Abraham: todas las familias serán bendecidas.",
+    "type": "prophetic"
+  },
+  {
+    "reference": "1 Reyes 17:8-24",
+    "title": "Elías y la Viuda",
+    "description": "Jesús cita a Elías y la viuda de Sarepta para mostrar que Dios siempre ha extendido gracia más allá de Israel.",
+    "type": "typological"
+  },
+  {
+    "reference": "Σωτήρ (Soter - Salvador)",
+    "title": "El Salvador Universal",
+    "description": "Lucas usa este título más que ningún otro evangelio, enfatizando la salvación para toda carne.",
+    "type": "lexical"
   }
 ]

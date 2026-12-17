@@ -1,14 +1,32 @@
 [
   {
-    "type": "thematic",
-    "reference": "Referencias temáticas en la Biblia",
-    "title": "Tema Central del Capítulo",
-    "description": "Este capítulo conecta con el tema general del libro de luke."
+    "reference": "Hechos 1:1-2",
+    "title": "Continuación en Hechos",
+    "description": "Lucas escribe tanto el evangelio como Hechos al mismo Teófilo, como volúmenes de una misma obra histórica.",
+    "type": "historical"
   },
   {
-    "type": "historical",
-    "reference": "luke 21",
-    "title": "Conexión Histórica",
-    "description": "Este pasaje se sitúa en un momento clave de la historia bíblica."
+    "reference": "Hechos 2:1-21",
+    "title": "El Espíritu Santo Prometido",
+    "description": "El Espíritu que llena a Jesús en Lucas 3-4 es el mismo Espíritu derramado en Pentecostés en Hechos.",
+    "type": "thematic"
+  },
+  {
+    "reference": "Isaías 49:6",
+    "title": "Luz para las Naciones",
+    "description": "Simeón aplica esta profecía a Jesús en la presentación en el templo: luz para revelación a los gentiles.",
+    "type": "prophetic"
+  },
+  {
+    "reference": "2 Reyes 5:1-14",
+    "title": "Eliseo y Naamán",
+    "description": "Jesús recuerda la sanidad del sirio Naamán para ilustrar que la gracia de Dios no se limita a su pueblo étnico.",
+    "type": "typological"
+  },
+  {
+    "reference": "Χάρις (Charis - Gracia)",
+    "title": "La Gracia del Evangelio",
+    "description": "Lucas usa charis para describir tanto la favor de Dios como el crecimiento de Jesús en gracia ante Dios y los hombres.",
+    "type": "lexical"
   }
 ]

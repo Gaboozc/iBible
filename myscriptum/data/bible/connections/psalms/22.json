@@ -1,14 +1,32 @@
 [
   {
-    "type": "thematic",
-    "reference": "Referencias temáticas en la Biblia",
-    "title": "Tema Central del Capítulo",
-    "description": "Este capítulo conecta con el tema general del libro de psalms."
+    "reference": "Mateo 27:46",
+    "title": "\"Dios mío, ¿por qué me has abandonado?\"",
+    "description": "Jesús citó la apertura del Salmo 22 desde la cruz, conectando su sufrimiento con la oración del salmista.",
+    "type": "thematic"
   },
   {
-    "type": "historical",
-    "reference": "psalms 22",
-    "title": "Conexión Histórica",
-    "description": "Este pasaje se sitúa en un momento clave de la historia bíblica."
+    "reference": "Mateo 27:35",
+    "title": "Repartieron mis Vestidos",
+    "description": "Los soldados repartieron las vestiduras de Jesús y echaron suertes, cumpliendo literalmente el v.18 del salmo.",
+    "type": "prophetic"
+  },
+  {
+    "reference": "Juan 19:24",
+    "title": "Cumplimiento de la Escritura",
+    "description": "Juan especifica que esto se hizo para que se cumpliera la escritura del Salmo 22, conectando profecía y realidad.",
+    "type": "typological"
+  },
+  {
+    "reference": "Hebreos 2:12",
+    "title": "Cristo Anuncia el Nombre de Dios",
+    "description": "Hebreos cita el Salmo 22:22 aplicándolo a Cristo, quien anuncia el nombre de Dios en medio de la congregación.",
+    "type": "historical"
+  },
+  {
+    "reference": "עָזַב (Azav - Abandonar)",
+    "title": "\"¿Por qué me has dejado?\"",
+    "description": "La apertura del Salmo usa el verbo \"abandonar\". Cristo lo citó en su idioma arameo desde la cruz: \"Eloi, Eloi, lama sabactani\".",
+    "type": "lexical"
   }
 ]

@@ -1,151 +1,69 @@
-# MyScriptum
+# MyScriptum (iBible)
 
-> *Una plataforma de estudio bíblico profundo que integra contexto histórico riguroso, análisis textual y reflexión espiritual.*
+Aplicacion web de estudio biblico con interfaz bilingue (es/en), lectura por capitulos, pestañas de analisis y progreso local del usuario.
 
----
+## Estado Real Del Proyecto
 
-## 🎯 Propósito
+- El producto activo vive en `myscriptum/` (Next.js App Router).
+- El contenido biblico se sirve desde JSON estatico en `myscriptum/public/data`.
+- No hay base de datos ni autenticacion en la aplicacion actual.
+- El progreso, notas y respuestas se guardan en `localStorage`.
 
-**MyScriptum** no es otra app de lectura bíblica. Es una herramienta de **formación bíblica seria** que:
+## Stack Actual
 
-- ✅ Coloca el **contexto histórico** antes del texto
-- ✅ Conecta capítulos con **eventos reales** (imperios, reyes, profetas)
-- ✅ Profundiza en **etimología hebrea/griega**
-- ✅ Muestra **conexiones intertextuales**
-- ✅ Guía reflexión con **preguntas socrátivas**
-- ✅ Completamente **bilingüe** (español e inglés)
+- Framework: Next.js 16 (App Router) + React 19 + TypeScript (strict)
+- Estilos/UI: Tailwind CSS v4 + componentes propios + Lucide/Radix
+- Backend: Route Handlers de Next.js para lectura de contenido estatico
+- Persistencia: `localStorage` en cliente
+- Deploy objetivo: Vercel
 
----
+## Estructura Principal
 
-## 📚 Documentación del Proyecto
+- `myscriptum/app` rutas de interfaz y API
+- `myscriptum/components` componentes de UI
+- `myscriptum/lib` loaders, storage local y utilidades
+- `myscriptum/data/bible` fuente de datos JSON
+- `myscriptum/public/data` datos copiados al build para consumo en runtime
 
-| Documento | Descripción |
-|-----------|-------------|
-| [**PROJECT_VISION.md**](PROJECT_VISION.md) | Visión completa, principios, características principales |
-| [**ARCHITECTURE.md**](ARCHITECTURE.md) | Arquitectura en capas, modelo conceptual, componentes |
-| [**TECH_STACK.md**](TECH_STACK.md) | Stack técnico: Next.js + Prisma + PostgreSQL |
-| [**SCHEMA_PRISMA.md**](SCHEMA_PRISMA.md) | Modelo de datos completo (13 tablas) |
-| [**CONTENT_PLAN.md**](CONTENT_PLAN.md) | Estrategia de contenido, libros prioritarios, ejemplos |
-| [**ROADMAP.md**](ROADMAP.md) | Pasos de implementación, milestones, timeline |
+## Funcionalidades Implementadas
 
----
+- Biblioteca biblica por testamento/libro/capitulo
+- Vista de estudio por capitulo con tabs:
+  - Contexto
+  - Texto
+  - Analisis
+  - Etimologia
+  - Conexiones
+  - Reflexion
+- Seleccion de version biblica (`rv1909` y `kjv`)
+- Versiculo del dia
+- Notas por capitulo y respuestas de reflexion
+- Seguimiento de progreso:
+  - capitulos leidos
+  - libros iniciados
+  - versiculos leidos (calculado desde capitulos marcados)
+  - dias activos de estudio
 
-## 🏗️ Stack Tecnológico
+## Ejecutar En Local
 
-```
-Frontend:  Next.js 14 + React + TypeScript + Tailwind CSS
-Backend:   Next.js API Routes + Prisma ORM
-Database:  PostgreSQL
-Hosting:   Vercel (frontend + backend) + Supabase/Neon (DB)
-```
+Desde `myscriptum/`:
 
----
-
-## 📖 Contenido MVP
-
-### Libros Priorizados:
-1. **Ezequiel** (48 capítulos) — Profético, exilio babilónico
-2. **Salmos seleccionados** (15-20) — Poético, contextos variados
-3. **Jonás** (4 capítulos) — Narrativo, tipología
-
-### Por cada capítulo:
-- Contexto histórico detallado (300+ palabras)
-- Análisis estructural
-- 5-10 palabras clave con etimología
-- 10-20 conexiones bíblicas
-- 8-12 preguntas reflexivas
-
----
-
-## 🎨 Características Principales
-
-### 1. Contexto Histórico por Capítulo
-Cada capítulo abre con:
-- Fecha exacta y evento histórico
-- Imperio dominante
-- Situación política
-- Estado espiritual del pueblo
-- Figuras clave (profetas, reyes)
-
-### 2. Timeline Interactiva
-Visualización cronológica que muestra:
-- Reyes, profetas y eventos superpuestos
-- Capítulos anclados a momentos históricos
-- Filtros por periodo, imperio, figura
-
-### 3. Flujo de Estudio Pedagógico
-```
-📜 Contexto histórico
-   ↓
-📖 Lectura bíblica
-   ↓
-🔍 Análisis estructural
-   ↓
-🧠 Etimología y palabras clave
-   ↓
-🔗 Conexiones bíblicas
-   ↓
-🤔 Preguntas reflexivas
+```bash
+npm install
+npm run dev
 ```
 
-### 4. Bilingüismo Completo
-- Interfaz en español/inglés
-- Todo el contenido traducido
-- Cambio instantáneo
+Verificacion:
 
----
+```bash
+npm run lint
+npm run build
+```
 
-## 🚀 Estado Actual
+## Notas Sobre Documentacion Del Root
 
-**Fase:** Planificación y Diseño ✅
+Los documentos en la raiz (`ARCHITECTURE.md`, `TECH_STACK.md`, etc.) contienen parte de la vision y planes historicos. Algunos apartados describen una arquitectura futura (DB/Auth) que aun no esta integrada en la app actual.
 
-### Completado:
-- ✅ Visión del proyecto definida
-- ✅ Arquitectura diseñada
-- ✅ Stack técnico seleccionado
-- ✅ Modelo de datos especificado
-- ✅ Plan de contenido establecido
+## Repositorio
 
-### Próximos Pasos:
-- [ ] Inicializar proyecto Next.js
-- [ ] Configurar Prisma + PostgreSQL
-- [ ] Crear componentes UI base
-- [ ] Desarrollar API routes
-- [ ] Poblar BD con Ezequiel 1 (piloto)
-
-Ver [ROADMAP.md](ROADMAP.md) para detalles.
-
----
-
-## 👥 Target Users
-
-- Estudiantes de Biblia serios
-- Líderes religiosos y pastores
-- Académicos y estudiosos
-- Personas que buscan formación profunda
-
-**NO es para:** Lectura devocional casual o "versículo del día"
-
----
-
-## 🌍 Idiomas
-
-- **Español** (primario)
-- **Inglés** (versión completa paralela)
-
----
-
-## 📄 Licencia
-
-Por definir (considerar MIT o GPL para código, contenido separado)
-
----
-
-## 👨‍💻 Contacto
-
-**Repositorio:** [Gaboozc/iBible](https://github.com/Gaboozc/iBible)  
-**Branch Principal:** `main`
-
----
-
-*"La Biblia no es un libro para leer casualmente, sino para estudiar profundamente."*
+- Repo: https://github.com/Gaboozc/iBible

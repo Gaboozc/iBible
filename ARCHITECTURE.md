@@ -1,5 +1,10 @@
 # Arquitectura Integral — MyScriptum
 
+> **⚠️ Documento de visión — NO implementado (a 2026-06-23).**
+> Describe la arquitectura *objetivo* (base de datos, autenticación, sincronización), **no** el estado actual del código.
+> La app activa funciona con **datos estáticos** en `myscriptum/public/data` y **`localStorage`**, sin base de datos ni auth.
+> Estado real y stack actual: ver [README.md](README.md) y [STATUS_REPORT_2026-04-22.md](STATUS_REPORT_2026-04-22.md).
+
 ## 1. Arquitectura Conceptual en Capas
 
 ```

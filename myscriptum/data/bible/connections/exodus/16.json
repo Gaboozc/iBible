@@ -1,14 +1,32 @@
 [
   {
-    "type": "thematic",
-    "reference": "Referencias temáticas en la Biblia",
-    "title": "Tema Central del Capítulo",
-    "description": "Este capítulo conecta con el tema general del libro de exodus."
+    "reference": "Salmos 105:23-45",
+    "title": "Salmo Histórico del Éxodo",
+    "description": "El salmo recuerda las maravillas de Dios en Egipto y la liberación del pueblo.",
+    "type": "historical"
   },
   {
-    "type": "historical",
-    "reference": "exodus 16",
-    "title": "Conexión Histórica",
-    "description": "Este pasaje se sitúa en un momento clave de la historia bíblica."
+    "reference": "Juan 1:29",
+    "title": "El Cordero de Dios",
+    "description": "Juan el Bautista llama a Jesús \"el Cordero de Dios\", eco directo del cordero pascual del Éxodo.",
+    "type": "thematic"
+  },
+  {
+    "reference": "1 Corintios 10:1-11",
+    "title": "El Desierto como Prefiguración",
+    "description": "Los eventos del éxodo son \"ejemplos\" para la iglesia: la nube, el mar, el maná y la roca espiritual.",
+    "type": "prophetic"
+  },
+  {
+    "reference": "Hebreos 9:1-14",
+    "title": "El Tabernáculo y el Santuario Celestial",
+    "description": "El tabernáculo del Éxodo es \"sombra de los bienes venideros\", prefiguración del santuario celestial de Cristo.",
+    "type": "typological"
+  },
+  {
+    "reference": "פֶּסַח (Pesaj - Pascua)",
+    "title": "La Pascua",
+    "description": "Término central del Éxodo. La raíz significa \"pasar por encima\", describiendo la protección divina sobre Israel.",
+    "type": "lexical"
   }
 ]

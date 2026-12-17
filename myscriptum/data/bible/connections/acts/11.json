@@ -1,14 +1,32 @@
 [
   {
-    "type": "thematic",
-    "reference": "Referencias temáticas en la Biblia",
-    "title": "Tema Central del Capítulo",
-    "description": "Este capítulo conecta con el tema general del libro de acts."
+    "reference": "Génesis 12:1-3",
+    "title": "La Misión Abrahámica",
+    "description": "La expansión de Hechos hacia judíos y gentiles es el cumplimiento de la promesa de bendición a todas las familias.",
+    "type": "historical"
   },
   {
-    "type": "historical",
-    "reference": "acts 11",
-    "title": "Conexión Histórica",
-    "description": "Este pasaje se sitúa en un momento clave de la historia bíblica."
+    "reference": "Romanos 1:16",
+    "title": "Al Judío Primeramente",
+    "description": "La estrategia misionera de Hechos (sinagoga primero, luego gentiles) refleja el principio de Romanos 1:16.",
+    "type": "thematic"
+  },
+  {
+    "reference": "Amós 9:11-12",
+    "title": "Restauración de la Casa de David",
+    "description": "Santiago cita a Amós en el Concilio de Jerusalén para demostrar que la inclusión de gentiles era plan divino.",
+    "type": "prophetic"
+  },
+  {
+    "reference": "Éxodo 19:16-20",
+    "title": "El Fuego del Sinaí",
+    "description": "Las lenguas de fuego de Pentecostés recuerdan la presencia de Dios en el Sinaí con fuego y viento.",
+    "type": "typological"
+  },
+  {
+    "reference": "Βαπτίζω (Baptizo - Bautizar)",
+    "title": "El Bautismo en el Nombre",
+    "description": "En Hechos el bautismo en el nombre de Jesús marca entrada a la comunidad del Espíritu.",
+    "type": "lexical"
   }
 ]

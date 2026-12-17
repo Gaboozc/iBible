@@ -1,5 +1,10 @@
 # Selección de Stack Técnico — MyScriptum
 
+> **⚠️ Documento de visión — NO implementado (a 2026-06-23).**
+> Describe el stack *objetivo* (Prisma + PostgreSQL + autenticación). El `package.json` actual **no** incluye Prisma, `@prisma/client` ni NextAuth.
+> Stack real en uso: Next.js 16 (App Router) + React 19 + TypeScript + Tailwind 4 + Radix, con datos estáticos JSON y `localStorage`.
+> Ver [README.md](README.md) para el stack actual confirmado.
+
 ## Análisis de Requisitos de la App
 
 Basado en la arquitectura ya definida:

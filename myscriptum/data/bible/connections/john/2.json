@@ -1,14 +1,32 @@
 [
   {
-    "type": "thematic",
-    "reference": "Referencias temáticas en la Biblia",
-    "title": "Tema Central del Capítulo",
-    "description": "Este capítulo conecta con el tema general del libro de john."
+    "reference": "1 Juan 1:1-4",
+    "title": "El Testimonio del Testigo Ocular",
+    "description": "La primera carta de Juan complementa el evangelio confirmando que el autor vio, oyó y tocó al Verbo encarnado.",
+    "type": "historical"
   },
   {
-    "type": "historical",
-    "reference": "john 2",
-    "title": "Conexión Histórica",
-    "description": "Este pasaje se sitúa en un momento clave de la historia bíblica."
+    "reference": "Hebreos 1:1-3",
+    "title": "El Verbo y la Revelación Divina",
+    "description": "Hebreos también presenta a Cristo como la revelación definitiva de Dios, complementando el prólogo de Juan.",
+    "type": "thematic"
+  },
+  {
+    "reference": "Isaías 53:1",
+    "title": "¿Quién Creyó?",
+    "description": "Juan cita a Isaías para explicar la incredulidad de Israel ante las señales de Jesús.",
+    "type": "prophetic"
+  },
+  {
+    "reference": "Éxodo 16:4",
+    "title": "El Maná y el Pan de Vida",
+    "description": "Jesús se presenta como el verdadero maná: el pan de vida que Dios da desde el cielo.",
+    "type": "typological"
+  },
+  {
+    "reference": "Ἀγάπη (Agape - Amor)",
+    "title": "Amor Incondicional",
+    "description": "El amor de Dios en Juan 3:16 usa ágape: amor de decisión, no de emoción. Base de toda la teología joanina.",
+    "type": "lexical"
   }
 ]

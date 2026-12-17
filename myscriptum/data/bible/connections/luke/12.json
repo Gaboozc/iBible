@@ -1,14 +1,32 @@
 [
   {
-    "type": "thematic",
-    "reference": "Referencias temáticas en la Biblia",
-    "title": "Tema Central del Capítulo",
-    "description": "Este capítulo conecta con el tema general del libro de luke."
+    "reference": "Hechos 1:1-2",
+    "title": "Continuación en Hechos",
+    "description": "Lucas escribe tanto el evangelio como Hechos al mismo Teófilo, como volúmenes de una misma obra histórica.",
+    "type": "historical"
   },
   {
-    "type": "historical",
-    "reference": "luke 12",
-    "title": "Conexión Histórica",
-    "description": "Este pasaje se sitúa en un momento clave de la historia bíblica."
+    "reference": "Hechos 2:1-21",
+    "title": "El Espíritu Santo Prometido",
+    "description": "El Espíritu que llena a Jesús en Lucas 3-4 es el mismo Espíritu derramado en Pentecostés en Hechos.",
+    "type": "thematic"
+  },
+  {
+    "reference": "Génesis 12:3",
+    "title": "Bendición para Todas las Naciones",
+    "description": "La misión universal de Lucas-Hechos es el cumplimiento de la promesa a Abraham: todas las familias serán bendecidas.",
+    "type": "prophetic"
+  },
+  {
+    "reference": "1 Reyes 17:8-24",
+    "title": "Elías y la Viuda",
+    "description": "Jesús cita a Elías y la viuda de Sarepta para mostrar que Dios siempre ha extendido gracia más allá de Israel.",
+    "type": "typological"
+  },
+  {
+    "reference": "Χάρις (Charis - Gracia)",
+    "title": "La Gracia del Evangelio",
+    "description": "Lucas usa charis para describir tanto la favor de Dios como el crecimiento de Jesús en gracia ante Dios y los hombres.",
+    "type": "lexical"
   }
 ]

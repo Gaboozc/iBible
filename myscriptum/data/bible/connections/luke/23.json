@@ -1,14 +1,32 @@
 [
   {
-    "type": "thematic",
-    "reference": "Referencias temáticas en la Biblia",
-    "title": "Tema Central del Capítulo",
-    "description": "Este capítulo conecta con el tema general del libro de luke."
+    "reference": "Malaquías 4:5-6",
+    "title": "El Elías que Vendrá",
+    "description": "Juan el Bautista cumple la promesa de Malaquías de Elías que prepara el regreso del pueblo a Dios.",
+    "type": "historical"
   },
   {
-    "type": "historical",
-    "reference": "luke 23",
-    "title": "Conexión Histórica",
-    "description": "Este pasaje se sitúa en un momento clave de la historia bíblica."
+    "reference": "Efesios 2:11-22",
+    "title": "La Inclusión de los Gentiles",
+    "description": "Lucas destaca la inclusión de gentiles, samaritanos y mujeres, preludio de la misión universal de Hechos y Pablo.",
+    "type": "thematic"
+  },
+  {
+    "reference": "Isaías 49:6",
+    "title": "Luz para las Naciones",
+    "description": "Simeón aplica esta profecía a Jesús en la presentación en el templo: luz para revelación a los gentiles.",
+    "type": "prophetic"
+  },
+  {
+    "reference": "2 Reyes 5:1-14",
+    "title": "Eliseo y Naamán",
+    "description": "Jesús recuerda la sanidad del sirio Naamán para ilustrar que la gracia de Dios no se limita a su pueblo étnico.",
+    "type": "typological"
+  },
+  {
+    "reference": "Εἰρήνη (Eirene - Paz)",
+    "title": "Paz Mesiánica",
+    "description": "Los ángeles anuncian paz al nacer Jesús; el shalom mesiánico que trae abarca sanidad, perdón y reconciliación.",
+    "type": "lexical"
   }
 ]

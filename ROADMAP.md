@@ -1,5 +1,11 @@
 # Roadmap de Implementación — MyScriptum
 
+> **⚠️ Roadmap aspiracional — parcialmente desactualizado (a 2026-06-23).**
+> Varias fases asumen Prisma + PostgreSQL + autenticación que **aún no se han construido**.
+> Lo realmente entregado hoy: app Next.js con datos estáticos, estudio por capítulos, búsqueda/concordancia,
+> diccionario, profecías, timeline, planes, memorización y diario — todo con persistencia en `localStorage`.
+> Estado real verificado: ver [README.md](README.md) y [STATUS_REPORT_2026-04-22.md](STATUS_REPORT_2026-04-22.md).
+
 ## 🎯 Visión General
 
 Este documento define los pasos concretos para llevar MyScriptum de la planificación a producción.

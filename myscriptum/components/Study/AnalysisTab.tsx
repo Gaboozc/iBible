@@ -1,6 +1,8 @@
 'use client';
 
-import { Lightbulb, Repeat } from 'lucide-react';
+import { Lightbulb, Repeat, ChevronDown, ChevronUp } from 'lucide-react';
+import { useState } from 'react';
+import { SkeletonBlock } from '@/components/ui/SkeletonBlock';
 
 interface StructuralSection {
   verses: string;
@@ -23,10 +25,39 @@ interface StructuralAnalysis {
 
 interface AnalysisTabProps {
   structuralAnalysis?: StructuralAnalysis;
-  isActive?: boolean;
+  isLoading?: boolean;
 }
 
-export function AnalysisTab({ structuralAnalysis, isActive = true }: AnalysisTabProps) {
+export function AnalysisTab({ structuralAnalysis, isLoading }: AnalysisTabProps) {
+  const [collapsedSections, setCollapsedSections] = useState<Record<number, boolean>>({});
+
+  const toggleSection = (index: number) => {
+    setCollapsedSections((prev) => ({ ...prev, [index]: !prev[index] }));
+  };
+
+  if (isLoading) {
+    return (
+      <div className="space-y-4 sm:space-y-6" aria-busy="true" aria-label="Cargando análisis">
+        <div className="space-y-2">
+          <SkeletonBlock height="1.5rem" width="60%" />
+          <SkeletonBlock height="0.875rem" width="75%" />
+        </div>
+        {[...Array(3)].map((_, i) => (
+          <div key={i} className="bg-white border border-slate-200 rounded-lg p-4 sm:p-6 space-y-3">
+            <div className="flex gap-3">
+              <SkeletonBlock height="2rem" width="2rem" className="rounded-full flex-shrink-0" />
+              <div className="flex-1 space-y-2">
+                <SkeletonBlock height="1rem" width="55%" />
+                <SkeletonBlock height="0.875rem" />
+                <SkeletonBlock height="0.875rem" width="85%" />
+              </div>
+            </div>
+          </div>
+        ))}
+      </div>
+    );
+  }
+
   if (!structuralAnalysis) {
     return (
       <div className="py-12 text-center text-slate-600">
@@ -49,28 +80,46 @@ export function AnalysisTab({ structuralAnalysis, isActive = true }: AnalysisTab
       <div className="space-y-3 sm:space-y-4">
         {structuralAnalysis.sections.map((section, idx) => (
           <div key={idx} className="bg-white border border-slate-200 rounded-lg p-4 sm:p-6 space-y-3">
-            <div className="flex items-start gap-3">
-              <div className="flex items-center justify-center h-7 w-7 sm:h-8 sm:w-8 rounded-full bg-blue-100 flex-shrink-0">
-                <span className="text-xs sm:text-sm font-bold text-blue-600">{idx + 1}</span>
+            <div className="flex items-start gap-3 justify-between">
+              <div className="flex items-start gap-3 flex-1">
+                <div className="flex items-center justify-center h-7 w-7 sm:h-8 sm:w-8 rounded-full bg-blue-100 flex-shrink-0">
+                  <span className="text-xs sm:text-sm font-bold text-blue-600">{idx + 1}</span>
+                </div>
+                <div className="flex-1">
+                  <h3 className="text-base sm:text-lg font-semibold text-slate-900">
+                    {section.title}
+                    <span className="text-xs sm:text-sm font-normal text-slate-600 ml-2">
+                      ({section.verses})
+                    </span>
+                  </h3>
+                </div>
               </div>
-              <div className="flex-1">
-                <h3 className="text-base sm:text-lg font-semibold text-slate-900">
-                  {section.title}
-                  <span className="text-xs sm:text-sm font-normal text-slate-500 ml-2">
-                    ({section.verses})
-                  </span>
-                </h3>
-              </div>
+              <button
+                type="button"
+                onClick={() => toggleSection(idx)}
+                className="p-1 rounded hover:bg-slate-100 text-slate-600"
+                aria-label={collapsedSections[idx] ? 'Expandir sección' : 'Colapsar sección'}
+              >
+                {collapsedSections[idx] ? <ChevronDown className="h-5 w-5" /> : <ChevronUp className="h-5 w-5" />}
+              </button>
             </div>
 
-            <p className="text-sm sm:text-base text-slate-700 sm:ml-11 leading-relaxed">{section.description}</p>
-
-            <div className="sm:ml-11 bg-amber-50 border border-amber-200 rounded p-3">
-              <p className="text-xs sm:text-sm">
-                <span className="font-semibold text-amber-900">Significado:</span>{' '}
-                <span className="text-amber-800">{section.significance}</span>
+            {collapsedSections[idx] ? (
+              <p className="text-sm text-slate-600 sm:ml-11 line-clamp-1">
+                {section.description}
               </p>
-            </div>
+            ) : (
+              <>
+                <p className="text-sm sm:text-base text-slate-700 sm:ml-11 leading-relaxed">{section.description}</p>
+
+                <div className="sm:ml-11 bg-amber-50 border border-amber-200 rounded p-3">
+                  <p className="text-xs sm:text-sm">
+                    <span className="font-semibold text-amber-900">Significado:</span>{' '}
+                    <span className="text-amber-800">{section.significance}</span>
+                  </p>
+                </div>
+              </>
+            )}
           </div>
         ))}
       </div>

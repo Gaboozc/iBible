@@ -1,14 +1,32 @@
 [
   {
-    "type": "thematic",
-    "reference": "Referencias temáticas en la Biblia",
-    "title": "Tema Central del Capítulo",
-    "description": "Este capítulo conecta con el tema general del libro de jeremiah."
+    "reference": "2 Reyes 23:31-25:21",
+    "title": "La Caída de Jerusalén",
+    "description": "Los eventos que Jeremías vivió y profetizó: reyes infieles, invasión babilónica y destrucción del templo.",
+    "type": "historical"
   },
   {
-    "type": "historical",
-    "reference": "jeremiah 36",
-    "title": "Conexión Histórica",
-    "description": "Este pasaje se sitúa en un momento clave de la historia bíblica."
+    "reference": "Hebreos 8:8-12",
+    "title": "El Nuevo Pacto",
+    "description": "El escritor de Hebreos cita Jeremías 31 extensamente para mostrar que Cristo es mediador del nuevo pacto prometido.",
+    "type": "thematic"
+  },
+  {
+    "reference": "Mateo 2:17-18",
+    "title": "El Llanto de Raquel",
+    "description": "Jeremías 31:15 es citado por Mateo para el llanto de Belén cuando Herodes mata a los niños.",
+    "type": "prophetic"
+  },
+  {
+    "reference": "1 Timoteo 2:5",
+    "title": "Un Solo Mediador",
+    "description": "Jeremías buscó ser intercesor por el pueblo; Cristo es el único mediador del nuevo pacto que Jeremías anunció.",
+    "type": "typological"
+  },
+  {
+    "reference": "בְּרִית חֲדָשָׁה (Berit Hadasha - Nuevo Pacto)",
+    "title": "El Pacto Nuevo",
+    "description": "La única aparición del término \"nuevo pacto\" en el Antiguo Testamento. Jeremías 31:31 anuncia la renovación radical.",
+    "type": "lexical"
   }
 ]

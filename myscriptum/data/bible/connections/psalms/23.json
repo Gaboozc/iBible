@@ -1,14 +1,32 @@
 [
   {
-    "type": "thematic",
-    "reference": "Referencias temáticas en la Biblia",
-    "title": "Tema Central del Capítulo",
-    "description": "Este capítulo conecta con el tema general del libro de psalms."
+    "reference": "Ezequiel 34:11-16",
+    "title": "El Pastor Busca sus Ovejas",
+    "description": "Dios promete ser pastor de Israel, buscando a las perdidas, sanando a las enfermas: fondo del Salmo 23.",
+    "type": "historical"
   },
   {
-    "type": "historical",
-    "reference": "psalms 23",
-    "title": "Conexión Histórica",
-    "description": "Este pasaje se sitúa en un momento clave de la historia bíblica."
+    "reference": "Juan 10:1-16",
+    "title": "Jesús el Buen Pastor",
+    "description": "Jesús aplica el Salmo 23 a sí mismo: \"Yo soy el buen pastor. El buen pastor da su vida por las ovejas.\"",
+    "type": "thematic"
+  },
+  {
+    "reference": "Apocalipsis 7:17",
+    "title": "El Cordero Pastor",
+    "description": "En el cielo, el Cordero los pastoreará y los guiará a fuentes de aguas de vida: cumplimiento escatológico del salmo.",
+    "type": "prophetic"
+  },
+  {
+    "reference": "Hebreos 13:20-21",
+    "title": "El Gran Pastor de las Ovejas",
+    "description": "El Dios de paz trajo al gran Pastor de las ovejas, Jesucristo, de entre los muertos mediante la sangre del pacto eterno.",
+    "type": "typological"
+  },
+  {
+    "reference": "רֹעֶה (Roeh - Pastor)",
+    "title": "Jehová como Pastor",
+    "description": "La imagen del pastor de ovejas era central en el mundo antiguo. Aplicarla a Dios afirma providencia personal e íntima.",
+    "type": "lexical"
   }
 ]

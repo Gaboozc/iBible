@@ -1,4 +1,5 @@
 // Storage for verse-specific notes
+import { STORAGE_KEYS } from './keys';
 
 export interface VerseNote {
   id: string; // UUID
@@ -17,7 +18,7 @@ export interface VersesWithNotes {
   noteCount: number;
 }
 
-const NOTES_STORAGE_KEY = 'ibible:verse-notes';
+const NOTES_STORAGE_KEY = STORAGE_KEYS.verseNotes;
 
 function generateId(): string {
   return `${Date.now()}-${Math.random().toString(36).substr(2, 9)}`;
@@ -25,8 +26,12 @@ function generateId(): string {
 
 function getAllNotes(): VerseNote[] {
   if (typeof window === 'undefined') return [];
-  const stored = localStorage.getItem(NOTES_STORAGE_KEY);
-  return stored ? JSON.parse(stored) : [];
+  try {
+    const stored = localStorage.getItem(NOTES_STORAGE_KEY);
+    return stored ? (JSON.parse(stored) as VerseNote[]) : [];
+  } catch {
+    return [];
+  }
 }
 
 function saveAllNotes(notes: VerseNote[]): void {

@@ -1,14 +1,32 @@
 [
   {
-    "type": "thematic",
-    "reference": "Referencias temáticas en la Biblia",
-    "title": "Tema Central del Capítulo",
-    "description": "Este capítulo conecta con el tema general del libro de daniel."
+    "reference": "2 Crónicas 36:5-7",
+    "title": "El Primer Exilio",
+    "description": "Daniel fue llevado a Babilonia en la primera deportación bajo Joacim, contexto histórico de todo su ministerio.",
+    "type": "historical"
   },
   {
-    "type": "historical",
-    "reference": "daniel 6",
-    "title": "Conexión Histórica",
-    "description": "Este pasaje se sitúa en un momento clave de la historia bíblica."
+    "reference": "Apocalipsis 13:1-10",
+    "title": "La Bestia del Mar",
+    "description": "La bestia de Apocalipsis retoma las cuatro bestias de Daniel 7, aplicándolas al poder imperial perseguidor.",
+    "type": "thematic"
+  },
+  {
+    "reference": "Lucas 1:26-33",
+    "title": "El Arcángel Gabriel",
+    "description": "Gabriel anuncia el nacimiento de Jesús a María, el mismo ángel que interpretó visiones a Daniel.",
+    "type": "prophetic"
+  },
+  {
+    "reference": "1 Pedro 1:6-7",
+    "title": "Fe Probada como Oro",
+    "description": "La fidelidad de Daniel en el horno y el foso tipifica la fe probada que produce carácter resistente.",
+    "type": "typological"
+  },
+  {
+    "reference": "בַּר אֱנָשׁ (Bar Enash - Hijo del Hombre)",
+    "title": "El Hijo del Hombre Arameo",
+    "description": "Figura celestial en Daniel 7 a quien se da dominio eterno. Jesús adopta este título como su autodesignación preferida.",
+    "type": "lexical"
   }
 ]

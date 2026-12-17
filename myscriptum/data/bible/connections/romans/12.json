@@ -1,14 +1,32 @@
 [
   {
-    "type": "thematic",
-    "reference": "Referencias temáticas en la Biblia",
-    "title": "Tema Central del Capítulo",
-    "description": "Este capítulo conecta con el tema general del libro de romans."
+    "reference": "Génesis 15:6",
+    "title": "Abrahán Contado por Justo",
+    "description": "Pablo basa toda su argumentación sobre la justificación por fe en este texto fundamental de Génesis.",
+    "type": "historical"
   },
   {
-    "type": "historical",
-    "reference": "romans 12",
-    "title": "Conexión Histórica",
-    "description": "Este pasaje se sitúa en un momento clave de la historia bíblica."
+    "reference": "Gálatas 3:6-14",
+    "title": "Justificación por Fe",
+    "description": "Pablo desarrolla en Gálatas el mismo argumento de Romanos sobre la fe de Abraham y la ley.",
+    "type": "thematic"
+  },
+  {
+    "reference": "Isaías 52:7",
+    "title": "Los Pies del Evangelizador",
+    "description": "Pablo cita Isaías para mostrar que la predicación del evangelio era parte del plan profético de Dios.",
+    "type": "prophetic"
+  },
+  {
+    "reference": "Génesis 5:1-32",
+    "title": "Adán como Tipo",
+    "description": "Pablo presenta a Adán como \"tipo del que había de venir\": Cristo es el Adán definitivo que trae vida.",
+    "type": "typological"
+  },
+  {
+    "reference": "Δικαιοσύνη (Dikaiosyne - Justicia)",
+    "title": "La Justicia de Dios",
+    "description": "Palabra central de Romanos. Aparece más de 30 veces. Es a la vez atributo de Dios y don para el creyente.",
+    "type": "lexical"
   }
 ]

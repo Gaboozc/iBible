@@ -1,14 +1,32 @@
 [
   {
-    "type": "thematic",
-    "reference": "Referencias temáticas en la Biblia",
-    "title": "Tema Central del Capítulo",
-    "description": "Este capítulo conecta con el tema general del libro de 1-samuel."
+    "reference": "Nehemías 9:1-38",
+    "title": "Confesión Nacional",
+    "description": "Israel confiesa los hechos de la historia de la salvación que incluye los eventos de este libro.",
+    "type": "historical"
   },
   {
-    "type": "historical",
-    "reference": "1-samuel 26",
-    "title": "Conexión Histórica",
-    "description": "Este pasaje se sitúa en un momento clave de la historia bíblica."
+    "reference": "Salmo 119:105",
+    "title": "La Palabra como Lámpara",
+    "description": "El Salterio celebra la ley de Dios como guía para el camino, principio que este libro expresa en su contexto.",
+    "type": "thematic"
+  },
+  {
+    "reference": "Lucas 24:44-47",
+    "title": "Todo lo Escrito en la Ley y los Profetas",
+    "description": "Jesús resucitado enseñó que todo lo escrito en la Ley de Moisés, los Profetas y los Salmos habla de él.",
+    "type": "prophetic"
+  },
+  {
+    "reference": "Colosenses 2:16-17",
+    "title": "Sombra de lo por Venir",
+    "description": "Las prácticas y eventos del Antiguo Testamento son sombra de los bienes venideros; la realidad es Cristo.",
+    "type": "typological"
+  },
+  {
+    "reference": "שָׁלוֹם (Shalom - Paz)",
+    "title": "Bienestar Integral",
+    "description": "Más que ausencia de conflicto: bienestar total que abarca salud, prosperidad, relaciones restauradas y comunión con Dios.",
+    "type": "lexical"
   }
 ]

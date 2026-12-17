@@ -1,14 +1,32 @@
 [
   {
-    "type": "thematic",
-    "reference": "Referencias temáticas en la Biblia",
-    "title": "Tema Central del Capítulo",
-    "description": "Este capítulo conecta con el tema general del libro de daniel."
+    "reference": "Jeremías 25:11-12",
+    "title": "Los 70 Años de Exilio",
+    "description": "Daniel estudia la profecía de Jeremías sobre los 70 años para entender el tiempo del regreso de Israel.",
+    "type": "historical"
   },
   {
-    "type": "historical",
-    "reference": "daniel 8",
-    "title": "Conexión Histórica",
-    "description": "Este pasaje se sitúa en un momento clave de la historia bíblica."
+    "reference": "Hebreos 11:33-34",
+    "title": "Fe en el Fuego y los Leones",
+    "description": "La fe de Daniel y sus amigos es incluida en el catálogo de héroes de la fe de Hebreos.",
+    "type": "thematic"
+  },
+  {
+    "reference": "Lucas 1:26-33",
+    "title": "El Arcángel Gabriel",
+    "description": "Gabriel anuncia el nacimiento de Jesús a María, el mismo ángel que interpretó visiones a Daniel.",
+    "type": "prophetic"
+  },
+  {
+    "reference": "1 Pedro 1:6-7",
+    "title": "Fe Probada como Oro",
+    "description": "La fidelidad de Daniel en el horno y el foso tipifica la fe probada que produce carácter resistente.",
+    "type": "typological"
+  },
+  {
+    "reference": "רָז (Raz - Misterio)",
+    "title": "El Misterio Revelado",
+    "description": "Daniel recibe y revela \"razim\" (misterios). Pablo usa la misma idea para el misterio del evangelio revelado en Cristo.",
+    "type": "lexical"
   }
 ]

@@ -1,14 +1,32 @@
 [
   {
-    "type": "thematic",
-    "reference": "Referencias temáticas en la Biblia",
-    "title": "Tema Central del Capítulo",
-    "description": "Este capítulo conecta con el tema general del libro de john."
+    "reference": "Números 21:8-9",
+    "title": "La Serpiente de Bronce",
+    "description": "Jesús mismo conecta su crucifixión con la serpiente de bronce: \"Como Moisés levantó la serpiente, así debe ser levantado el Hijo del Hombre.\"",
+    "type": "historical"
   },
   {
-    "type": "historical",
-    "reference": "john 3",
-    "title": "Conexión Histórica",
-    "description": "Este pasaje se sitúa en un momento clave de la historia bíblica."
+    "reference": "Ezequiel 36:25-27",
+    "title": "Agua, Espíritu y Corazón Nuevo",
+    "description": "Dios promete en Ezequiel rociar agua limpia y poner su Espíritu dentro. Jesús alude a esto al hablar del nacimiento de agua y Espíritu.",
+    "type": "thematic"
+  },
+  {
+    "reference": "Isaías 44:3",
+    "title": "\"Derramaré mi Espíritu sobre tu Descendencia\"",
+    "description": "Promesa del AT que anticipa el nuevo nacimiento: el Espíritu derramado por Dios transforma a las personas.",
+    "type": "prophetic"
+  },
+  {
+    "reference": "1 Juan 5:1-4",
+    "title": "Nacidos de Dios",
+    "description": "Juan desarrolla en su primera carta el concepto del nuevo nacimiento de Juan 3: todo el que cree ha nacido de Dios.",
+    "type": "typological"
+  },
+  {
+    "reference": "ἄνωθεν (Anothen - De nuevo / desde arriba)",
+    "title": "La Ambigüedad Reveladora",
+    "description": "La palabra griega puede significar \"otra vez\" o \"desde arriba\". La confusión de Nicodemo es teológica y lingüística.",
+    "type": "lexical"
   }
 ]

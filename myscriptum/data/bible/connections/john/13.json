@@ -1,14 +1,32 @@
 [
   {
-    "type": "thematic",
-    "reference": "Referencias temáticas en la Biblia",
-    "title": "Tema Central del Capítulo",
-    "description": "Este capítulo conecta con el tema general del libro de john."
+    "reference": "Éxodo 3:14",
+    "title": "El \"Yo Soy\" del Sinaí",
+    "description": "Los \"Yo Soy\" de Jesús en Juan hacen eco del nombre divino revelado a Moisés en la zarza ardiente.",
+    "type": "historical"
   },
   {
-    "type": "historical",
-    "reference": "john 13",
-    "title": "Conexión Histórica",
-    "description": "Este pasaje se sitúa en un momento clave de la historia bíblica."
+    "reference": "Romanos 8:1-11",
+    "title": "Vida en el Espíritu",
+    "description": "El tema joanino del Espíritu como fuente de vida eterna resuena con la teología paulina del Espíritu en Romanos.",
+    "type": "thematic"
+  },
+  {
+    "reference": "Zacarías 12:10",
+    "title": "Mirarán al que Traspasaron",
+    "description": "Juan cita esta profecía en relación con la lanzada en el costado de Jesús crucificado.",
+    "type": "prophetic"
+  },
+  {
+    "reference": "Éxodo 12:46",
+    "title": "El Cordero Pascual",
+    "description": "La orden de no quebrar los huesos del cordero pascual se cumple cuando los soldados no quiebran los huesos de Jesús.",
+    "type": "typological"
+  },
+  {
+    "reference": "Ζωή (Zoe - Vida)",
+    "title": "Vida Eterna",
+    "description": "Juan usa este término más que cualquier otro evangelio. La vida en Juan es comunión plena con Dios.",
+    "type": "lexical"
   }
 ]

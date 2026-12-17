@@ -1,14 +1,32 @@
 [
   {
-    "type": "thematic",
-    "reference": "Referencias temáticas en la Biblia",
-    "title": "Tema Central del Capítulo",
-    "description": "Este capítulo conecta con el tema general del libro de jeremiah."
+    "reference": "Lamentaciones 1:1-5",
+    "title": "El Llanto por Jerusalén",
+    "description": "Lamentaciones (atribuida a Jeremías) describe el dolor de la destrucción que el profeta anticipó por décadas.",
+    "type": "historical"
   },
   {
-    "type": "historical",
-    "reference": "jeremiah 44",
-    "title": "Conexión Histórica",
-    "description": "Este pasaje se sitúa en un momento clave de la historia bíblica."
+    "reference": "Juan 15:1-8",
+    "title": "La Vid Verdadera",
+    "description": "Jeremías usa la imagen de vid degenerada para Israel; Jesús se presenta como la vid verdadera que produce fruto.",
+    "type": "thematic"
+  },
+  {
+    "reference": "Mateo 2:17-18",
+    "title": "El Llanto de Raquel",
+    "description": "Jeremías 31:15 es citado por Mateo para el llanto de Belén cuando Herodes mata a los niños.",
+    "type": "prophetic"
+  },
+  {
+    "reference": "1 Timoteo 2:5",
+    "title": "Un Solo Mediador",
+    "description": "Jeremías buscó ser intercesor por el pueblo; Cristo es el único mediador del nuevo pacto que Jeremías anunció.",
+    "type": "typological"
+  },
+  {
+    "reference": "בְּרִית חֲדָשָׁה (Berit Hadasha - Nuevo Pacto)",
+    "title": "El Pacto Nuevo",
+    "description": "La única aparición del término \"nuevo pacto\" en el Antiguo Testamento. Jeremías 31:31 anuncia la renovación radical.",
+    "type": "lexical"
   }
 ]

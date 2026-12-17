@@ -1,14 +1,32 @@
 [
   {
-    "type": "thematic",
-    "reference": "Referencias temáticas en la Biblia",
-    "title": "Tema Central del Capítulo",
-    "description": "Este capítulo conecta con el tema general del libro de revelation."
+    "reference": "Ezequiel 1:4-28",
+    "title": "La Gloria Divina",
+    "description": "La visión del trono en Apocalipsis 4 usa el mismo lenguaje de la visión inaugural de Ezequiel.",
+    "type": "historical"
   },
   {
-    "type": "historical",
-    "reference": "revelation 22",
-    "title": "Conexión Histórica",
-    "description": "Este pasaje se sitúa en un momento clave de la historia bíblica."
+    "reference": "1 Corintios 15:24-28",
+    "title": "El Reino Entregado al Padre",
+    "description": "La victoria final de Apocalipsis culmina en la entrega del reino a Dios Padre, como describe Pablo en Corintios.",
+    "type": "thematic"
+  },
+  {
+    "reference": "Zacarías 14:8-9",
+    "title": "El Río de Agua Viva",
+    "description": "El río de vida en Apocalipsis 22 cumple la visión de Zacarías del agua que fluye desde Jerusalén.",
+    "type": "prophetic"
+  },
+  {
+    "reference": "Éxodo 12:1-13",
+    "title": "El Cordero Pascual",
+    "description": "El Cordero de Apocalipsis es la culminación del sistema pascual: el cordero que quita el pecado del mundo.",
+    "type": "typological"
+  },
+  {
+    "reference": "Ἀμήν (Amen - Así sea)",
+    "title": "El Testigo Fiel",
+    "description": "Jesús es llamado el \"Amén\" en Apocalipsis 3. La palabra hebrea significa firmeza y verdad.",
+    "type": "lexical"
   }
 ]

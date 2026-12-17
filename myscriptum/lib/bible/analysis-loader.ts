@@ -24,11 +24,9 @@ export async function loadAnalysis(bookSlug: string, chapterNum: number): Promis
   try {
     const response = await fetch(`/api/analysis/${bookSlug}/${chapterNum}/analysis`);
     if (!response.ok) {
-      console.log(`📊 Analysis not found: ${bookSlug} ${chapterNum}`);
       return null;
     }
     const data = await response.json() as StructuralAnalysis;
-    console.log(`✅ Analysis loaded: ${bookSlug} ${chapterNum}`);
     return data;
   } catch (error) {
     console.error('❌ Error loading analysis:', error);
@@ -52,11 +50,9 @@ export async function loadContext(bookSlug: string, chapterNum: number): Promise
   try {
     const response = await fetch(`/api/analysis/${bookSlug}/${chapterNum}/context`);
     if (!response.ok) {
-      console.log(`📜 Context not found: ${bookSlug} ${chapterNum}`);
       return null;
     }
     const data = await response.json() as HistoricalContext;
-    console.log(`✅ Context loaded: ${bookSlug} ${chapterNum}`);
     return data;
   } catch (error) {
     console.error('❌ Error loading context:', error);
@@ -82,11 +78,9 @@ export async function loadEtymology(bookSlug: string, chapterNum: number): Promi
   try {
     const response = await fetch(`/api/analysis/${bookSlug}/${chapterNum}/etymology`);
     if (!response.ok) {
-      console.log(`🔤 Etymology not found: ${bookSlug} ${chapterNum}`);
       return null;
     }
     const data = await response.json() as KeyWord[];
-    console.log(`✅ Etymology loaded: ${bookSlug} ${chapterNum} with ${data.length} words`);
     return data;
   } catch (error) {
     console.error('❌ Error loading etymology:', error);
@@ -105,11 +99,9 @@ export async function loadConnections(bookSlug: string, chapterNum: number): Pro
   try {
     const response = await fetch(`/api/analysis/${bookSlug}/${chapterNum}/connections`);
     if (!response.ok) {
-      console.log(`🔗 Connections not found: ${bookSlug} ${chapterNum}`);
       return null;
     }
     const data = await response.json() as Connection[];
-    console.log(`✅ Connections loaded: ${bookSlug} ${chapterNum} with ${data.length} connections`);
     return data;
   } catch (error) {
     console.error('❌ Error loading connections:', error);
@@ -127,11 +119,9 @@ export async function loadQuestions(bookSlug: string, chapterNum: number): Promi
   try {
     const response = await fetch(`/api/analysis/${bookSlug}/${chapterNum}/questions`);
     if (!response.ok) {
-      console.log(`❓ Questions not found: ${bookSlug} ${chapterNum}`);
       return null;
     }
     const data = await response.json() as ReflectionQuestion[];
-    console.log(`✅ Questions loaded: ${bookSlug} ${chapterNum} with ${data.length} questions`);
     return data;
   } catch (error) {
     console.error('❌ Error loading questions:', error);

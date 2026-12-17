@@ -1,14 +1,32 @@
 [
   {
-    "type": "thematic",
-    "reference": "Referencias temáticas en la Biblia",
-    "title": "Tema Central del Capítulo",
-    "description": "Este capítulo conecta con el tema general del libro de revelation."
+    "reference": "Daniel 7:1-28",
+    "title": "Visión de las Bestias",
+    "description": "Apocalipsis retoma el lenguaje apocalíptico de Daniel: bestias, el Anciano de Días y el Hijo del Hombre.",
+    "type": "historical"
   },
   {
-    "type": "historical",
-    "reference": "revelation 9",
-    "title": "Conexión Histórica",
-    "description": "Este pasaje se sitúa en un momento clave de la historia bíblica."
+    "reference": "Juan 1:1-3",
+    "title": "El Verbo al Principio y al Final",
+    "description": "Cristo como \"Alfa y Omega\" en Apocalipsis completa el tema del Logos en Juan: principio y fin de toda la historia.",
+    "type": "thematic"
+  },
+  {
+    "reference": "Isaías 65:17-25",
+    "title": "Los Nuevos Cielos y la Nueva Tierra",
+    "description": "Apocalipsis 21-22 cumple la visión de Isaías de una nueva creación donde no habrá más dolor ni muerte.",
+    "type": "prophetic"
+  },
+  {
+    "reference": "Levítico 26:11-12",
+    "title": "\"Seré su Dios\"",
+    "description": "La promesa del pacto \"Yo seré su Dios y ellos serán mi pueblo\" se cumple definitivamente en Apocalipsis 21.",
+    "type": "typological"
+  },
+  {
+    "reference": "Ἀποκάλυψις (Apokalypsis - Revelación)",
+    "title": "El Descorrimiento del Velo",
+    "description": "La palabra griega significa \"desvelar\". Dios descorre el velo del futuro para mostrar la victoria de Cristo.",
+    "type": "lexical"
   }
 ]

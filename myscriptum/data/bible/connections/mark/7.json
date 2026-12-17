@@ -1,14 +1,32 @@
 [
   {
-    "type": "thematic",
-    "reference": "Referencias temáticas en la Biblia",
-    "title": "Tema Central del Capítulo",
-    "description": "Este capítulo conecta con el tema general del libro de mark."
+    "reference": "Hechos 12:12",
+    "title": "Juan Marcos en la Iglesia Primitiva",
+    "description": "Juan Marcos, probable autor, era conocido en las primeras comunidades cristianas de Jerusalén.",
+    "type": "historical"
   },
   {
-    "type": "historical",
-    "reference": "mark 7",
-    "title": "Conexión Histórica",
-    "description": "Este pasaje se sitúa en un momento clave de la historia bíblica."
+    "reference": "Lucas 4:14-21",
+    "title": "El Mismo Ministerio",
+    "description": "Lucas complementa a Marcos en el relato del ministerio galileo de Jesús.",
+    "type": "thematic"
+  },
+  {
+    "reference": "Zacarías 13:7",
+    "title": "El Pastor Herido",
+    "description": "Marcos cita esta profecía cuando Jesús anuncia que sus discípulos serán dispersados al ser herido el pastor.",
+    "type": "prophetic"
+  },
+  {
+    "reference": "Éxodo 4:1-9",
+    "title": "Las Señales del Mensajero",
+    "description": "Las señales milagrosas de Jesús en Marcos recuerdan las señales que Dios dio a Moisés para confirmar su misión.",
+    "type": "typological"
+  },
+  {
+    "reference": "Εὐαγγέλιον (Euangelion - Evangelio)",
+    "title": "Comienzo del Evangelio",
+    "description": "El libro abre: \"Principio del evangelio\". Marcos define su obra como la historia de las buenas nuevas en acción.",
+    "type": "lexical"
   }
 ]

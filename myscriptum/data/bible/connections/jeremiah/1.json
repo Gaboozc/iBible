@@ -1,14 +1,32 @@
 [
   {
-    "type": "thematic",
-    "reference": "Referencias temáticas en la Biblia",
-    "title": "Tema Central del Capítulo",
-    "description": "Este capítulo conecta con el tema general del libro de jeremiah."
+    "reference": "Daniel 1:1-7",
+    "title": "El Exilio de los Nobles",
+    "description": "Daniel fue llevado en el primer exilio que Jeremías vio comenzar bajo el reinado de Joacim.",
+    "type": "historical"
   },
   {
-    "type": "historical",
-    "reference": "jeremiah 1",
-    "title": "Conexión Histórica",
-    "description": "Este pasaje se sitúa en un momento clave de la historia bíblica."
+    "reference": "Romanos 11:27",
+    "title": "El Pacto de la Remoción del Pecado",
+    "description": "Pablo cita la promesa del nuevo pacto de Jeremías para explicar la salvación futura de Israel.",
+    "type": "thematic"
+  },
+  {
+    "reference": "Lucas 22:20",
+    "title": "\"Esta copa es el nuevo pacto\"",
+    "description": "Jesús en la Cena identifica el nuevo pacto de Jeremías 31 con su propia sangre derramada.",
+    "type": "prophetic"
+  },
+  {
+    "reference": "1 Timoteo 2:5",
+    "title": "Un Solo Mediador",
+    "description": "Jeremías buscó ser intercesor por el pueblo; Cristo es el único mediador del nuevo pacto que Jeremías anunció.",
+    "type": "typological"
+  },
+  {
+    "reference": "שׁוּב (Shuv - Volver/Arrepentirse)",
+    "title": "El Llamado al Regreso",
+    "description": "El verbo \"volver\" es el más repetido en Jeremías. El arrepentimiento es el camino a la restauración del pacto.",
+    "type": "lexical"
   }
 ]

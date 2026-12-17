@@ -4,6 +4,7 @@ import { useState } from 'react';
 import { Trash2, Send, MessageCircle } from 'lucide-react';
 import { getVerseNotes, addVerseNote, deleteVerseNote, updateVerseNote } from '@/lib/storage/verseNotes';
 import type { VerseNote } from '@/lib/storage/verseNotes';
+import { useLanguage } from '@/lib/contexts/LanguageContext';
 
 interface VerseNotesDisplayProps {
   bookSlug: string;
@@ -16,21 +17,35 @@ export function VerseNotesDisplay({
   chapter,
   verse,
 }: VerseNotesDisplayProps) {
+  const { language } = useLanguage();
   const [notes, setNotes] = useState<VerseNote[]>(getVerseNotes(bookSlug, chapter, verse));
   const [newNoteText, setNewNoteText] = useState('');
   const [editingNoteId, setEditingNoteId] = useState<string | null>(null);
   const [editingText, setEditingText] = useState('');
+  const [showSaved, setShowSaved] = useState(false);
+  const [confirmDeleteId, setConfirmDeleteId] = useState<string | null>(null);
+
+  const triggerSavedFeedback = () => {
+    setShowSaved(true);
+    setTimeout(() => setShowSaved(false), 2000);
+  };
 
   const handleSaveNote = () => {
     if (!newNoteText.trim()) return;
     const newNote = addVerseNote(bookSlug, chapter, verse, newNoteText);
     setNotes([...notes, newNote]);
     setNewNoteText('');
+    triggerSavedFeedback();
   };
 
   const handleDeleteNote = (noteId: string) => {
-    if (deleteVerseNote(noteId)) {
-      setNotes(notes.filter((n) => n.id !== noteId));
+    if (confirmDeleteId === noteId) {
+      if (deleteVerseNote(noteId)) {
+        setNotes(notes.filter((n) => n.id !== noteId));
+      }
+      setConfirmDeleteId(null);
+    } else {
+      setConfirmDeleteId(noteId);
     }
   };
 
@@ -41,6 +56,7 @@ export function VerseNotesDisplay({
       setNotes(notes.map((n) => (n.id === noteId ? updated : n)));
       setEditingNoteId(null);
       setEditingText('');
+      triggerSavedFeedback();
     }
   };
 
@@ -59,6 +75,12 @@ export function VerseNotesDisplay({
           </span>
         )}
       </div>
+      <p
+        className={`text-xs text-emerald-700 transition-opacity duration-300 ${showSaved ? 'opacity-100' : 'opacity-0'}`}
+        aria-live="polite"
+      >
+        {language === 'es' ? '✓ Nota guardada' : '✓ Note saved'}
+      </p>
 
       {/* Notas existentes */}
       {notes.length > 0 && (
@@ -100,7 +122,7 @@ export function VerseNotesDisplay({
                 <>
                   <p className="text-sm text-slate-700">{note.text}</p>
                   <div className="flex items-center justify-between text-xs">
-                    <span className="text-slate-500">
+                    <span className="text-slate-600">
                       {new Date(note.updatedAt).toLocaleDateString('es-ES', {
                         month: 'short',
                         day: 'numeric',
@@ -118,12 +140,31 @@ export function VerseNotesDisplay({
                       >
                         Editar
                       </button>
-                      <button
-                        onClick={() => handleDeleteNote(note.id)}
-                        className="p-1 text-red-600 hover:bg-red-100 rounded transition"
-                      >
-                        <Trash2 className="h-4 w-4" />
-                      </button>
+                      {confirmDeleteId === note.id ? (
+                        <div className="flex gap-1">
+                          <button
+                            onClick={() => handleDeleteNote(note.id)}
+                            className="px-2 py-1 text-xs text-white bg-red-500 hover:bg-red-600 rounded transition font-medium"
+                            aria-label={language === 'es' ? 'Confirmar eliminación' : 'Confirm delete'}
+                          >
+                            {language === 'es' ? 'Sí' : 'Yes'}
+                          </button>
+                          <button
+                            onClick={() => setConfirmDeleteId(null)}
+                            className="px-2 py-1 text-xs text-slate-700 bg-slate-200 hover:bg-slate-300 rounded transition font-medium"
+                          >
+                            {language === 'es' ? 'No' : 'No'}
+                          </button>
+                        </div>
+                      ) : (
+                        <button
+                          onClick={() => handleDeleteNote(note.id)}
+                          className="p-1 text-red-600 hover:bg-red-100 rounded transition"
+                          aria-label={language === 'es' ? 'Eliminar nota' : 'Delete note'}
+                        >
+                          <Trash2 className="h-4 w-4" />
+                        </button>
+                      )}
                     </div>
                   </div>
                 </>

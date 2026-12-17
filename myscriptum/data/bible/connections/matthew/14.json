@@ -1,14 +1,32 @@
 [
   {
-    "type": "thematic",
-    "reference": "Referencias temáticas en la Biblia",
-    "title": "Tema Central del Capítulo",
-    "description": "Este capítulo conecta con el tema general del libro de matthew."
+    "reference": "Isaías 7:14",
+    "title": "El Contexto Profético de Isaías",
+    "description": "Mateo cita a Isaías como contexto histórico-profético del nacimiento virginal de Jesús.",
+    "type": "historical"
   },
   {
-    "type": "historical",
-    "reference": "matthew 14",
-    "title": "Conexión Histórica",
-    "description": "Este pasaje se sitúa en un momento clave de la historia bíblica."
+    "reference": "Lucas 1:26-38",
+    "title": "El Nacimiento de Jesús",
+    "description": "Lucas complementa la perspectiva de Mateo sobre el nacimiento de Jesús con el ángulo de María.",
+    "type": "thematic"
+  },
+  {
+    "reference": "Zacarías 9:9",
+    "title": "El Rey que Viene",
+    "description": "La entrada triunfal de Jesús en Jerusalén cumple la profecía de Zacarías del rey montado en asno.",
+    "type": "prophetic"
+  },
+  {
+    "reference": "Éxodo 24:15-18",
+    "title": "La Transfiguración y Sinaí",
+    "description": "La Transfiguración en la montaña evoca la teofanía del Sinaí y confirma a Jesús como el nuevo Moisés.",
+    "type": "typological"
+  },
+  {
+    "reference": "Ἐμμανουήλ (Emmanuel - Dios con nosotros)",
+    "title": "El Nombre Profético",
+    "description": "Tomado de Isaías 7:14. Resume la teología de Mateo: Dios presente en la persona de Jesús.",
+    "type": "lexical"
   }
 ]

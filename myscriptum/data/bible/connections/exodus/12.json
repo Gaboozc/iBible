@@ -1,14 +1,32 @@
 [
   {
-    "type": "thematic",
-    "reference": "Referencias temáticas en la Biblia",
-    "title": "Tema Central del Capítulo",
-    "description": "Este capítulo conecta con el tema general del libro de exodus."
+    "reference": "Hechos 7:17-44",
+    "title": "La Historia del Éxodo",
+    "description": "Esteban resume el éxodo de Moisés: su nacimiento, llamado, las plagas y el paso por el desierto.",
+    "type": "historical"
   },
   {
-    "type": "historical",
-    "reference": "exodus 12",
-    "title": "Conexión Histórica",
-    "description": "Este pasaje se sitúa en un momento clave de la historia bíblica."
+    "reference": "Juan 1:29",
+    "title": "El Cordero de Dios",
+    "description": "Juan el Bautista llama a Jesús \"el Cordero de Dios\", eco directo del cordero pascual del Éxodo.",
+    "type": "thematic"
+  },
+  {
+    "reference": "1 Corintios 10:1-11",
+    "title": "El Desierto como Prefiguración",
+    "description": "Los eventos del éxodo son \"ejemplos\" para la iglesia: la nube, el mar, el maná y la roca espiritual.",
+    "type": "prophetic"
+  },
+  {
+    "reference": "Juan 3:14-15",
+    "title": "La Serpiente en el Desierto",
+    "description": "Jesús interpreta la serpiente de bronce de Números (vinculada al Éxodo) como tipo de su propia crucifixión.",
+    "type": "typological"
+  },
+  {
+    "reference": "שְׁמוֹת (Shemot - Nombres)",
+    "title": "Título Original del Libro",
+    "description": "El libro se llama \"Shemot\" (nombres) en hebreo, comenzando por la lista de los hijos de Jacob.",
+    "type": "lexical"
   }
 ]

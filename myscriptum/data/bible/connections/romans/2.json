@@ -1,14 +1,32 @@
 [
   {
-    "type": "thematic",
-    "reference": "Referencias temáticas en la Biblia",
-    "title": "Tema Central del Capítulo",
-    "description": "Este capítulo conecta con el tema general del libro de romans."
+    "reference": "Salmo 51:4",
+    "title": "Confesión de Pecado",
+    "description": "Pablo cita el salmo de David para mostrar que el juicio de Dios es siempre justo.",
+    "type": "historical"
   },
   {
-    "type": "historical",
-    "reference": "romans 2",
-    "title": "Conexión Histórica",
-    "description": "Este pasaje se sitúa en un momento clave de la historia bíblica."
+    "reference": "Hebreos 11:1-40",
+    "title": "Fe en el Antiguo Testamento",
+    "description": "El catálogo de fe en Hebreos ilustra la continuidad de la justificación por fe que Pablo argumenta en Romanos.",
+    "type": "thematic"
+  },
+  {
+    "reference": "Isaías 52:7",
+    "title": "Los Pies del Evangelizador",
+    "description": "Pablo cita Isaías para mostrar que la predicación del evangelio era parte del plan profético de Dios.",
+    "type": "prophetic"
+  },
+  {
+    "reference": "Génesis 5:1-32",
+    "title": "Adán como Tipo",
+    "description": "Pablo presenta a Adán como \"tipo del que había de venir\": Cristo es el Adán definitivo que trae vida.",
+    "type": "typological"
+  },
+  {
+    "reference": "Πίστις (Pistis - Fe)",
+    "title": "La Fe que Justifica",
+    "description": "La fe en Romanos no es mero asentimiento intelectual sino confianza total en la persona y obra de Cristo.",
+    "type": "lexical"
   }
 ]

@@ -1,14 +1,32 @@
 [
   {
-    "type": "thematic",
-    "reference": "Referencias temáticas en la Biblia",
-    "title": "Tema Central del Capítulo",
-    "description": "Este capítulo conecta con el tema general del libro de leviticus."
+    "reference": "Ezequiel 44:15-31",
+    "title": "Regulaciones Sacerdotales Futuras",
+    "description": "La visión del templo futuro de Ezequiel retoma e idealiza las regulaciones sacerdotales de Levítico.",
+    "type": "historical"
   },
   {
-    "type": "historical",
-    "reference": "leviticus 5",
-    "title": "Conexión Histórica",
-    "description": "Este pasaje se sitúa en un momento clave de la historia bíblica."
+    "reference": "Romanos 3:20-26",
+    "title": "La Sangre que Expía",
+    "description": "El sistema de sacrificios de Levítico establece el marco conceptual para la justificación por la sangre de Cristo.",
+    "type": "thematic"
+  },
+  {
+    "reference": "Colosenses 2:16-17",
+    "title": "Fiestas y Sombras",
+    "description": "Las fiestas del calendario levítico son sombra de lo que ha venido en Cristo.",
+    "type": "prophetic"
+  },
+  {
+    "reference": "Juan 1:29",
+    "title": "El Cordero Expiatorio",
+    "description": "El sistema sacrificial de Levítico culmina en el Cordero de Dios que quita el pecado del mundo.",
+    "type": "typological"
+  },
+  {
+    "reference": "קָדוֹשׁ (Kadosh - Santo)",
+    "title": "Santidad Divina",
+    "description": "El concepto más repetido en Levítico. Dios es kadosh y su pueblo debe reflejar esa santidad en toda la vida.",
+    "type": "lexical"
   }
 ]

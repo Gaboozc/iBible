@@ -1,5 +1,6 @@
 import { readdirSync } from 'node:fs';
 import path from 'node:path';
+import { toCanonicalSlug } from './slugMap';
 
 // Mapping of book directory names (including prefixed versions) to metadata
 interface BookMetadata {
@@ -193,7 +194,8 @@ export function generateBibleCatalog(biblePath: string) {
 
   // Process each directory
   for (const dirName of bookDirs) {
-    const bookSlug = DIRECTORY_TO_SLUG[dirName];
+    const mappedSlug = DIRECTORY_TO_SLUG[dirName] ?? dirName;
+    const bookSlug = toCanonicalSlug(mappedSlug);
     if (!bookSlug) continue; // Skip unknown directories
 
     const bookMetadata = BOOKS_METADATA[bookSlug];

@@ -1,14 +1,32 @@
 [
   {
-    "type": "thematic",
-    "reference": "Referencias temáticas en la Biblia",
-    "title": "Tema Central del Capítulo",
-    "description": "Este capítulo conecta con el tema general del libro de exodus."
+    "reference": "Hechos 7:17-44",
+    "title": "La Historia del Éxodo",
+    "description": "Esteban resume el éxodo de Moisés: su nacimiento, llamado, las plagas y el paso por el desierto.",
+    "type": "historical"
   },
   {
-    "type": "historical",
-    "reference": "exodus 21",
-    "title": "Conexión Histórica",
-    "description": "Este pasaje se sitúa en un momento clave de la historia bíblica."
+    "reference": "1 Corintios 5:7",
+    "title": "Cristo nuestra Pascua",
+    "description": "Pablo interpreta la Pascua del Éxodo como tipo de la obra expiatoria de Cristo.",
+    "type": "thematic"
+  },
+  {
+    "reference": "Apocalipsis 15:3-4",
+    "title": "El Cántico de Moisés",
+    "description": "Los redimidos cantan el cántico de Moisés en el cielo, cumplimiento escatológico del Éxodo.",
+    "type": "prophetic"
+  },
+  {
+    "reference": "Juan 3:14-15",
+    "title": "La Serpiente en el Desierto",
+    "description": "Jesús interpreta la serpiente de bronce de Números (vinculada al Éxodo) como tipo de su propia crucifixión.",
+    "type": "typological"
+  },
+  {
+    "reference": "שְׁמוֹת (Shemot - Nombres)",
+    "title": "Título Original del Libro",
+    "description": "El libro se llama \"Shemot\" (nombres) en hebreo, comenzando por la lista de los hijos de Jacob.",
+    "type": "lexical"
   }
 ]

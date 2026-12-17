@@ -1,14 +1,32 @@
 [
   {
-    "type": "thematic",
-    "reference": "Referencias temáticas en la Biblia",
-    "title": "Tema Central del Capítulo",
-    "description": "Este capítulo conecta con el tema general del libro de romans."
+    "reference": "Génesis 3:17-19",
+    "title": "La Creación Sujeta a Vanidad",
+    "description": "Pablo enseña que la creación fue sometida a vanidad por el pecado de Adán; aguarda su liberación junto con los hijos de Dios.",
+    "type": "historical"
   },
   {
-    "type": "historical",
-    "reference": "romans 8",
-    "title": "Conexión Histórica",
-    "description": "Este pasaje se sitúa en un momento clave de la historia bíblica."
+    "reference": "Juan 16:7-15",
+    "title": "El Consolador que Intercede",
+    "description": "El Espíritu que Jesús prometió es el mismo que intercede por nosotros con gemidos indecibles en Romanos 8.",
+    "type": "thematic"
+  },
+  {
+    "reference": "Isaías 65:17",
+    "title": "La Nueva Creación Prometida",
+    "description": "Isaías anuncia los nuevos cielos y la nueva tierra. Pablo ve esa esperanza en la espera de la creación liberada.",
+    "type": "prophetic"
+  },
+  {
+    "reference": "Juan 1:12-13",
+    "title": "Hijos de Dios",
+    "description": "El motivo de la adopción como hijos de Dios une el prólogo de Juan con la enseñanza sobre el Espíritu de adopción en Romanos 8.",
+    "type": "typological"
+  },
+  {
+    "reference": "υἱοθεσία (Huiothesia - Adopción)",
+    "title": "El Espíritu de Adopción",
+    "description": "Término jurídico romano para adopción legal de un hijo. Pablo lo usa para describir la relación del creyente con el Padre.",
+    "type": "lexical"
   }
 ]

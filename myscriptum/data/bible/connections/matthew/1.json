@@ -1,14 +1,32 @@
 [
   {
-    "type": "thematic",
-    "reference": "Referencias temáticas en la Biblia",
-    "title": "Tema Central del Capítulo",
-    "description": "Este capítulo conecta con el tema general del libro de matthew."
+    "reference": "Génesis 5:1",
+    "title": "El Libro de las Generaciones",
+    "description": "La genealogía de Mateo usa la misma fórmula de Génesis 5 (\"libro de las generaciones\"), presentando a Jesús como el nuevo Adán.",
+    "type": "historical"
   },
   {
-    "type": "historical",
-    "reference": "matthew 1",
-    "title": "Conexión Histórica",
-    "description": "Este pasaje se sitúa en un momento clave de la historia bíblica."
+    "reference": "Ruth 4:18-22",
+    "title": "La Genealogía de David",
+    "description": "Boaz, Obed, Isaí y David aparecen tanto en Rut como en la genealogía de Mateo 1, uniendo la historia de gracia.",
+    "type": "thematic"
+  },
+  {
+    "reference": "Isaías 7:14",
+    "title": "La Virgen Concebirá",
+    "description": "Mateo cita Isaías 7:14 para el nacimiento virginal: el Emmanuel que nacería de una virgen es ahora Jesús.",
+    "type": "prophetic"
+  },
+  {
+    "reference": "Lucas 1:26-38",
+    "title": "El Ángel y María",
+    "description": "Lucas complementa a Mateo con la perspectiva de María al recibir el anuncio del arcángel Gabriel.",
+    "type": "typological"
+  },
+  {
+    "reference": "Βίβλος γενέσεως (Biblos geneseos - Libro de la Genealogía)",
+    "title": "Eco de Génesis",
+    "description": "Mateo abre con las mismas palabras griegas del Génesis en la LXX (Septuaginta): presenta a Jesús como nuevo comienzo.",
+    "type": "lexical"
   }
 ]

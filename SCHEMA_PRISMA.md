@@ -1,5 +1,10 @@
 # Schema Prisma — MyScriptum
 
+> **⚠️ Documento de visión — NO implementado (a 2026-06-23).**
+> Este esquema Prisma es un diseño *futuro*. **No existe** Prisma ni base de datos en el código actual.
+> Hoy el contenido se sirve como JSON estático y el estado del usuario vive en `localStorage`.
+> Útil como referencia para la Fase 4 (backend + auth). Estado real: ver [README.md](README.md).
+
 ## Modelo de Datos Completo
 
 Este documento define la estructura de la base de datos para MyScriptum en Prisma.

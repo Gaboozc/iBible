@@ -1,14 +1,32 @@
 [
   {
-    "type": "thematic",
-    "reference": "Referencias temáticas en la Biblia",
-    "title": "Tema Central del Capítulo",
-    "description": "Este capítulo conecta con el tema general del libro de exodus."
+    "reference": "Nehemías 9:9-15",
+    "title": "Confesión y Memoria del Éxodo",
+    "description": "Israel confiesa la misericordia de Dios en Egipto, el Sinaí y el desierto en un contexto de renovación del pacto.",
+    "type": "historical"
   },
   {
-    "type": "historical",
-    "reference": "exodus 26",
-    "title": "Conexión Histórica",
-    "description": "Este pasaje se sitúa en un momento clave de la historia bíblica."
+    "reference": "Hebreos 3:1-6",
+    "title": "Moisés y Cristo",
+    "description": "Moisés fue fiel en la casa de Dios como siervo; Cristo es fiel como Hijo sobre su propia casa.",
+    "type": "thematic"
+  },
+  {
+    "reference": "1 Corintios 10:1-11",
+    "title": "El Desierto como Prefiguración",
+    "description": "Los eventos del éxodo son \"ejemplos\" para la iglesia: la nube, el mar, el maná y la roca espiritual.",
+    "type": "prophetic"
+  },
+  {
+    "reference": "1 Pedro 1:18-19",
+    "title": "Redención por Sangre",
+    "description": "La redención de la esclavitud mediante sangre del cordero anticipa la redención por la sangre de Cristo.",
+    "type": "typological"
+  },
+  {
+    "reference": "אֶהְיֶה אֲשֶׁר אֶהְיֶה (Ehyeh asher Ehyeh)",
+    "title": "\"Yo Soy el que Soy\"",
+    "description": "Nombre divino revelado a Moisés en la zarza ardiente. Expresa la existencia autosuficiente y fidelidad de Dios.",
+    "type": "lexical"
   }
 ]

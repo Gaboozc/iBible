@@ -1,14 +1,32 @@
 [
   {
-    "type": "thematic",
-    "reference": "Referencias temáticas en la Biblia",
-    "title": "Tema Central del Capítulo",
-    "description": "Este capítulo conecta con el tema general del libro de mark."
+    "reference": "Malaquías 3:1",
+    "title": "El Mensajero del Pacto",
+    "description": "Marcos combina Malaquías y Éxodo en su apertura, presentando a Juan como el mensajero prometido.",
+    "type": "historical"
   },
   {
-    "type": "historical",
-    "reference": "mark 2",
-    "title": "Conexión Histórica",
-    "description": "Este pasaje se sitúa en un momento clave de la historia bíblica."
+    "reference": "Hebreos 12:2",
+    "title": "Jesús, Autor y Consumador",
+    "description": "La urgencia del \"en seguida\" de Marcos refleja al Jesús que corre la carrera de la redención hasta el final.",
+    "type": "thematic"
+  },
+  {
+    "reference": "Daniel 7:13-14",
+    "title": "El Hijo del Hombre",
+    "description": "Jesús usa el título \"Hijo del Hombre\" de Daniel para describir su autoridad y su venida en gloria.",
+    "type": "prophetic"
+  },
+  {
+    "reference": "Jonás 1:4-16",
+    "title": "Calmar la Tormenta",
+    "description": "Jesús calmando el mar evoca a Jonás en la tormenta; pero Jesús no huye, sino que tiene autoridad sobre las aguas.",
+    "type": "typological"
+  },
+  {
+    "reference": "Εὐθύς (Euthys - En seguida)",
+    "title": "La Urgencia del Siervo",
+    "description": "Marcos usa esta palabra más de 40 veces. La acción inmediata define el ritmo del ministerio de Jesús como siervo.",
+    "type": "lexical"
   }
 ]

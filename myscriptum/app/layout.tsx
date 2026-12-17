@@ -17,6 +17,12 @@ export default function RootLayout({
   return (
     <html lang="es">
       <body className="antialiased pb-safe">
+        <a
+          href="#main-content"
+          className="sr-only focus:not-sr-only focus:fixed focus:top-4 focus:left-4 focus:z-[9999] focus:px-4 focus:py-2 focus:bg-white focus:text-slate-900 focus:rounded-lg focus:shadow-lg focus:font-medium focus:text-sm"
+        >
+          Saltar al contenido
+        </a>
         <Providers>
           {children}
           <MobileNav />

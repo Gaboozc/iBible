@@ -1,14 +1,32 @@
 [
   {
-    "type": "thematic",
-    "reference": "Referencias temáticas en la Biblia",
-    "title": "Tema Central del Capítulo",
-    "description": "Este capítulo conecta con el tema general del libro de genesis."
+    "reference": "Hechos 7:1-16",
+    "title": "Resumen Histórico de Esteban",
+    "description": "Esteban recapitula la historia patriarcal de Abraham, Isaac, Jacob y José ante el Sanedrín.",
+    "type": "historical"
   },
   {
-    "type": "historical",
-    "reference": "genesis 41",
-    "title": "Conexión Histórica",
-    "description": "Este pasaje se sitúa en un momento clave de la historia bíblica."
+    "reference": "Romanos 4:1-25",
+    "title": "La Fe de Abraham",
+    "description": "Pablo argumenta que Abraham fue justificado por fe, enseñanza basada en los relatos de Génesis.",
+    "type": "thematic"
+  },
+  {
+    "reference": "Apocalipsis 12:9",
+    "title": "La Antigua Serpiente",
+    "description": "La serpiente de Génesis 3 es identificada en Apocalipsis como el gran dragón enemigo de Dios.",
+    "type": "prophetic"
+  },
+  {
+    "reference": "Hebreos 11:17-19",
+    "title": "Isaac como Tipo de Resurrección",
+    "description": "El sacrificio de Isaac en Génesis 22 tipifica la muerte y resurrección del Hijo de Dios.",
+    "type": "typological"
+  },
+  {
+    "reference": "תֹּהוּ וָבֹהוּ (Tohu Vavohu - Caos/Vacío)",
+    "title": "El Caos Primordial",
+    "description": "Frase técnica que describe el estado preordenado de la tierra. Aparece también en Jeremías 4:23 para describir el juicio.",
+    "type": "lexical"
   }
 ]

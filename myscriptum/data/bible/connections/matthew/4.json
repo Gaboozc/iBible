@@ -1,14 +1,32 @@
 [
   {
-    "type": "thematic",
-    "reference": "Referencias temáticas en la Biblia",
-    "title": "Tema Central del Capítulo",
-    "description": "Este capítulo conecta con el tema general del libro de matthew."
+    "reference": "2 Samuel 7:12-16",
+    "title": "Pacto Davídico",
+    "description": "La genealogía de Mateo enfatiza a David porque Jesús es el Mesías davídico prometido.",
+    "type": "historical"
   },
   {
-    "type": "historical",
-    "reference": "matthew 4",
-    "title": "Conexión Histórica",
-    "description": "Este pasaje se sitúa en un momento clave de la historia bíblica."
+    "reference": "Isaías 53:1-12",
+    "title": "El Siervo Sufriente",
+    "description": "Mateo ve en la obra curativa y expiatoria de Jesús el cumplimiento del Siervo Sufriente de Isaías.",
+    "type": "thematic"
+  },
+  {
+    "reference": "Oseas 11:1",
+    "title": "\"De Egipto llamé a mi Hijo\"",
+    "description": "Mateo aplica la salida de Egipto de Israel al regreso de Egipto de la familia de Jesús.",
+    "type": "prophetic"
+  },
+  {
+    "reference": "Jonás 1:17",
+    "title": "La Señal de Jonás",
+    "description": "Jesús señala a Jonás como tipo de su propia muerte y resurrección al tercer día.",
+    "type": "typological"
+  },
+  {
+    "reference": "Βασιλεία τῶν οὐρανῶν (Basileia ton Ouranon)",
+    "title": "Reino de los Cielos",
+    "description": "Expresión característica de Mateo. Evita el nombre divino usando \"cielos\", una práctica judía reverente.",
+    "type": "lexical"
   }
 ]

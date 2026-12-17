@@ -1,14 +1,32 @@
 [
   {
-    "type": "thematic",
-    "reference": "Referencias temáticas en la Biblia",
-    "title": "Tema Central del Capítulo",
-    "description": "Este capítulo conecta con el tema general del libro de 2-corinthians."
+    "reference": "Efesios 1:3-14",
+    "title": "El Propósito Eterno",
+    "description": "El plan de Dios revelado en Cristo abarca todas las épocas y da marco teológico a los escritos del NT.",
+    "type": "historical"
   },
   {
-    "type": "historical",
-    "reference": "2-corinthians 5",
-    "title": "Conexión Histórica",
-    "description": "Este pasaje se sitúa en un momento clave de la historia bíblica."
+    "reference": "2 Timoteo 3:16-17",
+    "title": "Toda Escritura es Útil",
+    "description": "Pablo afirma que toda escritura inspirada sirve para enseñar, redargüir, corregir e instruir en justicia.",
+    "type": "thematic"
+  },
+  {
+    "reference": "Apocalipsis 22:18-20",
+    "title": "La Palabra Completa",
+    "description": "El cierre del canon bíblico apunta a la plenitud de la revelación divina culminada en Cristo.",
+    "type": "prophetic"
+  },
+  {
+    "reference": "Hebreos 1:1-2",
+    "title": "Revelación Final en el Hijo",
+    "description": "Los escritos apostólicos representan la revelación definitiva de Dios que no estaba disponible en el AT.",
+    "type": "typological"
+  },
+  {
+    "reference": "Ἀγάπη (Agape - Amor)",
+    "title": "El Amor de Decisión",
+    "description": "El amor cristiano no es sentimiento sino decisión de buscar el bien del otro, base de toda la ética del NT.",
+    "type": "lexical"
   }
 ]

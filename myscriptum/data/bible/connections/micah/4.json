@@ -1,14 +1,32 @@
 [
   {
-    "type": "thematic",
-    "reference": "Referencias temáticas en la Biblia",
-    "title": "Tema Central del Capítulo",
-    "description": "Este capítulo conecta con el tema general del libro de micah."
+    "reference": "Hechos 7:1-60",
+    "title": "Historia de Israel",
+    "description": "El discurso de Esteban recorre la historia de Israel en la que este libro se inscribe.",
+    "type": "historical"
   },
   {
-    "type": "historical",
-    "reference": "micah 4",
-    "title": "Conexión Histórica",
-    "description": "Este pasaje se sitúa en un momento clave de la historia bíblica."
+    "reference": "Romanos 15:4",
+    "title": "Escritura para Nuestra Enseñanza",
+    "description": "Lo que fue escrito anteriormente fue escrito para nuestra instrucción, para que tengamos esperanza.",
+    "type": "thematic"
+  },
+  {
+    "reference": "Lucas 24:44-47",
+    "title": "Todo lo Escrito en la Ley y los Profetas",
+    "description": "Jesús resucitado enseñó que todo lo escrito en la Ley de Moisés, los Profetas y los Salmos habla de él.",
+    "type": "prophetic"
+  },
+  {
+    "reference": "Colosenses 2:16-17",
+    "title": "Sombra de lo por Venir",
+    "description": "Las prácticas y eventos del Antiguo Testamento son sombra de los bienes venideros; la realidad es Cristo.",
+    "type": "typological"
+  },
+  {
+    "reference": "חֶסֶד (Hesed - Amor Fiel)",
+    "title": "Fidelidad Amorosa",
+    "description": "El amor comprometido de Dios a su pacto. La palabra que más captura la relación de Dios con su pueblo en el AT.",
+    "type": "lexical"
   }
 ]

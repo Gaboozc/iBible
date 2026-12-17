@@ -1,14 +1,32 @@
 [
   {
-    "type": "thematic",
-    "reference": "Referencias temáticas en la Biblia",
-    "title": "Tema Central del Capítulo",
-    "description": "Este capítulo conecta con el tema general del libro de proverbs."
+    "reference": "Nehemías 9:1-38",
+    "title": "Confesión Nacional",
+    "description": "Israel confiesa los hechos de la historia de la salvación que incluye los eventos de este libro.",
+    "type": "historical"
   },
   {
-    "type": "historical",
-    "reference": "proverbs 29",
-    "title": "Conexión Histórica",
-    "description": "Este pasaje se sitúa en un momento clave de la historia bíblica."
+    "reference": "Salmo 119:105",
+    "title": "La Palabra como Lámpara",
+    "description": "El Salterio celebra la ley de Dios como guía para el camino, principio que este libro expresa en su contexto.",
+    "type": "thematic"
+  },
+  {
+    "reference": "1 Pedro 1:10-12",
+    "title": "Los Profetas Investigaban la Gracia",
+    "description": "Los profetas que ministraban la gracia buscaban y preguntaban acerca de esa salvación que ahora se ha revelado.",
+    "type": "prophetic"
+  },
+  {
+    "reference": "Hebreos 10:1",
+    "title": "La Ley como Sombra",
+    "description": "La ley tiene la sombra de los bienes venideros, no la imagen misma de las cosas.",
+    "type": "typological"
+  },
+  {
+    "reference": "שָׁלוֹם (Shalom - Paz)",
+    "title": "Bienestar Integral",
+    "description": "Más que ausencia de conflicto: bienestar total que abarca salud, prosperidad, relaciones restauradas y comunión con Dios.",
+    "type": "lexical"
   }
 ]

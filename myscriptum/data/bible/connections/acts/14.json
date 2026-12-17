@@ -1,14 +1,32 @@
 [
   {
-    "type": "thematic",
-    "reference": "Referencias temáticas en la Biblia",
-    "title": "Tema Central del Capítulo",
-    "description": "Este capítulo conecta con el tema general del libro de acts."
+    "reference": "Génesis 12:1-3",
+    "title": "La Misión Abrahámica",
+    "description": "La expansión de Hechos hacia judíos y gentiles es el cumplimiento de la promesa de bendición a todas las familias.",
+    "type": "historical"
   },
   {
-    "type": "historical",
-    "reference": "acts 14",
-    "title": "Conexión Histórica",
-    "description": "Este pasaje se sitúa en un momento clave de la historia bíblica."
+    "reference": "Romanos 1:16",
+    "title": "Al Judío Primeramente",
+    "description": "La estrategia misionera de Hechos (sinagoga primero, luego gentiles) refleja el principio de Romanos 1:16.",
+    "type": "thematic"
+  },
+  {
+    "reference": "Isaías 53:7-8",
+    "title": "El Eunuco y la Profecía",
+    "description": "El eunuco etíope estaba leyendo Isaías 53 cuando Felipe se acercó para explicar que ese siervo es Jesús.",
+    "type": "prophetic"
+  },
+  {
+    "reference": "Números 11:24-29",
+    "title": "El Espíritu Repartido",
+    "description": "El espíritu dado a los 70 ancianos prefigura el derramamiento sobre toda carne en Pentecostés.",
+    "type": "typological"
+  },
+  {
+    "reference": "Βαπτίζω (Baptizo - Bautizar)",
+    "title": "El Bautismo en el Nombre",
+    "description": "En Hechos el bautismo en el nombre de Jesús marca entrada a la comunidad del Espíritu.",
+    "type": "lexical"
   }
 ]

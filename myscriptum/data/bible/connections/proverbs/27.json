@@ -1,14 +1,32 @@
 [
   {
-    "type": "thematic",
-    "reference": "Referencias temáticas en la Biblia",
-    "title": "Tema Central del Capítulo",
-    "description": "Este capítulo conecta con el tema general del libro de proverbs."
+    "reference": "Hebreos 1:1-2",
+    "title": "Revelación Progresiva",
+    "description": "Dios habló en diversas ocasiones y maneras a los padres por los profetas. Este texto forma parte de esa revelación progresiva.",
+    "type": "historical"
   },
   {
-    "type": "historical",
-    "reference": "proverbs 27",
-    "title": "Conexión Histórica",
-    "description": "Este pasaje se sitúa en un momento clave de la historia bíblica."
+    "reference": "Hebreos 11:1-40",
+    "title": "Héroes de la Fe del AT",
+    "description": "El autor de Hebreos honra a los creyentes del Antiguo Testamento que confiaron en las promesas de Dios.",
+    "type": "thematic"
+  },
+  {
+    "reference": "1 Pedro 1:10-12",
+    "title": "Los Profetas Investigaban la Gracia",
+    "description": "Los profetas que ministraban la gracia buscaban y preguntaban acerca de esa salvación que ahora se ha revelado.",
+    "type": "prophetic"
+  },
+  {
+    "reference": "Hebreos 10:1",
+    "title": "La Ley como Sombra",
+    "description": "La ley tiene la sombra de los bienes venideros, no la imagen misma de las cosas.",
+    "type": "typological"
+  },
+  {
+    "reference": "יהוה (YHWH - El Señor)",
+    "title": "El Nombre Divino",
+    "description": "El nombre personal de Dios aparece miles de veces en el AT. Expresa su existencia eterna, fidelidad y relación de pacto.",
+    "type": "lexical"
   }
 ]

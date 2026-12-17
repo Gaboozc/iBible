@@ -1,14 +1,32 @@
 [
   {
-    "type": "thematic",
-    "reference": "Referencias temáticas en la Biblia",
-    "title": "Tema Central del Capítulo",
-    "description": "Este capítulo conecta con el tema general del libro de psalms."
+    "reference": "Esdras 3:10-11",
+    "title": "Salmos en el Regreso del Exilio",
+    "description": "Al regresar del exilio, Israel cantó a Jehová con alabanza según las instrucciones de David.",
+    "type": "historical"
   },
   {
-    "type": "historical",
-    "reference": "psalms 143",
-    "title": "Conexión Histórica",
-    "description": "Este pasaje se sitúa en un momento clave de la historia bíblica."
+    "reference": "Santiago 5:13",
+    "title": "Oración y Canto",
+    "description": "Santiago conecta el sufrimiento con la oración y la alegría con el canto, reflejo del espíritu del Salterio.",
+    "type": "thematic"
+  },
+  {
+    "reference": "Lucas 24:44",
+    "title": "Salmos Cumplidos en Cristo",
+    "description": "Jesús resucitado explica que todo lo escrito en los Salmos acerca de él debía cumplirse.",
+    "type": "prophetic"
+  },
+  {
+    "reference": "Hebreos 5:5-6",
+    "title": "Salmo 2 y Sacerdocio",
+    "description": "Dios dice al Hijo en el Salmo 2: \"Tú eres mi Hijo\" — texto aplicado a la entronización de Cristo.",
+    "type": "typological"
+  },
+  {
+    "reference": "שָׁלוֹם (Shalom - Paz/Plenitud)",
+    "title": "Plenitud Integral",
+    "description": "Más que ausencia de guerra: shalom es bienestar total, armonía con Dios y los hombres.",
+    "type": "lexical"
   }
 ]

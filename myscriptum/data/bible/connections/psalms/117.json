@@ -1,14 +1,32 @@
 [
   {
-    "type": "thematic",
-    "reference": "Referencias temáticas en la Biblia",
-    "title": "Tema Central del Capítulo",
-    "description": "Este capítulo conecta con el tema general del libro de psalms."
+    "reference": "1 Crónicas 16:7-36",
+    "title": "Salmo de Acción de Gracias",
+    "description": "David instituye el canto de salmos cuando el arca llega a Jerusalén, estableciendo la liturgia del Salterio.",
+    "type": "historical"
   },
   {
-    "type": "historical",
-    "reference": "psalms 117",
-    "title": "Conexión Histórica",
-    "description": "Este pasaje se sitúa en un momento clave de la historia bíblica."
+    "reference": "Efesios 5:18-20",
+    "title": "Salmos en la Adoración Cristiana",
+    "description": "Pablo exhorta a la iglesia a cantar salmos, himnos y cánticos espirituales en la adoración a Dios.",
+    "type": "thematic"
+  },
+  {
+    "reference": "Hechos 2:25-31",
+    "title": "Salmo 16 y la Resurrección",
+    "description": "Pedro interpreta el Salmo 16 como profecía de la resurrección de Cristo, cuyo cuerpo no vería corrupción.",
+    "type": "prophetic"
+  },
+  {
+    "reference": "Hebreos 5:5-6",
+    "title": "Salmo 2 y Sacerdocio",
+    "description": "Dios dice al Hijo en el Salmo 2: \"Tú eres mi Hijo\" — texto aplicado a la entronización de Cristo.",
+    "type": "typological"
+  },
+  {
+    "reference": "הַלְלוּיָהּ (Halleluyah - Alabad a Dios)",
+    "title": "El Gran Grito de Alabanza",
+    "description": "Compuesto de hallel (alabad) y Yah (forma de Yahvé). Aparece en los salmos de ascensos y en Apocalipsis 19.",
+    "type": "lexical"
   }
 ]

@@ -1,14 +1,32 @@
 [
   {
-    "type": "thematic",
-    "reference": "Referencias temáticas en la Biblia",
-    "title": "Tema Central del Capítulo",
-    "description": "Este capítulo conecta con el tema general del libro de acts."
+    "reference": "Joel 2:28-32",
+    "title": "El Derramamiento del Espíritu",
+    "description": "Pedro explica Pentecostés citando a Joel: el derramamiento del Espíritu prometido se cumple en Hechos 2.",
+    "type": "historical"
   },
   {
-    "type": "historical",
-    "reference": "acts 24",
-    "title": "Conexión Histórica",
-    "description": "Este pasaje se sitúa en un momento clave de la historia bíblica."
+    "reference": "Juan 14:16-17",
+    "title": "El Espíritu Prometido",
+    "description": "Jesús prometió el Consolador en el evangelio de Juan; Hechos muestra ese cumplimiento desde el día de Pentecostés.",
+    "type": "thematic"
+  },
+  {
+    "reference": "Isaías 53:7-8",
+    "title": "El Eunuco y la Profecía",
+    "description": "El eunuco etíope estaba leyendo Isaías 53 cuando Felipe se acercó para explicar que ese siervo es Jesús.",
+    "type": "prophetic"
+  },
+  {
+    "reference": "Números 11:24-29",
+    "title": "El Espíritu Repartido",
+    "description": "El espíritu dado a los 70 ancianos prefigura el derramamiento sobre toda carne en Pentecostés.",
+    "type": "typological"
+  },
+  {
+    "reference": "Μάρτυς (Martys - Testigo)",
+    "title": "Los Testigos de Cristo",
+    "description": "La comisión de Hechos 1:8 llama a los discípulos \"testigos\". De esta palabra viene \"mártir\" en el sentido posterior.",
+    "type": "lexical"
   }
 ]

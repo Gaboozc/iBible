@@ -1,14 +1,32 @@
 [
   {
-    "type": "thematic",
-    "reference": "Referencias temáticas en la Biblia",
-    "title": "Tema Central del Capítulo",
-    "description": "Este capítulo conecta con el tema general del libro de leviticus."
+    "reference": "Hebreos 7:11-19",
+    "title": "Sacerdocio Levítico vs. Melquisedec",
+    "description": "El escritor de Hebreos contrasta el sacerdocio levítico, establecido en este libro, con el eterno sacerdocio de Cristo.",
+    "type": "historical"
   },
   {
-    "type": "historical",
-    "reference": "leviticus 10",
-    "title": "Conexión Histórica",
-    "description": "Este pasaje se sitúa en un momento clave de la historia bíblica."
+    "reference": "1 Pedro 1:14-16",
+    "title": "\"Sed Santos\"",
+    "description": "El mandato \"sed santos como yo soy santo\" de Levítico 11 es citado directamente en la carta de Pedro.",
+    "type": "thematic"
+  },
+  {
+    "reference": "Hebreos 10:1-10",
+    "title": "Fin de los Sacrificios",
+    "description": "La ley con sus sacrificios levíticos era \"sombra de los bienes venideros\". Cristo ofrece el sacrificio definitivo.",
+    "type": "prophetic"
+  },
+  {
+    "reference": "Hebreos 13:11-12",
+    "title": "Fuera del Campamento",
+    "description": "El rito del Día de la Expiación donde se sacaba el sacrificio fuera del campamento tipifica la crucifixión de Cristo.",
+    "type": "typological"
+  },
+  {
+    "reference": "כִּפֻּרִים (Kipurim - Expiación)",
+    "title": "Raíz de la Expiación",
+    "description": "La raíz כפר (kaphar) significa \"cubrir\". El Día de la Expiación cubre los pecados del pueblo ante Dios.",
+    "type": "lexical"
   }
 ]

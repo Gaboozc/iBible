@@ -1,14 +1,32 @@
 [
   {
-    "type": "thematic",
-    "reference": "Referencias temáticas en la Biblia",
-    "title": "Tema Central del Capítulo",
-    "description": "Este capítulo conecta con el tema general del libro de acts."
+    "reference": "Joel 2:28-32",
+    "title": "El Derramamiento del Espíritu",
+    "description": "Pedro explica Pentecostés citando a Joel: el derramamiento del Espíritu prometido se cumple en Hechos 2.",
+    "type": "historical"
   },
   {
-    "type": "historical",
-    "reference": "acts 15",
-    "title": "Conexión Histórica",
-    "description": "Este pasaje se sitúa en un momento clave de la historia bíblica."
+    "reference": "Juan 14:16-17",
+    "title": "El Espíritu Prometido",
+    "description": "Jesús prometió el Consolador en el evangelio de Juan; Hechos muestra ese cumplimiento desde el día de Pentecostés.",
+    "type": "thematic"
+  },
+  {
+    "reference": "Amós 9:11-12",
+    "title": "Restauración de la Casa de David",
+    "description": "Santiago cita a Amós en el Concilio de Jerusalén para demostrar que la inclusión de gentiles era plan divino.",
+    "type": "prophetic"
+  },
+  {
+    "reference": "Éxodo 19:16-20",
+    "title": "El Fuego del Sinaí",
+    "description": "Las lenguas de fuego de Pentecostés recuerdan la presencia de Dios en el Sinaí con fuego y viento.",
+    "type": "typological"
+  },
+  {
+    "reference": "Μάρτυς (Martys - Testigo)",
+    "title": "Los Testigos de Cristo",
+    "description": "La comisión de Hechos 1:8 llama a los discípulos \"testigos\". De esta palabra viene \"mártir\" en el sentido posterior.",
+    "type": "lexical"
   }
 ]

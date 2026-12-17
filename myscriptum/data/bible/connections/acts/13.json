@@ -1,14 +1,32 @@
 [
   {
-    "type": "thematic",
-    "reference": "Referencias temáticas en la Biblia",
-    "title": "Tema Central del Capítulo",
-    "description": "Este capítulo conecta con el tema general del libro de acts."
+    "reference": "Isaías 49:6",
+    "title": "Hasta los Confines de la Tierra",
+    "description": "La comisión de Jesús en Hechos 1:8 retoma este versículo de Isaías sobre la luz para las naciones.",
+    "type": "historical"
   },
   {
-    "type": "historical",
-    "reference": "acts 13",
-    "title": "Conexión Histórica",
-    "description": "Este pasaje se sitúa en un momento clave de la historia bíblica."
+    "reference": "Efesios 4:4-6",
+    "title": "La Unidad del Cuerpo",
+    "description": "La diversidad de la iglesia en Hechos —judíos, samaritanos, gentiles— anticipa la teología paulina de un solo cuerpo.",
+    "type": "thematic"
+  },
+  {
+    "reference": "Amós 9:11-12",
+    "title": "Restauración de la Casa de David",
+    "description": "Santiago cita a Amós en el Concilio de Jerusalén para demostrar que la inclusión de gentiles era plan divino.",
+    "type": "prophetic"
+  },
+  {
+    "reference": "Éxodo 19:16-20",
+    "title": "El Fuego del Sinaí",
+    "description": "Las lenguas de fuego de Pentecostés recuerdan la presencia de Dios en el Sinaí con fuego y viento.",
+    "type": "typological"
+  },
+  {
+    "reference": "Ἐκκλησία (Ekklesia - Iglesia)",
+    "title": "La Asamblea de Cristo",
+    "description": "Palabra griega para asamblea convocada. Hechos narra el nacimiento y expansión de esta nueva comunidad.",
+    "type": "lexical"
   }
 ]

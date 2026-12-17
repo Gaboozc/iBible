@@ -1,14 +1,32 @@
 [
   {
-    "type": "thematic",
-    "reference": "Referencias temáticas en la Biblia",
-    "title": "Tema Central del Capítulo",
-    "description": "Este capítulo conecta con el tema general del libro de genesis."
+    "reference": "Josué 24:2-4",
+    "title": "Los Orígenes Patriarcales",
+    "description": "Josué repasa la historia de los antepasados de Israel desde el otro lado del río.",
+    "type": "historical"
   },
   {
-    "type": "historical",
-    "reference": "genesis 15",
-    "title": "Conexión Histórica",
-    "description": "Este pasaje se sitúa en un momento clave de la historia bíblica."
+    "reference": "Apocalipsis 21:1-5",
+    "title": "Nueva Creación",
+    "description": "El final de la Biblia responde al inicio: una nueva creación restaura lo que el pecado destruyó en Génesis.",
+    "type": "thematic"
+  },
+  {
+    "reference": "Gálatas 3:6-9",
+    "title": "Promesa a Abraham Cumplida",
+    "description": "La bendición prometida a Abraham en Génesis alcanza a todas las naciones en Cristo.",
+    "type": "prophetic"
+  },
+  {
+    "reference": "Mateo 1:1-17",
+    "title": "Genealogía Mesiánica",
+    "description": "Las promesas de Génesis a Abraham y David se cumplen en la genealogía de Jesucristo.",
+    "type": "typological"
+  },
+  {
+    "reference": "חֶסֶד (Hesed - Amor de pacto)",
+    "title": "Fidelidad Amorosa",
+    "description": "Término teológico clave que aparece con José y los patriarcas, señalando la fidelidad de Dios a su promesa.",
+    "type": "lexical"
   }
 ]

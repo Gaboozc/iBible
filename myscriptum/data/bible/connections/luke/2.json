@@ -1,14 +1,32 @@
 [
   {
-    "type": "thematic",
-    "reference": "Referencias temáticas en la Biblia",
-    "title": "Tema Central del Capítulo",
-    "description": "Este capítulo conecta con el tema general del libro de luke."
+    "reference": "Malaquías 4:5-6",
+    "title": "El Elías que Vendrá",
+    "description": "Juan el Bautista cumple la promesa de Malaquías de Elías que prepara el regreso del pueblo a Dios.",
+    "type": "historical"
   },
   {
-    "type": "historical",
-    "reference": "luke 2",
-    "title": "Conexión Histórica",
-    "description": "Este pasaje se sitúa en un momento clave de la historia bíblica."
+    "reference": "Efesios 2:11-22",
+    "title": "La Inclusión de los Gentiles",
+    "description": "Lucas destaca la inclusión de gentiles, samaritanos y mujeres, preludio de la misión universal de Hechos y Pablo.",
+    "type": "thematic"
+  },
+  {
+    "reference": "Génesis 12:3",
+    "title": "Bendición para Todas las Naciones",
+    "description": "La misión universal de Lucas-Hechos es el cumplimiento de la promesa a Abraham: todas las familias serán bendecidas.",
+    "type": "prophetic"
+  },
+  {
+    "reference": "1 Reyes 17:8-24",
+    "title": "Elías y la Viuda",
+    "description": "Jesús cita a Elías y la viuda de Sarepta para mostrar que Dios siempre ha extendido gracia más allá de Israel.",
+    "type": "typological"
+  },
+  {
+    "reference": "Εἰρήνη (Eirene - Paz)",
+    "title": "Paz Mesiánica",
+    "description": "Los ángeles anuncian paz al nacer Jesús; el shalom mesiánico que trae abarca sanidad, perdón y reconciliación.",
+    "type": "lexical"
   }
 ]

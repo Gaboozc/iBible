@@ -1,14 +1,32 @@
 [
   {
-    "type": "thematic",
-    "reference": "Referencias temáticas en la Biblia",
-    "title": "Tema Central del Capítulo",
-    "description": "Este capítulo conecta con el tema general del libro de psalms."
+    "reference": "1 Crónicas 16:7-36",
+    "title": "Salmo de Acción de Gracias",
+    "description": "David instituye el canto de salmos cuando el arca llega a Jerusalén, estableciendo la liturgia del Salterio.",
+    "type": "historical"
   },
   {
-    "type": "historical",
-    "reference": "psalms 133",
-    "title": "Conexión Histórica",
-    "description": "Este pasaje se sitúa en un momento clave de la historia bíblica."
+    "reference": "Colosenses 3:16",
+    "title": "La Palabra habitando en Riqueza",
+    "description": "La enseñanza y la adoración mutua en la comunidad cristiana incluye el canto de salmos.",
+    "type": "thematic"
+  },
+  {
+    "reference": "Mateo 21:9",
+    "title": "Hosanna - Salmo 118",
+    "description": "La multitud cita el Salmo 118 al recibir a Jesús en Jerusalén, reconociéndolo como el que viene en nombre del Señor.",
+    "type": "prophetic"
+  },
+  {
+    "reference": "Hebreos 5:5-6",
+    "title": "Salmo 2 y Sacerdocio",
+    "description": "Dios dice al Hijo en el Salmo 2: \"Tú eres mi Hijo\" — texto aplicado a la entronización de Cristo.",
+    "type": "typological"
+  },
+  {
+    "reference": "הַלְלוּיָהּ (Halleluyah - Alabad a Dios)",
+    "title": "El Gran Grito de Alabanza",
+    "description": "Compuesto de hallel (alabad) y Yah (forma de Yahvé). Aparece en los salmos de ascensos y en Apocalipsis 19.",
+    "type": "lexical"
   }
 ]

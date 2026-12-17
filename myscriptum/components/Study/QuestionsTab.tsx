@@ -1,7 +1,8 @@
 'use client';
 
-import { Eye, Lightbulb, Target, ChevronDown, ChevronUp } from 'lucide-react';
-import { useState } from 'react';
+import { Eye, Lightbulb, Target, ChevronDown, ChevronUp, MessageSquare } from 'lucide-react';
+import { useEffect, useRef, useState } from 'react';
+import { useLanguage } from '@/lib/contexts/LanguageContext';
 
 interface ReflectionQuestion {
   stage: string;
@@ -11,7 +12,6 @@ interface ReflectionQuestion {
 
 interface QuestionsTabProps {
   questions?: ReflectionQuestion[];
-  isActive?: boolean;
   answers?: Record<number, string>;
   onAnswerChange?: (index: number, value: string) => void;
 }
@@ -45,17 +45,44 @@ const stageConfig = {
 
 type StageKey = keyof typeof stageConfig;
 
-export function QuestionsTab({ questions = [], isActive = true, answers = {}, onAnswerChange }: QuestionsTabProps) {
+export function QuestionsTab({ questions = [], answers = {}, onAnswerChange }: QuestionsTabProps) {
+  const [expandedQuestion, setExpandedQuestion] = useState<number | null>(null);
+  const [draftAnswers, setDraftAnswers] = useState<Record<number, string>>(answers);
+  const [savedIndicators, setSavedIndicators] = useState<Record<number, boolean>>({});
+  const saveTimersRef = useRef<Map<number, ReturnType<typeof setTimeout>>>(new Map());
+  const hideTimersRef = useRef<Map<number, ReturnType<typeof setTimeout>>>(new Map());
+  const { language } = useLanguage();
+
+  useEffect(() => {
+    setDraftAnswers(answers);
+  }, [answers]);
+
+  useEffect(() => {
+    const saveTimers = saveTimersRef.current;
+    const hideTimers = hideTimersRef.current;
+    return () => {
+      saveTimers.forEach((timer) => clearTimeout(timer));
+      hideTimers.forEach((timer) => clearTimeout(timer));
+    };
+  }, []);
+
   if (!questions || questions.length === 0) {
     return (
-      <div className="py-12 text-center text-slate-600">
-        <p className="text-lg">Preguntas de reflexión no disponibles</p>
-        <p className="text-sm mt-2">Esta funcionalidad será añadida próximamente</p>
+      <div className="py-12 text-center text-slate-600 flex flex-col items-center gap-3">
+        <div className="h-12 w-12 rounded-full bg-slate-100 flex items-center justify-center">
+          <MessageSquare className="h-6 w-6 text-slate-600" />
+        </div>
+        <p className="text-lg font-semibold">
+          {language === 'es' ? 'Preguntas de reflexión no disponibles' : 'Reflection questions are not available'}
+        </p>
+        <p className="text-sm mt-1">
+          {language === 'es'
+            ? 'No hay preguntas cargadas para este capítulo todavía.'
+            : 'No questions have been loaded for this chapter yet.'}
+        </p>
       </div>
     );
   }
-
-  const [expandedQuestion, setExpandedQuestion] = useState<number | null>(null);
 
   const questionsByStage = questions.reduce((acc, q, idx) => {
     if (!acc[q.stage]) acc[q.stage] = [];
@@ -67,8 +94,44 @@ export function QuestionsTab({ questions = [], isActive = true, answers = {}, on
     setExpandedQuestion(expandedQuestion === idx ? null : idx);
   };
 
+  const handleQuestionTriggerKeyDown = (event: React.KeyboardEvent<HTMLButtonElement>, idx: number) => {
+    if (event.key === 'Enter' || event.key === ' ') {
+      event.preventDefault();
+      toggleQuestion(idx);
+    }
+    if (event.key === 'Escape') {
+      setExpandedQuestion(null);
+    }
+  };
+
+  const scheduleAutosave = (idx: number, value: string) => {
+    const existingSaveTimer = saveTimersRef.current.get(idx);
+    if (existingSaveTimer) {
+      clearTimeout(existingSaveTimer);
+    }
+
+    const timer = setTimeout(() => {
+      onAnswerChange?.(idx, value);
+      setSavedIndicators((prev) => ({ ...prev, [idx]: true }));
+
+      const existingHideTimer = hideTimersRef.current.get(idx);
+      if (existingHideTimer) {
+        clearTimeout(existingHideTimer);
+      }
+
+      const hideTimer = setTimeout(() => {
+        setSavedIndicators((prev) => ({ ...prev, [idx]: false }));
+      }, 2000);
+
+      hideTimersRef.current.set(idx, hideTimer);
+    }, 800);
+
+    saveTimersRef.current.set(idx, timer);
+  };
+
   const updateAnswer = (idx: number, value: string) => {
-    onAnswerChange?.(idx, value);
+    setDraftAnswers((prev) => ({ ...prev, [idx]: value }));
+    scheduleAutosave(idx, value);
   };
 
   return (
@@ -116,6 +179,7 @@ export function QuestionsTab({ questions = [], isActive = true, answers = {}, on
                     {/* Question Header */}
                     <button
                       onClick={() => toggleQuestion(idx)}
+                      onKeyDown={(event) => handleQuestionTriggerKeyDown(event, idx)}
                       className="w-full text-left p-3 sm:p-4 bg-white hover:bg-slate-50 transition-colors flex items-start justify-between gap-3"
                     >
                       <div className="flex-1">
@@ -146,21 +210,23 @@ export function QuestionsTab({ questions = [], isActive = true, answers = {}, on
                             Tu respuesta:
                           </label>
                           <textarea
-                            value={answers[idx] || ''}
+                            value={draftAnswers[idx] || ''}
                             onChange={(e) => updateAnswer(idx, e.target.value)}
                             placeholder="Escribe tu reflexión aquí..."
                             className="w-full min-h-[100px] sm:min-h-[120px] p-3 border border-slate-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-blue-500 focus:border-transparent resize-y text-xs sm:text-sm"
                           />
-                          <p className="text-[10px] sm:text-xs text-slate-500 mt-1">
-                            {answers[idx]?.length || 0} caracteres
+                          <p
+                            className={`text-[10px] sm:text-xs mt-1 transition-opacity ${savedIndicators[idx] ? 'opacity-100 text-emerald-700' : 'opacity-0 text-transparent'}`}
+                            aria-live="polite"
+                          >
+                            {language === 'es' ? '✓ Guardado' : '✓ Saved'}
+                          </p>
+                          <p className="text-[10px] sm:text-xs text-slate-600 mt-1">
+                            {draftAnswers[idx]?.length || 0} caracteres
                           </p>
                         </div>
 
-                        {/* Action Buttons */}
                         <div className="flex flex-wrap gap-2">
-                          <button className="w-full sm:w-auto px-4 py-2 bg-blue-600 text-white rounded-lg hover:bg-blue-700 transition-colors text-xs sm:text-sm font-medium">
-                            Guardar respuesta
-                          </button>
                           <button
                             onClick={() => updateAnswer(idx, '')}
                             className="w-full sm:w-auto px-4 py-2 bg-slate-200 text-slate-700 rounded-lg hover:bg-slate-300 transition-colors text-xs sm:text-sm font-medium"
@@ -213,7 +279,7 @@ export function QuestionsTab({ questions = [], isActive = true, answers = {}, on
       <div className="bg-white border border-slate-200 rounded-lg p-3 sm:p-4">
         <div className="flex items-center justify-between mb-2">
           <span className="text-xs sm:text-sm font-semibold text-slate-700">Progreso de respuestas</span>
-          <span className="text-xs sm:text-sm text-slate-500">
+          <span className="text-xs sm:text-sm text-slate-600">
             {Object.keys(answers).filter((k) => answers[parseInt(k, 10)]?.trim().length > 0).length} de {questions.length}
           </span>
         </div>

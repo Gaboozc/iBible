@@ -1,14 +1,32 @@
 [
   {
-    "type": "thematic",
-    "reference": "Referencias temáticas en la Biblia",
-    "title": "Tema Central del Capítulo",
-    "description": "Este capítulo conecta con el tema general del libro de isaiah."
+    "reference": "2 Reyes 16:1-20",
+    "title": "El Rey Acaz",
+    "description": "El rey Acaz cuyo reinado acompaña las primeras profecías de Isaías: su infidelidad da contexto a la promesa del Emanuel.",
+    "type": "historical"
   },
   {
-    "type": "historical",
-    "reference": "isaiah 9",
-    "title": "Conexión Histórica",
-    "description": "Este pasaje se sitúa en un momento clave de la historia bíblica."
+    "reference": "Juan 12:38-41",
+    "title": "Isaías Vio la Gloria de Cristo",
+    "description": "Juan afirma que cuando Isaías vio al Santo (cap. 6) y habló del Siervo (cap. 53), estaba viendo la gloria de Jesús.",
+    "type": "thematic"
+  },
+  {
+    "reference": "Mateo 1:22-23",
+    "title": "El Emanuel",
+    "description": "Isaías 7:14 es citado por Mateo como profecía cumplida en el nacimiento virginal de Jesús.",
+    "type": "prophetic"
+  },
+  {
+    "reference": "1 Pedro 2:22-25",
+    "title": "El Siervo y la Iglesia",
+    "description": "Pedro aplica directamente Isaías 53 a Jesús y a la vida de los creyentes que siguen sus pasos.",
+    "type": "typological"
+  },
+  {
+    "reference": "קָדוֹשׁ יִשְׂרָאֵל (Kadosh Israel - El Santo de Israel)",
+    "title": "El Nombre Distintivo",
+    "description": "Isaías usa \"el Santo de Israel\" más de 25 veces, su designación favorita para Dios que enfatiza santidad y relación.",
+    "type": "lexical"
   }
 ]

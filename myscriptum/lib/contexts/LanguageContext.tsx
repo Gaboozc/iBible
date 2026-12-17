@@ -39,6 +39,27 @@ const translations = {
     'tab.lexicon': 'Lexicón',
     'tab.connections': 'Conexiones',
     'tab.reflection': 'Reflexión',
+    'tab.compare': 'Comparar',
+
+    // Search
+    'search.title': 'Buscar en la Biblia',
+    'search.placeholder': 'Buscar versículos, palabras, temas...',
+    'search.noResults': 'No se encontraron resultados',
+    'search.results': 'resultados',
+    'search.searching': 'Buscando...',
+    'search.hint': 'Ingresa una palabra o frase para buscar en toda la Biblia',
+
+    // Concordance
+    'concordance.title': 'Concordancia',
+    'concordance.occurrences': 'apariciones',
+
+    // Reading Plans
+    'plans.title': 'Planes de Lectura',
+    'plans.start': 'Iniciar plan',
+    'plans.continue': 'Continuar',
+    'plans.completed': 'Completado',
+    'plans.daysRemaining': 'días restantes',
+    'plans.progress': 'Progreso',
 
     // Study Page - Controls
     'study.back': 'Volver',
@@ -74,6 +95,7 @@ const translations = {
     // Navigation
     'nav.home': 'Inicio',
     'nav.library': 'Biblioteca',
+    'nav.notes': 'Notas',
     'nav.progress': 'Progreso',
   },
   en: {
@@ -98,6 +120,27 @@ const translations = {
     'tab.lexicon': 'Lexicon',
     'tab.connections': 'Connections',
     'tab.reflection': 'Reflection',
+    'tab.compare': 'Compare',
+
+    // Search
+    'search.title': 'Search the Bible',
+    'search.placeholder': 'Search verses, words, topics...',
+    'search.noResults': 'No results found',
+    'search.results': 'results',
+    'search.searching': 'Searching...',
+    'search.hint': 'Enter a word or phrase to search the entire Bible',
+
+    // Concordance
+    'concordance.title': 'Concordance',
+    'concordance.occurrences': 'occurrences',
+
+    // Reading Plans
+    'plans.title': 'Reading Plans',
+    'plans.start': 'Start plan',
+    'plans.continue': 'Continue',
+    'plans.completed': 'Completed',
+    'plans.daysRemaining': 'days remaining',
+    'plans.progress': 'Progress',
 
     // Study Page - Controls
     'study.back': 'Back',
@@ -133,6 +176,7 @@ const translations = {
     // Navigation
     'nav.home': 'Home',
     'nav.library': 'Library',
+    'nav.notes': 'Notes',
     'nav.progress': 'Progress',
   },
 } as const;

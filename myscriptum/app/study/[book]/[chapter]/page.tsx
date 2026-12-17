@@ -2,7 +2,7 @@
 
 import { useEffect, useState } from 'react';
 import { useParams } from 'next/navigation';
-import { ChevronLeft, Check, Moon, Sun } from 'lucide-react';
+import { ChevronLeft, ChevronRight, Check, Moon, Sun } from 'lucide-react';
 import Link from 'next/link';
 import { StudyTabs } from '@/components/Study/StudyTabs';
 import { HistoricalContextTab } from '@/components/Study/HistoricalContextTab';
@@ -11,8 +11,8 @@ import { AnalysisTab } from '@/components/Study/AnalysisTab';
 import { EtymologyTab } from '@/components/Study/EtymologyTab';
 import { ConnectionsTab } from '@/components/Study/ConnectionsTab';
 import { QuestionsTab } from '@/components/Study/QuestionsTab';
+import { CompareTab } from '@/components/Study/CompareTab';
 import { ChapterNavDropdown } from '@/components/Study/ChapterNavDropdown';
-import { ezequiel1Data } from '@/data/ezequiel1';
 import { loadChapterText, BibleVersion, ChapterText } from '@/lib/bible/loader';
 import { 
   loadAnalysis, 
@@ -30,6 +30,8 @@ import { fetchBibleCatalog } from '@/app/actions/catalog';
 import type { BookEntry } from '@/data/bibleCatalog';
 import { useTheme, getColors } from '@/lib/contexts/ThemeContext';
 import { useLanguage } from '@/lib/contexts/LanguageContext';
+import { toCanonicalSlug } from '@/lib/bible/slugMap';
+import { SkeletonBlock } from '@/components/ui/SkeletonBlock';
 import {
   getChapterNote,
   getReadChapters,
@@ -38,9 +40,10 @@ import {
   setReadChapters as persistReadChapters,
   setReflectionAnswer,
   setLastViewedChapter,
+  recordStudyActivity,
 } from '@/lib/storage/localStore';
 
-type TabId = 'context' | 'text' | 'analysis' | 'etymology' | 'connections' | 'questions';
+type TabId = 'context' | 'text' | 'analysis' | 'etymology' | 'connections' | 'questions' | 'compare';
 
 export default function StudyPageDynamic() {
   const { mode, toggleTheme } = useTheme();
@@ -54,9 +57,9 @@ export default function StudyPageDynamic() {
   const [readChapters, setReadChapters] = useState<Set<string>>(new Set());
   const [book, setBook] = useState<BookEntry | null>(null);
   const [isLoading, setIsLoading] = useState(true);
-  const [debugInfo, setDebugInfo] = useState<string>('');
   
   // Analysis data
+  const [isLoadingAnalysis, setIsLoadingAnalysis] = useState(false);
   const [structuralAnalysis, setStructuralAnalysis] = useState<StructuralAnalysis | null>(null);
   const [contextData, setContextData] = useState<HistoricalContext | null>(null);
   const [etymologyWords, setEtymologyWords] = useState<KeyWord[] | null>(null);
@@ -66,7 +69,8 @@ export default function StudyPageDynamic() {
   const [chapterNote, setChapterNoteState] = useState('');
 
   const chapterNum = params?.chapter ? parseInt(params.chapter as string, 10) : 0;
-  const bookSlug = params?.book ? (params.book as string) : '';
+  const routeBookSlug = params?.book ? (params.book as string) : '';
+  const bookSlug = routeBookSlug ? toCanonicalSlug(routeBookSlug) : '';
   const chapterKey = `${bookSlug}:${chapterNum}`;
 
   // Sync local version state with bibleVersion from context
@@ -79,16 +83,12 @@ export default function StudyPageDynamic() {
     const loadBookInfo = async () => {
       try {
         if (!bookSlug || !chapterNum) {
-          setDebugInfo(`Invalid params: bookSlug="${bookSlug}", chapter=${chapterNum}`);
           setIsLoading(false);
           return;
         }
 
         const catalog = await fetchBibleCatalog();
-        console.log('Catalog loaded, looking for book:', bookSlug);
-        const allBooks = catalog.flatMap(t => t.books.map(b => ({ name: b.name, slug: b.slug, testament: t.name })));
-        console.log('Available books:', allBooks);
-        
+
         let foundBook: BookEntry | null = null;
 
         for (const testament of catalog) {
@@ -99,16 +99,13 @@ export default function StudyPageDynamic() {
           }
         }
 
-        console.log('Found book:', foundBook?.name || 'NOT FOUND');
         setBook(foundBook);
-        setDebugInfo(`Looking for: ${bookSlug} ch ${chapterNum}. Found: ${foundBook?.name || 'NOT FOUND'}`);
 
         setReadChapters(getReadChapters());
 
         setIsLoading(false);
       } catch (error) {
         console.error('Error loading book info:', error);
-        setDebugInfo(`Error: ${error instanceof Error ? error.message : 'Unknown error'}`);
         setIsLoading(false);
       }
     };
@@ -120,6 +117,7 @@ export default function StudyPageDynamic() {
   useEffect(() => {
     if (bookSlug && chapterNum > 0) {
       setLastViewedChapter(`${bookSlug}:${chapterNum}`);
+      recordStudyActivity();
     }
   }, [bookSlug, chapterNum]);
 
@@ -136,9 +134,7 @@ export default function StudyPageDynamic() {
 
     const loadText = async () => {
       setIsLoadingText(true);
-      console.log('🔄 Loading text for:', { version: bibleVersion, bookSlug, chapterNum });
       const data = await loadChapterText(bibleVersion, bookSlug, chapterNum);
-      console.log('✅ Text loaded:', { data });
       if (isActive) {
         setChapterText(data);
         setIsLoadingText(false);
@@ -157,8 +153,7 @@ export default function StudyPageDynamic() {
   // Load analysis data (context, analysis, etymology, connections, questions)
   useEffect(() => {
     const loadAnalysisData = async () => {
-      console.log('📚 Loading analysis data for:', { bookSlug, chapterNum });
-      
+      setIsLoadingAnalysis(true);
       const [analysis, context, etymology, connections, questions] = await Promise.all([
         loadAnalysis(bookSlug, chapterNum),
         loadContext(bookSlug, chapterNum),
@@ -172,14 +167,7 @@ export default function StudyPageDynamic() {
       setEtymologyWords(etymology);
       setConnectionsList(connections);
       setQuestionsList(questions);
-      
-      console.log('✅ All analysis data loaded:', {
-        analysisLoaded: !!analysis,
-        contextLoaded: !!context,
-        etymologyCount: etymology?.length ?? 0,
-        connectionsCount: connections?.length ?? 0,
-        questionsCount: questions?.length ?? 0,
-      });
+      setIsLoadingAnalysis(false);
     };
 
     if (!isLoading && bookSlug && chapterNum > 0) {
@@ -202,7 +190,7 @@ export default function StudyPageDynamic() {
 
   const isChapterRead = book ? readChapters.has(`${book.id}:${chapterNum}`) : false;
 
-  const textVerses = (chapterText?.verses ?? ezequiel1Data.verses).map((verse) => {
+  const textVerses = (chapterText?.verses ?? []).map((verse) => {
     const maybeTextOriginal = (verse as { textOriginal?: unknown }).textOriginal;
     const maybeAnalysis = (verse as { analysis?: unknown }).analysis;
 
@@ -212,22 +200,6 @@ export default function StudyPageDynamic() {
       textOriginal: typeof maybeTextOriginal === 'string' ? maybeTextOriginal : undefined,
       analysis: typeof maybeAnalysis === 'string' ? maybeAnalysis : '',
     };
-  });
-
-  console.log('📖 Computed textVerses:', {
-    chapterTextExists: !!chapterText,
-    chapterTextVerses: chapterText?.verses.length ?? 0,
-    usingFallback: !chapterText,
-    finalVersesCount: textVerses.length,
-  });
-
-  console.log('🔍 Render check:', {
-    activeTab,
-    isLoadingText,
-    textVersesLength: textVerses.length,
-    willShowLoadingUI: isLoadingText,
-    willShowNoContentUI: !isLoadingText && textVerses.length === 0,
-    willShowTextTab: !isLoadingText && textVerses.length > 0,
   });
 
   const versionLabel =
@@ -245,8 +217,24 @@ export default function StudyPageDynamic() {
 
   if (isLoading) {
     return (
-      <div className="min-h-screen bg-gradient-to-b from-slate-900 to-slate-950 flex items-center justify-center">
-        <div className="text-slate-300">{t('study.loading')}</div>
+      <div className="min-h-screen" style={{ backgroundColor: palette.bg.primary }}>
+        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-6 sm:py-8 space-y-4">
+          <div className="rounded-xl border p-4 space-y-3" style={{ backgroundColor: palette.bg.secondary, borderColor: palette.accent.primary }}>
+            <SkeletonBlock width="45%" height="1.3rem" />
+            <SkeletonBlock width="30%" height="0.9rem" />
+            <div className="flex gap-2 pt-2">
+              <SkeletonBlock width="84px" height="2rem" />
+              <SkeletonBlock width="84px" height="2rem" />
+              <SkeletonBlock width="110px" height="2rem" />
+            </div>
+          </div>
+          <div className="rounded-xl border p-4 space-y-3" style={{ backgroundColor: palette.bg.secondary, borderColor: palette.accent.primary }}>
+            <SkeletonBlock width="70%" height="1rem" />
+            <SkeletonBlock width="92%" height="0.9rem" />
+            <SkeletonBlock width="86%" height="0.9rem" />
+            <SkeletonBlock width="78%" height="0.9rem" />
+          </div>
+        </div>
       </div>
     );
   }
@@ -256,9 +244,8 @@ export default function StudyPageDynamic() {
       <div className="min-h-screen bg-gradient-to-b from-slate-900 to-slate-950 flex flex-col items-center justify-center gap-4">
         <div className="text-slate-300 text-center">
           <p className="text-lg font-semibold mb-2">Libro no encontrado</p>
-          <p className="text-sm text-slate-500">Slug: {bookSlug}</p>
-          <p className="text-sm text-slate-500">Capítulo: {chapterNum}</p>
-          {debugInfo && <p className="text-xs text-slate-600 mt-2">{debugInfo}</p>}
+          <p className="text-sm text-slate-600">Slug: {bookSlug}</p>
+          <p className="text-sm text-slate-600">Capítulo: {chapterNum}</p>
         </div>
         <Link
           href="/library"
@@ -275,10 +262,81 @@ export default function StudyPageDynamic() {
       {/* Header */}
       <header className="sticky top-0 z-50 border-b" style={{ backgroundColor: palette.bg.header, borderColor: palette.accent.primary }}>
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-4">
-          <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-3 sm:gap-4">
+          <div className="md:hidden space-y-3">
+            <div className="flex items-center justify-between gap-3">
+              <div className="min-w-0">
+                <h1 className="text-lg font-bold truncate" style={{ color: palette.text.light }}>
+                  {book.name} {chapterNum}
+                </h1>
+                <p className="text-xs opacity-75" style={{ color: palette.text.light }}>{versionLabel}</p>
+              </div>
+              <ChapterNavDropdown currentBook={bookSlug} currentChapter={chapterNum} palette={palette} />
+            </div>
+
+            <div className="flex flex-wrap items-center gap-2">
+              <div className="flex gap-1 border-r pr-2 text-xs" style={{ borderColor: palette.accent.primary }}>
+                <button
+                  onClick={() => setBibleVersion('rv1909')}
+                  className="px-2 py-1 rounded-lg border transition text-xs font-medium whitespace-nowrap"
+                  style={{
+                    borderColor: palette.accent.primary,
+                    backgroundColor: bibleVersion === 'rv1909' ? palette.accent.secondary : 'transparent',
+                    color: bibleVersion === 'rv1909' ? palette.text.light : palette.accent.primary,
+                  }}
+                >
+                  ES
+                </button>
+                <button
+                  onClick={() => setBibleVersion('kjv')}
+                  className="px-2 py-1 rounded-lg border transition text-xs font-medium whitespace-nowrap"
+                  style={{
+                    borderColor: palette.accent.primary,
+                    backgroundColor: bibleVersion === 'kjv' ? palette.accent.secondary : 'transparent',
+                    color: bibleVersion === 'kjv' ? palette.text.light : palette.accent.primary,
+                  }}
+                >
+                  EN
+                </button>
+              </div>
+
+              <button
+                onClick={toggleReadChapter}
+                className="flex items-center gap-2 px-3 py-2 rounded-lg border transition text-xs"
+                style={{
+                  borderColor: palette.accent.primary,
+                  backgroundColor: isChapterRead ? palette.accent.secondary : 'transparent',
+                  color: palette.text.light,
+                }}
+              >
+                {isChapterRead && <Check className="h-4 w-4" />}
+                <span className="font-medium whitespace-nowrap">{isChapterRead ? t('library.read') : t('study.markRead')}</span>
+              </button>
+
+              <button
+                onClick={toggleTheme}
+                className="p-2 rounded-lg transition"
+                style={{ backgroundColor: palette.accent.secondary, color: palette.text.light }}
+                title={mode === 'light' ? t('theme.darkMode') : t('theme.lightMode')}
+                aria-label={mode === 'light' ? t('theme.darkMode') : t('theme.lightMode')}
+              >
+                {mode === 'light' ? <Moon className="h-4 w-4" /> : <Sun className="h-4 w-4" />}
+              </button>
+
+              <Link
+                href="/library"
+                className="flex items-center gap-1.5 px-2 py-1.5 rounded-lg border transition text-xs"
+                style={{ color: palette.text.light, borderColor: palette.accent.primary }}
+              >
+                <ChevronLeft className="h-4 w-4" />
+                <span>{t('study.back')}</span>
+              </Link>
+            </div>
+          </div>
+
+          <div className="hidden md:flex md:items-center justify-between gap-4">
             <Link
               href="/library"
-              className="flex items-center gap-2 transition text-xs sm:text-sm"
+              className="flex items-center gap-2 transition text-sm"
               style={{ color: palette.text.light }}
             >
               <ChevronLeft className="h-5 w-5" />
@@ -286,47 +344,42 @@ export default function StudyPageDynamic() {
             </Link>
 
             <div className="flex-1 text-center">
-              <h1 className="text-xl sm:text-2xl font-bold" style={{ color: palette.text.light }}>
+              <h1 className="text-2xl font-bold" style={{ color: palette.text.light }}>
                 {book.name} {chapterNum}
               </h1>
-              <p className="text-xs sm:text-sm opacity-75" style={{ color: palette.text.light }}>{versionLabel}</p>
+              <p className="text-sm opacity-75" style={{ color: palette.text.light }}>{versionLabel}</p>
             </div>
 
-            <div className="flex flex-wrap justify-center sm:justify-end gap-2 items-center">
-              {/* Chapter Navigation Dropdown */}
+            <div className="flex flex-wrap justify-end gap-2 items-center">
               <ChapterNavDropdown currentBook={bookSlug} currentChapter={chapterNum} palette={palette} />
-
-              {/* Language buttons */}
-              <div className="flex gap-1 border-r pr-2 sm:pr-3 text-xs" style={{ borderColor: palette.accent.primary }}>
+              <div className="flex gap-1 border-r pr-3 text-xs" style={{ borderColor: palette.accent.primary }}>
                 <button
                   onClick={() => setBibleVersion('rv1909')}
-                  className="px-2 sm:px-3 py-1 rounded-lg border transition text-xs font-medium whitespace-nowrap"
+                  className="px-3 py-1 rounded-lg border transition text-xs font-medium whitespace-nowrap"
                   style={{
                     borderColor: palette.accent.primary,
                     backgroundColor: bibleVersion === 'rv1909' ? palette.accent.secondary : 'transparent',
                     color: bibleVersion === 'rv1909' ? palette.text.light : palette.accent.primary,
                   }}
                 >
-                  <span className="sm:hidden">ES</span>
-                  <span className="hidden sm:inline">Español</span>
+                  Español
                 </button>
                 <button
                   onClick={() => setBibleVersion('kjv')}
-                  className="px-2 sm:px-3 py-1 rounded-lg border transition text-xs font-medium whitespace-nowrap"
+                  className="px-3 py-1 rounded-lg border transition text-xs font-medium whitespace-nowrap"
                   style={{
                     borderColor: palette.accent.primary,
                     backgroundColor: bibleVersion === 'kjv' ? palette.accent.secondary : 'transparent',
                     color: bibleVersion === 'kjv' ? palette.text.light : palette.accent.primary,
                   }}
                 >
-                  <span className="sm:hidden">EN</span>
-                  <span className="hidden sm:inline">English</span>
+                  English
                 </button>
               </div>
-              
+
               <button
                 onClick={toggleReadChapter}
-                className="flex items-center gap-2 px-3 sm:px-4 py-2 rounded-lg border transition text-xs sm:text-sm"
+                className="flex items-center gap-2 px-4 py-2 rounded-lg border transition text-sm"
                 style={{
                   borderColor: palette.accent.primary,
                   backgroundColor: isChapterRead ? palette.accent.secondary : 'transparent',
@@ -338,11 +391,12 @@ export default function StudyPageDynamic() {
               </button>
               <button
                 onClick={toggleTheme}
-                className="p-1.5 sm:p-2 rounded-lg transition"
+                className="p-2 rounded-lg transition"
                 style={{ backgroundColor: palette.accent.secondary, color: palette.text.light }}
                 title={mode === 'light' ? t('theme.darkMode') : t('theme.lightMode')}
+                aria-label={mode === 'light' ? t('theme.darkMode') : t('theme.lightMode')}
               >
-                {mode === 'light' ? <Moon className="h-4 w-4 sm:h-5 sm:w-5" /> : <Sun className="h-4 w-4 sm:h-5 sm:w-5" />}
+                {mode === 'light' ? <Moon className="h-5 w-5" /> : <Sun className="h-5 w-5" />}
               </button>
             </div>
           </div>
@@ -356,7 +410,7 @@ export default function StudyPageDynamic() {
           
           {/* Tab Content - FUERA del StudyTabs */}
           <div className={activeTab === 'context' ? 'p-4 sm:p-6' : 'hidden'}>
-            <HistoricalContextTab isActive={activeTab === 'context'} context={contextData || undefined} />
+            <HistoricalContextTab context={contextData || undefined} isLoading={isLoadingAnalysis} />
           </div>
 
           <div className={activeTab === 'text' ? 'p-4 sm:p-6' : 'hidden'}>
@@ -383,7 +437,7 @@ export default function StudyPageDynamic() {
           </div>
 
           <div className={activeTab === 'analysis' ? 'p-4 sm:p-6' : 'hidden'}>
-            <AnalysisTab isActive={activeTab === 'analysis'} structuralAnalysis={structuralAnalysis || undefined} />
+            <AnalysisTab structuralAnalysis={structuralAnalysis || undefined} isLoading={isLoadingAnalysis} />
           </div>
 
           <div className={activeTab === 'etymology' ? 'p-4 sm:p-6' : 'hidden'}>
@@ -391,18 +445,59 @@ export default function StudyPageDynamic() {
           </div>
 
           <div className={activeTab === 'connections' ? 'p-4 sm:p-6' : 'hidden'}>
-            <ConnectionsTab isActive={activeTab === 'connections'} connections={connectionsList || undefined} />
+            <ConnectionsTab 
+              connections={connectionsList || undefined}
+              currentChapter={book ? `${book.name} ${chapterNum}` : `Capítulo ${chapterNum}`}
+            />
           </div>
 
           <div className={activeTab === 'questions' ? 'p-4 sm:p-6' : 'hidden'}>
             <QuestionsTab
-              isActive={activeTab === 'questions'}
               questions={questionsList || undefined}
               answers={reflectionAnswers}
               onAnswerChange={handleReflectionChange}
             />
           </div>
+
+          <div className={activeTab === 'compare' ? 'p-4 sm:p-6' : 'hidden'}>
+            <CompareTab isActive={activeTab === 'compare'} />
+          </div>
         </div>
+
+        {/* Navegación continua entre capítulos */}
+        {book && (
+          <div className="flex items-center justify-between gap-4 px-4 sm:px-6 py-4 mt-2 border-t" style={{ borderColor: palette.accent.primary }}>
+            {chapterNum > 1 ? (
+              <Link
+                href={`/study/${bookSlug}/${chapterNum - 1}`}
+                className="flex items-center gap-2 px-4 py-2.5 rounded-lg text-sm font-medium transition-colors"
+                style={{ backgroundColor: palette.bg.secondary, color: palette.text.secondary, border: `1px solid ${palette.accent.primary}` }}
+              >
+                <ChevronLeft className="h-4 w-4 flex-shrink-0" />
+                <span className="hidden sm:inline">{book.name}</span>
+                <span>{chapterNum - 1}</span>
+              </Link>
+            ) : (
+              <div />
+            )}
+            <span className="text-xs font-medium" style={{ color: palette.text.primary }}>
+              {book.name} · {t('library.chapter') || 'Capítulo'} {chapterNum}
+            </span>
+            {chapterNum < (book.chapters?.length ?? 0) ? (
+              <Link
+                href={`/study/${bookSlug}/${chapterNum + 1}`}
+                className="flex items-center gap-2 px-4 py-2.5 rounded-lg text-sm font-medium transition-colors"
+                style={{ backgroundColor: palette.accent.primary, color: palette.bg.primary }}
+              >
+                <span className="hidden sm:inline">{book.name}</span>
+                <span>{chapterNum + 1}</span>
+                <ChevronRight className="h-4 w-4 flex-shrink-0" />
+              </Link>
+            ) : (
+              <div />
+            )}
+          </div>
+        )}
       </main>
     </div>
   );

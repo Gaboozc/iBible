@@ -1,14 +1,32 @@
 [
   {
-    "type": "thematic",
-    "reference": "Referencias temáticas en la Biblia",
-    "title": "Tema Central del Capítulo",
-    "description": "Este capítulo conecta con el tema general del libro de psalms."
+    "reference": "Esdras 3:10-11",
+    "title": "Salmos en el Regreso del Exilio",
+    "description": "Al regresar del exilio, Israel cantó a Jehová con alabanza según las instrucciones de David.",
+    "type": "historical"
   },
   {
-    "type": "historical",
-    "reference": "psalms 55",
-    "title": "Conexión Histórica",
-    "description": "Este pasaje se sitúa en un momento clave de la historia bíblica."
+    "reference": "Colosenses 3:16",
+    "title": "La Palabra habitando en Riqueza",
+    "description": "La enseñanza y la adoración mutua en la comunidad cristiana incluye el canto de salmos.",
+    "type": "thematic"
+  },
+  {
+    "reference": "Mateo 21:9",
+    "title": "Hosanna - Salmo 118",
+    "description": "La multitud cita el Salmo 118 al recibir a Jesús en Jerusalén, reconociéndolo como el que viene en nombre del Señor.",
+    "type": "prophetic"
+  },
+  {
+    "reference": "Hebreos 5:5-6",
+    "title": "Salmo 2 y Sacerdocio",
+    "description": "Dios dice al Hijo en el Salmo 2: \"Tú eres mi Hijo\" — texto aplicado a la entronización de Cristo.",
+    "type": "typological"
+  },
+  {
+    "reference": "שָׁלוֹם (Shalom - Paz/Plenitud)",
+    "title": "Plenitud Integral",
+    "description": "Más que ausencia de guerra: shalom es bienestar total, armonía con Dios y los hombres.",
+    "type": "lexical"
   }
 ]

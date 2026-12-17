@@ -1,14 +1,32 @@
 [
   {
-    "type": "thematic",
-    "reference": "Referencias temáticas en la Biblia",
-    "title": "Tema Central del Capítulo",
-    "description": "Este capítulo conecta con el tema general del libro de revelation."
+    "reference": "Isaías 6:1-8",
+    "title": "El Trono Santo",
+    "description": "La adoración de los seres vivientes ante el trono refleja la visión del trono de Isaías en el templo.",
+    "type": "historical"
   },
   {
-    "type": "historical",
-    "reference": "revelation 20",
-    "title": "Conexión Histórica",
-    "description": "Este pasaje se sitúa en un momento clave de la historia bíblica."
+    "reference": "Génesis 3:22-24",
+    "title": "El Árbol de la Vida Restaurado",
+    "description": "Apocalipsis 22 restaura el árbol de la vida del que Israel fue excluido en Génesis 3.",
+    "type": "thematic"
+  },
+  {
+    "reference": "Ezequiel 37:26-28",
+    "title": "El Pacto de Paz Eterno",
+    "description": "\"Mi morada estará con ellos\" — la presencia de Dios prometida en Ezequiel se cumple plenamente en Apocalipsis.",
+    "type": "prophetic"
+  },
+  {
+    "reference": "Éxodo 12:1-13",
+    "title": "El Cordero Pascual",
+    "description": "El Cordero de Apocalipsis es la culminación del sistema pascual: el cordero que quita el pecado del mundo.",
+    "type": "typological"
+  },
+  {
+    "reference": "Ἁλληλούϊα (Hallelouia - Aleluya)",
+    "title": "El Coro Celestial",
+    "description": "La única aparición del aleluya en el Nuevo Testamento está en Apocalipsis 19, en el coro de victoria.",
+    "type": "lexical"
   }
 ]

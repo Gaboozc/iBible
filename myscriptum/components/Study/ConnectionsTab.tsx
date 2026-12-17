@@ -1,6 +1,15 @@
 'use client';
 
 import { Link2, History, BookOpen, Zap, BookMarked } from 'lucide-react';
+import Link from 'next/link';
+import dynamic from 'next/dynamic';
+import { useLanguage } from '@/lib/contexts/LanguageContext';
+import { toCanonicalSlug } from '@/lib/bible/slugMap';
+
+const NetworkVisualization = dynamic(
+  () => import('./NetworkVisualization').then((m) => ({ default: m.NetworkVisualization })),
+  { ssr: false, loading: () => <div className="h-48 rounded-lg bg-slate-200 animate-pulse" aria-label="Cargando red de conexiones" /> }
+);
 
 interface Connection {
   type: ConnectionType | string;
@@ -11,7 +20,7 @@ interface Connection {
 
 interface ConnectionsTabProps {
   connections?: Connection[];
-  isActive?: boolean;
+  currentChapter?: string;
 }
 
 type ConnectionType = 'historical' | 'thematic' | 'prophetic' | 'typological' | 'lexical';
@@ -24,12 +33,42 @@ const connectionTypeConfig: Record<ConnectionType, { icon: React.ComponentType<{
   lexical: { icon: Link2, color: 'bg-green-100 text-green-700 border-green-300', label: 'Léxica' },
 };
 
-export function ConnectionsTab({ connections = [], isActive = true }: ConnectionsTabProps) {
+const resolveStudyHrefFromReference = (reference: string): string | null => {
+  const match = reference.match(/^([1-3]?\s?[A-Za-zÁÉÍÓÚÜÑáéíóúüñ.-]+(?:\s+[A-Za-zÁÉÍÓÚÜÑáéíóúüñ.-]+)*)\s+(\d+)(?::\d+)?/);
+  if (!match) return null;
+
+  const rawBook = match[1].trim().replace(/\./g, '').replace(/\s+/g, '-');
+  const chapter = Number(match[2]);
+  if (Number.isNaN(chapter)) return null;
+
+  const slug = toCanonicalSlug(rawBook);
+  return `/study/${slug}/${chapter}`;
+};
+
+export function ConnectionsTab({ connections = [], currentChapter = 'Capítulo' }: ConnectionsTabProps) {
+  const { language } = useLanguage();
+
   if (!connections || connections.length === 0) {
     return (
-      <div className="py-12 text-center text-slate-600">
-        <p className="text-lg">Conexiones no disponibles</p>
-        <p className="text-sm mt-2">Esta funcionalidad será añadida próximamente</p>
+      <div className="py-12 text-center text-slate-600 flex flex-col items-center gap-3">
+        <div className="h-12 w-12 rounded-full bg-slate-100 flex items-center justify-center">
+          <Link2 className="h-6 w-6 text-slate-600" />
+        </div>
+        <p className="text-lg font-semibold">
+          {language === 'es' ? 'Conexiones no disponibles' : 'Connections are not available'}
+        </p>
+        <p className="text-sm mt-1">
+          {language === 'es'
+            ? 'Todavía no hay conexiones cargadas para este capítulo.'
+            : 'No connections have been loaded for this chapter yet.'}
+        </p>
+        <button
+          type="button"
+          onClick={() => window.scrollTo({ top: 0, behavior: 'smooth' })}
+          className="mt-2 inline-flex items-center rounded-lg px-4 py-2 text-sm font-medium bg-slate-900 text-white hover:bg-slate-800 transition-colors"
+        >
+          {language === 'es' ? 'Explorar capítulo' : 'Explore chapter'}
+        </button>
       </div>
     );
   }
@@ -63,20 +102,34 @@ export function ConnectionsTab({ connections = [], isActive = true }: Connection
               </div>
 
               <div className="grid gap-3">
-                {filteredConnections.map((conn, idx) => (
+                {filteredConnections.map((conn, idx) => {
+                  const resolvedHref = resolveStudyHrefFromReference(conn.reference);
+                  return (
                   <div
                     key={idx}
                     className={`border-2 rounded-lg p-3 sm:p-4 space-y-2 ${config.color}`}
                   >
                     <div className="flex items-start justify-between">
                       <h4 className="font-semibold text-xs sm:text-sm">{conn.title}</h4>
-                      <code className="text-[10px] sm:text-xs px-2 py-1 bg-white/50 rounded font-mono">
-                        {conn.reference}
-                      </code>
+                      <div className="flex items-center gap-2">
+                        <code className="text-[10px] sm:text-xs px-2 py-1 bg-white/50 rounded font-mono">
+                          {conn.reference}
+                        </code>
+                        {resolvedHref && (
+                          <Link
+                            href={resolvedHref}
+                            className="text-xs px-2 py-1 rounded bg-white/70 hover:bg-white text-slate-700"
+                            aria-label={language === 'es' ? 'Ir al capítulo relacionado' : 'Go to related chapter'}
+                          >
+                            →
+                          </Link>
+                        )}
+                      </div>
                     </div>
                     <p className="text-xs sm:text-sm leading-relaxed">{conn.description}</p>
                   </div>
-                ))}
+                  );
+                })}
               </div>
             </div>
           );
@@ -86,12 +139,7 @@ export function ConnectionsTab({ connections = [], isActive = true }: Connection
       {/* Mapa conceptual */}
       <div className="bg-gradient-to-br from-slate-50 to-slate-100 border border-slate-300 rounded-lg p-4 sm:p-6 space-y-4">
         <h3 className="text-base sm:text-lg font-semibold text-slate-900">Red de Conexiones</h3>
-        <div className="bg-white rounded p-3 sm:p-4 border-2 border-dashed border-slate-300 text-center text-slate-500 py-6 sm:py-8">
-          <p className="text-xs sm:text-sm font-medium mb-2">Visualización interactiva (próximamente)</p>
-          <p className="text-[11px] sm:text-xs">
-            Aquí irá un gráfico interactivo mostrando cómo se conectan todos los textos
-          </p>
-        </div>
+        <NetworkVisualization connections={connections} currentChapter={currentChapter} />
       </div>
     </div>
   );

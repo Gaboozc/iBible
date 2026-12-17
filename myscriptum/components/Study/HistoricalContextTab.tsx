@@ -1,6 +1,7 @@
 'use client';
 
 import { Globe, Clock, Users, Building2, MapPin, BookMarked } from 'lucide-react';
+import { SkeletonBlock } from '@/components/ui/SkeletonBlock';
 
 interface HistoricalContext {
   period: string;
@@ -16,10 +17,31 @@ interface HistoricalContext {
 
 interface HistoricalContextTabProps {
   context?: HistoricalContext;
-  isActive?: boolean;
+  isLoading?: boolean;
 }
 
-export function HistoricalContextTab({ context, isActive = true }: HistoricalContextTabProps) {
+export function HistoricalContextTab({ context, isLoading }: HistoricalContextTabProps) {
+  if (isLoading) {
+    return (
+      <div className="space-y-6" aria-busy="true" aria-label="Cargando contexto histórico">
+        <div className="rounded-lg p-6 space-y-3 bg-slate-100">
+          <SkeletonBlock height="1.25rem" width="40%" />
+          <SkeletonBlock height="0.875rem" />
+          <SkeletonBlock height="0.875rem" width="90%" />
+          <SkeletonBlock height="0.875rem" width="80%" />
+        </div>
+        <div className="grid md:grid-cols-2 gap-4">
+          {[...Array(6)].map((_, i) => (
+            <div key={i} className="rounded-lg p-4 space-y-2 bg-slate-50 border border-slate-200">
+              <SkeletonBlock height="1rem" width="50%" />
+              <SkeletonBlock height="0.875rem" width="70%" />
+            </div>
+          ))}
+        </div>
+      </div>
+    );
+  }
+
   if (!context) {
     return (
       <div className="py-12 text-center text-slate-600">

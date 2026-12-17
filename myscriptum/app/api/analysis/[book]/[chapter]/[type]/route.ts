@@ -1,6 +1,5 @@
 import { NextResponse } from 'next/server';
-import fs from 'fs';
-import path from 'path';
+import { toEnglishSlug } from '@/lib/bible/slugMap';
 
 export const runtime = 'nodejs';
 
@@ -10,8 +9,23 @@ interface RouteParams {
   type: string;
 }
 
-const ANALYSIS_BOOK_SLUGS: Record<string, string> = {
+const ANALYSIS_TYPE_MAP = {
+  analysis: 'analysis',
+  context: 'context',
+  etymology: 'etymology',
+  connections: 'connections',
+  questions: 'questions',
+} as const;
+
+type AnalysisType = keyof typeof ANALYSIS_TYPE_MAP;
+
+function isAnalysisType(value: string): value is AnalysisType {
+  return value in ANALYSIS_TYPE_MAP;
+}
+
+const BOOK_FOLDER_ALIASES: Record<string, string> = {
   genesis: 'genesis',
+  exodus: 'exodus',
   exodo: 'exodus',
   levitico: 'leviticus',
   numeros: 'numbers',
@@ -37,19 +51,9 @@ const ANALYSIS_BOOK_SLUGS: Record<string, string> = {
   romanos: 'romans',
 };
 
-function resolveDataRoot(): string | null {
-  const candidates = [
-    path.join(process.cwd(), 'data', 'bible'),
-    path.join(process.cwd(), 'myscriptum', 'data', 'bible'),
-  ];
-
-  for (const candidate of candidates) {
-    if (fs.existsSync(candidate)) {
-      return candidate;
-    }
-  }
-
-  return null;
+function resolveAnalysisBookFolder(book: string): string {
+  const englishSlug = toEnglishSlug(book);
+  return BOOK_FOLDER_ALIASES[englishSlug] ?? englishSlug;
 }
 
 export async function GET(request: Request, { params }: { params: Promise<RouteParams> }) {
@@ -59,32 +63,27 @@ export async function GET(request: Request, { params }: { params: Promise<RouteP
   try {
     const chapterNum = parseInt(chapter, 10);
     
-    if (!book || !type || isNaN(chapterNum) || chapterNum < 1) {
+    if (!book || !type || isNaN(chapterNum) || chapterNum < 1 || !isAnalysisType(type)) {
       return NextResponse.json({ error: 'Invalid parameters' }, { status: 400 });
     }
-
-    const resolvedBook = ANALYSIS_BOOK_SLUGS[book] ?? book;
+    const resolvedBook = resolveAnalysisBookFolder(book);
+    const resolvedType = ANALYSIS_TYPE_MAP[type];
     
-    const dataRoot = resolveDataRoot();
-    if (!dataRoot) {
-      console.error('❌ API: data/bible directory not found');
-      return NextResponse.json({ error: 'Data directory not found' }, { status: 500 });
+    const dataUrl = new URL(`/data/bible/${resolvedType}/${resolvedBook}/${chapterNum}.json`, request.url);
+    const dataResponse = await fetch(dataUrl, { cache: 'force-cache' });
+
+    if (!dataResponse.ok) {
+      if (dataResponse.status === 404) {
+        return NextResponse.json({ error: 'Not found' }, { status: 404 });
+      }
+      return NextResponse.json({ error: 'Internal server error' }, { status: 500 });
     }
 
-    const filePath = path.join(dataRoot, type, resolvedBook, `${chapterNum}.json`);
-    console.log(`📁 API: Reading ${type} from ${filePath}`);
+    const data = await dataResponse.json();
 
-    const fileContents = await fs.promises.readFile(filePath, 'utf8');
-    const data = JSON.parse(fileContents);
-
-    console.log(`✅ API: ${type} loaded successfully`);
     return NextResponse.json(data);
   } catch (error) {
-    const err = error as NodeJS.ErrnoException;
-    if (err.code === 'ENOENT') {
-      return NextResponse.json({ error: 'Not found' }, { status: 404 });
-    }
-    console.error(`❌ API Error loading ${type}:`, error);
+    console.error('analysis API error:', error);
     return NextResponse.json({ error: 'Internal server error' }, { status: 500 });
   }
 }

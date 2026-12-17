@@ -1,14 +1,32 @@
 [
   {
-    "type": "thematic",
-    "reference": "Referencias temáticas en la Biblia",
-    "title": "Tema Central del Capítulo",
-    "description": "Este capítulo conecta con el tema general del libro de romans."
+    "reference": "Habacuc 2:4",
+    "title": "\"El Justo por la Fe Vivirá\"",
+    "description": "Pablo cita a Habacuc en Romanos 1:17 como texto programático para toda la carta sobre el evangelio.",
+    "type": "historical"
   },
   {
-    "type": "historical",
-    "reference": "romans 16",
-    "title": "Conexión Histórica",
-    "description": "Este pasaje se sitúa en un momento clave de la historia bíblica."
+    "reference": "Efesios 1:3-14",
+    "title": "Elección y Propósito",
+    "description": "La teología de la elección divina en Romanos 8-9 se complementa con la visión de Efesios sobre el propósito eterno.",
+    "type": "thematic"
+  },
+  {
+    "reference": "Isaías 52:7",
+    "title": "Los Pies del Evangelizador",
+    "description": "Pablo cita Isaías para mostrar que la predicación del evangelio era parte del plan profético de Dios.",
+    "type": "prophetic"
+  },
+  {
+    "reference": "Génesis 5:1-32",
+    "title": "Adán como Tipo",
+    "description": "Pablo presenta a Adán como \"tipo del que había de venir\": Cristo es el Adán definitivo que trae vida.",
+    "type": "typological"
+  },
+  {
+    "reference": "Χάρις (Charis - Gracia)",
+    "title": "Donde Abundó el Pecado",
+    "description": "La gracia supera al pecado. Pablo usa este término para describir el don inmerecido que justifica al impío.",
+    "type": "lexical"
   }
 ]
